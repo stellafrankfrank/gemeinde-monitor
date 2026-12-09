@@ -1,27 +1,20 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.xn--twann-tscherz-2ob.ch/
+## https://www.jens.ch/de/willkommen/
 
 ### Geänderte Seiten
-- https://www.xn--twann-tscherz-2ob.ch/
+- https://www.jens.ch/de/aktuell/agenda/
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=12&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=68835b0ca2f2830d0ff9610206c1abfe
+- https://www.jens.ch/de/leben-freizeit/agenda/
+- https://www.jens.ch/de/willkommen/
 
 ### Neue Seiten
-- https://www.xn--twann-tscherz-2ob.ch/aktuellesinformationen/3074743
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=107&cHash=58ea7d8061f9d976343e40daaf8d2333
 
 ### Nicht mehr gefundene Seiten
-- https://www.xn--twann-tscherz-2ob.ch/aktuellesinformationen/3063394
-
-## https://www.ligerz.ch/
-
-### Geänderte Seiten
-- https://www.ligerz.ch/
-- https://www.ligerz.ch/datenschutz
-
-### Neue Seiten
-- https://www.ligerz.ch/aktuellesinformationen/3073927
-
-### Nicht mehr gefundene Seiten
-- https://www.ligerz.ch/aktuellesinformationen/3057724
+- https://www.jens.ch/de/aktuell/agenda/details/landfrauenverein-jens-seniorenadvent/
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=175&cHash=f46fe7cf0bdbec5515b1a9e46ffdbfac
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=177&cHash=6206b9724d0e6c49b998cc8337905be6
 
 ## https://hermrigen.ch/
 
@@ -63,44 +56,110 @@
 - https://epsach.ch/verwaltung/entsorgen/
 - https://epsach.ch/verwaltung/regio-feuerwehr/
 - https://epsach.ch/verwaltung/reglemente/
-- https://epsach.ch/wp-login.php
-- https://epsach.ch/wp-login.php?redirect_to=https%3A%2F%2Fepsach.ch%2Fwp-admin%2Fprofile.php&reauth=1
+
+## https://www.walperswil.ch/de/
+
+### Geänderte Seiten
+- https://www.walperswil.ch/de/dorfleben/kultur-freizeit/
+- https://www.walperswil.ch/de/sitemap/
 
 ## https://hagneck.ch/
 
 ### Geänderte Seiten
+- https://hagneck.ch/aktuelles/
 - https://hagneck.ch/kontakt/
 
 ## https://www.siselen.ch/
 
 ### Geänderte Seiten
+- https://www.siselen.ch/
 - https://www.siselen.ch/aktuell
+- https://www.siselen.ch/bildung
+- https://www.siselen.ch/bildung/musikschule-seeland
+- https://www.siselen.ch/bildung/sekundarstufe
+- https://www.siselen.ch/bildung/spielgruppe
+- https://www.siselen.ch/impressum-und-datenschutz
+- https://www.siselen.ch/impressum-und-datenschutz/
+- https://www.siselen.ch/kultur-freizeit
+- https://www.siselen.ch/kultur-freizeit/vereine
+- https://www.siselen.ch/politik
+- https://www.siselen.ch/politik/funktionaere
+- https://www.siselen.ch/politik/gemeinderat
 - https://www.siselen.ch/politik/gemeindeversammlung
+- https://www.siselen.ch/politik/kommissionen
+- https://www.siselen.ch/politik/nachhaltige-entwicklung
+- https://www.siselen.ch/portraet/defibrillator
+- https://www.siselen.ch/portraet/geschichte
+- https://www.siselen.ch/portraet/impressionen
+- https://www.siselen.ch/portraet/kennzahlen
+- https://www.siselen.ch/portraet/partnergemeinde
+- https://www.siselen.ch/suche
+- https://www.siselen.ch/verwaltung/dienstleistungen
+- https://www.siselen.ch/verwaltung/ewe
+- https://www.siselen.ch/verwaltung/gemeindereglemente
+- https://www.siselen.ch/verwaltung/notfallnummern
+- https://www.siselen.ch/wirtschaft/gewerbe
+- https://www.siselen.ch/wirtschaft/landwirtschaft
+
+## https://finsterhennen.ch/
+
+### Geänderte Seiten
+- https://finsterhennen.ch/
+- https://finsterhennen.ch/entsorgung
+- https://finsterhennen.ch/entsorgung/alteisen-entsorgung
+- https://finsterhennen.ch/entsorgung/altkarton-und-altpapier-entsorgung
+- https://finsterhennen.ch/entsorgung/gruengut-entsorgung
+- https://finsterhennen.ch/entsorgung/hauskehricht
+- https://finsterhennen.ch/entsorgung/kunststoffsammlung
+- https://finsterhennen.ch/index.php?id=64
+- https://finsterhennen.ch/kultur-und-freizeit
+- https://finsterhennen.ch/kultur-und-freizeit/impressionen
+- https://finsterhennen.ch/kultur-und-freizeit/reservationen
+- https://finsterhennen.ch/kultur-und-freizeit/vereine
+- https://finsterhennen.ch/links
+- https://finsterhennen.ch/links/in-und-um-finsterhennen
+- https://finsterhennen.ch/links/soziales
+- https://finsterhennen.ch/news
+- https://finsterhennen.ch/online-schalter
+- https://finsterhennen.ch/online-schalter-1
+- https://finsterhennen.ch/online-schalter/amtliche-dokumente
+- https://finsterhennen.ch/online-schalter/flugblaetter
+- https://finsterhennen.ch/online-schalter/reglemente
+- https://finsterhennen.ch/online-schalter/reglemente-1
+- https://finsterhennen.ch/politik
+- https://finsterhennen.ch/politik/funktionaere
+- https://finsterhennen.ch/politik/gemeinderat
+- https://finsterhennen.ch/politik/gemeindeversammlung
+- https://finsterhennen.ch/politik/kommissionen
+- https://finsterhennen.ch/portraet/ortsplan
+- https://finsterhennen.ch/portraet/willkommen-in-finsterhennen
+- https://finsterhennen.ch/portraet/zahlen-und-fakten
+- https://finsterhennen.ch/schule
+- https://finsterhennen.ch/schule/ferienordnung
+- https://finsterhennen.ch/schule/schulkommission
+- https://finsterhennen.ch/schule/spielgruppe
+- https://finsterhennen.ch/schule/tagesschule
+- https://finsterhennen.ch/subnav/impressum-und-datenschutz
+- https://finsterhennen.ch/subnav/impressum-und-datenschutz/
+- https://finsterhennen.ch/subnav/sitemap
+- https://finsterhennen.ch/verwaltung
+- https://finsterhennen.ch/verwaltung/amtsstellen
+- https://finsterhennen.ch/verwaltung/kontakt
+- https://finsterhennen.ch/verwaltung/team
 
 ## https://www.bruettelen.ch/
 
 ### Geänderte Seiten
-- https://www.bruettelen.ch/datenschutz
+- https://www.bruettelen.ch/anlaesseaktuelles
+- https://www.bruettelen.ch/anlaesseaktuelles/7110635
 
 ## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1003548268.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1519928067.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2520047407.php
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2554545685.php
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/3115964365.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/5657998808.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Garage-Ren-Waelti.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Landyeggen.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Malerei-Gipserei-Maeder-AG.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schreinerei-Handwerkershop.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumacher-Tief-und-Gartenbau.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Waelti-Werkstatt-AG.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Gewerbeverein-Muentschemier.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Hochzeitschuetzen.php
-- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php
-- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_307812
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Restaurant-Baeren-Treiten-1.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumibau.php
 
 ## https://www.ins.ch/
 
@@ -114,82 +173,28 @@
 - https://www.ins.ch/de/aktuelles/meldungen/1786852958_Deutschkurse_Januar-Juni-2027.php
 - https://www.ins.ch/de/aktuelles/meldungen/Brueckensperrung.php
 - https://www.ins.ch/de/aktuelles/meldungen/ausstieg-gasversorgung.php
-- https://www.ins.ch/de/aktuelles/meldungen/schliessung-gemeindeverwaltung.php
 - https://www.ins.ch/de/barrierefrei/
 - https://www.ins.ch/de/datenschutz/
 - https://www.ins.ch/de/datenschutz/nutzungsbedingungen.php
 - https://www.ins.ch/de/impressum/
-- https://www.ins.ch/de/kontakte/
 - https://www.ins.ch/de/sitemap/
-- https://www.ins.ch/de/veranstaltungen/
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2155
-- https://www.ins.ch/de/verwaltung/abteilungen/
-- https://www.ins.ch/de/verwaltung/dienstleistungen/
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?fnsContrast=1
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=B
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=C
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=D
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=E
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=F
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=G
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=H
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=I
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=J
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=K
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=N
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=O
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Q
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=R
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=S
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=T
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=U
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=V
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=W
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=X
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Y
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Z
 
 ### Neue Seiten
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2176
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2184
+- https://www.ins.ch/de/aktuelles/meldungen/Stromversorgung.php
 
 ### Nicht mehr gefundene Seiten
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2202
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2203
-- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=8
+- https://www.ins.ch/de/aktuelles/meldungen/schliessung-gemeindeverwaltung.php
 
 ## https://www.erlach.ch/de/
 
 ### Geänderte Seiten
-- https://www.erlach.ch/de/
+- https://www.erlach.ch/de/abfallwirtschaft/?navid=291019291019
+- https://www.erlach.ch/de/abfallwirtschaft/?navid=872415872415
 - https://www.erlach.ch/de/abfallwirtschaft/abfallkalender/
-- https://www.erlach.ch/de/barrierefrei/
-- https://www.erlach.ch/de/datenschutz/
-- https://www.erlach.ch/de/datenschutz/index.php
-- https://www.erlach.ch/de/datenschutz/nutzungsbedingungen.php
-- https://www.erlach.ch/de/impressum/
-- https://www.erlach.ch/de/sitemap/
-- https://www.erlach.ch/de/veranstaltungen/
-- https://www.erlach.ch/de/veranstaltungen/590_bar
-- https://www.erlach.ch/de/veranstaltungen/653_kultur-im-haus
-- https://www.erlach.ch/de/verwaltung/abteilungen/1_gemeindeschreiberei
+- https://www.erlach.ch/de/abfallwirtschaft/index.php
 - https://www.erlach.ch/de/verwaltung/dienstleistungen/67_ga-tageskarten
-- https://www.erlach.ch/de/verwaltung/lebenslagen/18_schiene-und-%C3%B6ffentlicher-verkehr
-- https://www.erlach.ch/de/verwaltung/lebenslagen/29_n%C3%BCtzliche-links
 - https://www.erlach.ch/de/verwaltung/lebenslagen/49_reservationen
-
-### Neue Seiten
-- https://www.erlach.ch/de/veranstaltungen/591_bar
-- https://www.erlach.ch/de/veranstaltungen/665_mittagstisch
-- https://www.erlach.ch/de/veranstaltungen/666_mittagstisch
-
-### Nicht mehr gefundene Seiten
-- https://www.erlach.ch/de/index.php
-- https://www.erlach.ch/de/veranstaltungen/662_offenes-adventssingen
 
 ## https://www.fraeschels.ch/
 
@@ -200,24 +205,21 @@
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
+- https://www.kerzers.ch/
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/15
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/12
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/46
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/47
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/52
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/55
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/455/eventdate/326
 - https://www.kerzers.ch/gemeinde/heute/publikationen.html/9
-- https://www.kerzers.ch/gemeinde/verwaltung/gemeindeverwaltung.html/49
-- https://www.kerzers.ch/leben-in-kerzers/bildung/berufsberatung.html/39
-- https://www.kerzers.ch/leben-in-kerzers/integration.html/36
-- https://www.kerzers.ch/leben-in-kerzers/vereine.html/35
-- https://www.kerzers.ch/portrait/serie-blick-hinter-die-kulissen-der-gemeinde-kerzers.html/24
+- https://www.kerzers.ch/gemeinde/ortsplanung/ortsplanung.html/132
+- https://www.kerzers.ch/gemeinde/politik/gemeinderat.html/58
+- https://www.kerzers.ch/gemeinde/wirtschaft/finanzkennzahlen.html/70
+- https://www.kerzers.ch/leben-in-kerzers/freizeit/sehenswuerdigkeiten.html/28
+- https://www.kerzers.ch/leben-in-kerzers/kirche.html/37
+- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
+- https://www.kerzers.ch/portrait/fotogalerie.html/22
+- https://www.kerzers.ch/portrait/ortsplan.html/23
 - https://www.kerzers.ch/portrait/webcam.html/25
-- https://www.kerzers.ch/portrait/zahlen-fakten.html/21
-- https://www.kerzers.ch/services/sitemap.html/5
-- https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
 
-### Neue Seiten
+### Nicht mehr gefundene Seiten
 - https://www.kerzers.ch/route/core-hp/page/19
 - https://www.kerzers.ch/route/core-hp/page/39
 - https://www.kerzers.ch/route/core-hp/page/44
