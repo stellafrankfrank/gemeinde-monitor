@@ -1,31 +1,27 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.sutz-lattrigen.ch/de/
+## https://www.ligerz.ch/
 
 ### Geänderte Seiten
-- https://www.sutz-lattrigen.ch/de/
-- https://www.sutz-lattrigen.ch/de/veranstaltungen/?navid=843225843225
-- https://www.sutz-lattrigen.ch/de/veranstaltungen/?navid=900528900528
-
-### Neue Seiten
-- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=519
-- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=520
+- https://www.ligerz.ch/datenschutz
 
 ### Nicht mehr gefundene Seiten
-- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=465
-- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=506
+- https://www.ligerz.ch/dorfteile
 
 ## https://hermrigen.ch/
 
 ### Geänderte Seiten
+- https://hermrigen.ch/
+- https://hermrigen.ch/aktuelles/
 - https://hermrigen.ch/kontakt/
+- https://hermrigen.ch/wahlausschuss-2027/
 
 ## https://www.moerigen.ch/
 
 ### Geänderte Seiten
 - https://www.moerigen.ch/
 
-### Neue Seiten
+### Nicht mehr gefundene Seiten
 - https://www.moerigen.ch/?Abstimmungen_=&Wahlen=
 - https://www.moerigen.ch/?Pressemitteilung=
 - https://www.moerigen.ch/abstimmungen-wahlen-0
@@ -172,357 +168,29 @@
 - https://www.moerigen.ch/user/login?Pressemitteilung=
 - https://www.moerigen.ch/user/password
 
-## https://epsach.ch/
-
-### Geänderte Seiten
-- https://epsach.ch/
-- https://epsach.ch/ahv-zweigstelle/
-- https://epsach.ch/aktuelles/
-- https://epsach.ch/altersleitbild-sozialregion-erlach-2023/
-- https://epsach.ch/asiatische-hornisse/
-- https://epsach.ch/ausserordentliche-gemeindeversammlung/
-- https://epsach.ch/datenschutz/
-- https://epsach.ch/der-neue-weta-bus-ist-da/
-- https://epsach.ch/epsiger-info-02-2026/
-- https://epsach.ch/epsiger-info-2024-2/
-- https://epsach.ch/epsiger-info-2024-4/
-- https://epsach.ch/epsiger-info-gemeindeversammlung/
-- https://epsach.ch/gemeindeversammlung-vom-14-juni-2024/
-- https://epsach.ch/gemeindeversammlung-vom-21-11-2025/
-- https://epsach.ch/gemeindeversammlung/
-- https://epsach.ch/gewerbe/
-- https://epsach.ch/impressum/
-- https://epsach.ch/kontakt/
-- https://epsach.ch/notfalltreffpunkt/
-- https://epsach.ch/oeffnungszeiten-gemeindeverwaltung/
-- https://epsach.ch/politik/
-- https://epsach.ch/politik/funktionaere/
-- https://epsach.ch/portraet/
-- https://epsach.ch/regionaler-richtplan-windenergie-mitwirkung-der-gemeinden/
-- https://epsach.ch/sanierung-walperswilbruecke-2/
-- https://epsach.ch/schule-epsach/
-- https://epsach.ch/vereine/
-- https://epsach.ch/verwaltung/
-- https://epsach.ch/verwaltung/dienstleistungen/
-- https://epsach.ch/verwaltung/entsorgen/
-- https://epsach.ch/verwaltung/regio-feuerwehr/
-- https://epsach.ch/verwaltung/reglemente/
-
-## https://www.walperswil.ch/de/
-
-### Geänderte Seiten
-- https://www.walperswil.ch/de/aktuelles/dorfzyt/
-- https://www.walperswil.ch/de/verwaltung/abteilungen/
-- https://www.walperswil.ch/de/verwaltung/onlineschalter.php
-
-### Neue Seiten
-- https://www.walperswil.ch/de/aktuelles/dorfzyt/?pageId=2
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=1
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=10
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=11
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=12
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=3
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=5
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=6
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=7
-- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=8
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=1
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=10
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=12
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=13
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=14
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=29
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=30
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=9
-
-### Nicht mehr gefundene Seiten
-- https://www.walperswil.ch/de/aktuelles/dorfzyt/?searchTerm=&pageId=2
-- https://www.walperswil.ch/de/verwaltung/abteilungen/10_weta-bus
-- https://www.walperswil.ch/de/verwaltung/abteilungen/11_hauswart-schulanlage
-- https://www.walperswil.ch/de/verwaltung/abteilungen/12_einwohner----fremdenkontrolle
-- https://www.walperswil.ch/de/verwaltung/abteilungen/1_gemeindeschreiberei
-- https://www.walperswil.ch/de/verwaltung/abteilungen/3_ahv-zweigstelle
-- https://www.walperswil.ch/de/verwaltung/abteilungen/5_finanzverwaltung
-- https://www.walperswil.ch/de/verwaltung/abteilungen/6_bauverwaltung
-- https://www.walperswil.ch/de/verwaltung/abteilungen/7_schulsekretariat
-- https://www.walperswil.ch/de/verwaltung/abteilungen/8_steuerb%C3%BCro
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/10_ausweis-%C3%BCber-den-registrierten-familienstand---bestellen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/12_heirat-und-eingetragene-partnerschaft
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/13_familienausweis---bestellen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/14_personenstandsausweis---bestellen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/1_abfallentsorgung
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/20_m%C3%BCtter--und-v%C3%A4terberatungsstelle---informationen-einholen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/2_ahv-zweigstelle---informationen-
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/32_jugendfachstelle
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/40_versichertenausweis-(ahv-karte)---bestellen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/9_pass-und-identit%C3%A4tskarte
-
 ## https://hagneck.ch/
 
 ### Geänderte Seiten
-- https://hagneck.ch/aktuelles/
 - https://hagneck.ch/kontakt/
 
-## https://www.siselen.ch/
+## https://www.bruettelen.ch/
+
+### Geänderte Seiten
+- https://www.bruettelen.ch/
+- https://www.bruettelen.ch/datenschutz
 
 ### Neue Seiten
-- https://www.siselen.ch/
-- https://www.siselen.ch/12
-- https://www.siselen.ch/aktuell
-- https://www.siselen.ch/bildung
-- https://www.siselen.ch/bildung/betreuungsgutscheine
-- https://www.siselen.ch/bildung/musikschule-seeland
-- https://www.siselen.ch/bildung/primarstufe-kindergarten
-- https://www.siselen.ch/bildung/sekundarstufe
-- https://www.siselen.ch/bildung/spielgruppe
-- https://www.siselen.ch/bildung/tagesschule
-- https://www.siselen.ch/burgergemeinde
-- https://www.siselen.ch/impressum-und-datenschutz
-- https://www.siselen.ch/impressum-und-datenschutz/
-- https://www.siselen.ch/kontakt
-- https://www.siselen.ch/kultur-freizeit
-- https://www.siselen.ch/kultur-freizeit/umwelt
-- https://www.siselen.ch/kultur-freizeit/veranstaltungen
-- https://www.siselen.ch/kultur-freizeit/vereine
-- https://www.siselen.ch/links
-- https://www.siselen.ch/politik
-- https://www.siselen.ch/politik/funktionaere
-- https://www.siselen.ch/politik/gemeinderat
-- https://www.siselen.ch/politik/gemeindeversammlung
-- https://www.siselen.ch/politik/kommissionen
-- https://www.siselen.ch/politik/nachhaltige-entwicklung
-- https://www.siselen.ch/portraet
-- https://www.siselen.ch/portraet/defibrillator
-- https://www.siselen.ch/portraet/geschichte
-- https://www.siselen.ch/portraet/impressionen
-- https://www.siselen.ch/portraet/kennzahlen
-- https://www.siselen.ch/portraet/ortsplan
-- https://www.siselen.ch/portraet/partnergemeinde
-- https://www.siselen.ch/portraet/willkommen
-- https://www.siselen.ch/portraet/willkommen/
-- https://www.siselen.ch/sitemap
-- https://www.siselen.ch/suche
-- https://www.siselen.ch/suche?tx_indexedsearch_pi2%5Baction%5D=form&tx_indexedsearch_pi2%5Bcontroller%5D=Search&tx_indexedsearch_pi2%5Bsearch%5D%5BextendedSearch%5D=0&cHash=6ce324087e63317aaffa1d4efbfa2660
-- https://www.siselen.ch/suche?tx_indexedsearch_pi2%5Baction%5D=form&tx_indexedsearch_pi2%5Bcontroller%5D=Search&tx_indexedsearch_pi2%5Bsearch%5D%5BextendedSearch%5D=1&cHash=ee743c04bd44cb0e0e920b8981219315
-- https://www.siselen.ch/verwaltung
-- https://www.siselen.ch/verwaltung/amtsstellen
-- https://www.siselen.ch/verwaltung/dienstleistungen
-- https://www.siselen.ch/verwaltung/ewe
-- https://www.siselen.ch/verwaltung/gemeindereglemente
-- https://www.siselen.ch/verwaltung/gemeindeverwaltung
-- https://www.siselen.ch/verwaltung/notfallnummern
-- https://www.siselen.ch/verwaltung/online-schalter
-- https://www.siselen.ch/verwaltung/telefonnummern
-- https://www.siselen.ch/wirtschaft/gewerbe
-- https://www.siselen.ch/wirtschaft/landwirtschaft
+- https://www.bruettelen.ch/anlaesseaktuelles/7795966
 
-## https://www.luescherz.ch/startseite
-
-### Neue Seiten
-- https://www.luescherz.ch/aktuell/luescherzer-info
-- https://www.luescherz.ch/aktuell/neophyten
-- https://www.luescherz.ch/aktuell/news
-- https://www.luescherz.ch/aktuell/news-archiv
-- https://www.luescherz.ch/aktuell/news-archiv/10
-- https://www.luescherz.ch/aktuell/news-archiv/11
-- https://www.luescherz.ch/aktuell/news-archiv/2
-- https://www.luescherz.ch/aktuell/news-archiv/3
-- https://www.luescherz.ch/aktuell/news-archiv/4
-- https://www.luescherz.ch/aktuell/news-archiv/5
-- https://www.luescherz.ch/aktuell/news-archiv/6
-- https://www.luescherz.ch/aktuell/news-archiv/7
-- https://www.luescherz.ch/aktuell/news-archiv/8
-- https://www.luescherz.ch/aktuell/news-archiv/9
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/belagsarbeiten
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/feuerverbot
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/gemeindeversammlung-28-november-2026
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/komplexwaldreservat-erlachhole-luescherz-und-vinelz
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/sonderabfallsammlung-2
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/sperrung-zufahrt-ara
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/steuerverwaltung-systemumstellung
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/teilrevision-ortsplanung-aenderung-bau-und-nutzungsreglement-und-erlass-zonenplan-gewaesserraum
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/unterbruch-bahnlinie
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/wanderwege-hofmannsflue-gesperrt
-- https://www.luescherz.ch/aktuell/news/news-details/luescherzer-info-10
-- https://www.luescherz.ch/aktuell/news/news-details/medienmitteilung-gemeindeverammlung
-- https://www.luescherz.ch/aktuell/news/news-details/oeffnungszeiten-gemeindeverwaltung-3
-- https://www.luescherz.ch/aktuell/news/news-details/trinkwasserversorgung
-- https://www.luescherz.ch/aktuell/notfaelle
-- https://www.luescherz.ch/aktuell/veranstaltungen
-- https://www.luescherz.ch/aktuell/veranstaltungen/details/suppentag-1-2
-- https://www.luescherz.ch/aktuell/veranstaltungen/festefeier
-- https://www.luescherz.ch/aktuell/veranstaltungen/veranstaltung-anmelden
-- https://www.luescherz.ch/bildung/musikschule
-- https://www.luescherz.ch/bildung/uebersicht
-- https://www.luescherz.ch/datenschutz
-- https://www.luescherz.ch/ferienplan
-- https://www.luescherz.ch/impressum
-- https://www.luescherz.ch/kommissionen
-- https://www.luescherz.ch/kontakt
-- https://www.luescherz.ch/kontakt/kontaktformular
-- https://www.luescherz.ch/lage
-- https://www.luescherz.ch/links
-- https://www.luescherz.ch/mitarbeitende
-- https://www.luescherz.ch/onlineschalter
-- https://www.luescherz.ch/organisation/gemeinderat
-- https://www.luescherz.ch/organisation/gemeindeversammlung
-- https://www.luescherz.ch/organisation/uebersicht
-- https://www.luescherz.ch/planen-und-bauen
-- https://www.luescherz.ch/portrait/bevoelkerungsstatistik
-- https://www.luescherz.ch/portrait/geschichte
-- https://www.luescherz.ch/portrait/geschichte/ortsmuseum
-- https://www.luescherz.ch/portrait/ortsplan
-- https://www.luescherz.ch/portrait/steuern-und-gebuehren
-- https://www.luescherz.ch/reglemente
-- https://www.luescherz.ch/sitemap
-- https://www.luescherz.ch/startseite
-- https://www.luescherz.ch/tourismus/anreise
-- https://www.luescherz.ch/tourismus/bootshafen
-- https://www.luescherz.ch/tourismus/ferien-in-luescherz
-- https://www.luescherz.ch/tourismus/uebersicht
-- https://www.luescherz.ch/vereine
-- https://www.luescherz.ch/verwaltung/gemeindeverwaltung
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/%C3%96ffentlicher%20Verkehr?cHash=656cdac627dfa9b4d1a6b970edbe74ba
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/AHV-Zweigstelle%20Jolimont%20%28Stellenleiterin%29?cHash=0240f4f40f7a6e2561cebe7265d95e4f
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Abfall?cHash=d614944419c1b9ebdd850cf78996fb24
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Abfallsammelstelle?cHash=bff305f6e28bbdc13c2f3d73e4be2a4f
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Abstimmungen?cHash=b585667c224ff08772eb5f0c2479f20e
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Abwasserentsorgung%20%28Leitungsnetz%20Gemeinde%29?cHash=168171d7d0fa2a6663c61c8d03a2abf1
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Ackerbaustellenleiterin?cHash=10cb51fb5ae28b4ac133b7975b5fe0a9
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Altersheime?cHash=c2a669c309c62771adedff76c31d7677
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Alterspolitik?cHash=156bd0b6901be4972a35730603d32f61
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Asylwesen?cHash=31f0935b636a6b0b6fb6d4927de416ef
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Ausbildungszentren%20%C3%B6ff.%20Sicherheit%20%28Abgeordneter%29?cHash=df3b451848d820b0bb5d21604e4f3b5c
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Bau-%20und%20Planungskommission%20%28Pr%C3%A4sident%29?cHash=eee66547f36d4298ac7cefdf85822b7e
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Bau-%20und%20Planungskommission%20%28Sekret%C3%A4rin%29?cHash=5f6872e4576fe5cab1a98af532226d01
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Bauwesen?cHash=2b4e2c726bcabc3be1f9ef2cbbb83b6a
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Bestattungen?cHash=6005275cc8d7e665b9304debf0a2dca0
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Bev%C3%B6lkerungsschutz?cHash=58b6d60481376b1a748b2dded95d0a2a
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Bootshafen?cHash=2469be4c5977051007608ae6239241c1
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Bootspl%C3%A4tze?cHash=8b6638635b5f2828af210c4a549561e6
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Budget?cHash=5006f6f871a859a72579c6d317f05874
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Einb%C3%BCrgerungen?cHash=64f993edcf5ce5b9238fdf5774129e9e
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Einwohnerkontrolle?cHash=3415b7bf5fb34b0668a7c272cda3bc1b
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Energie?cHash=4bdc5ea71ac4bb9cf83713cab109fb0e
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Erwachsenenbildung?cHash=ad82c6765f6be5bcb6a6bc55f4913436
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Fakturierung?cHash=86443e83d32c4b97d9df0b8c15129aeb
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Feueraufseher?cHash=48f5f3ec59761f0489f90e5ef9a48e8a
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Feuerbrandkontrolle?cHash=84513e29ca3e71da966555236907ecbc
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Feuerungskontrolleur?cHash=b8ed666f3fe9cf2656bc791339935a53
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Feuerwehr%20Jolimont%20%28Delegierter%29?cHash=b3076cab0a31b2fb047a5640dfa03ca8
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Feuerwehr?cHash=1f535e089a5099124a7c5e27c7175b06
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Feuerwehrkommandant%20Jolimont?cHash=a069209e4f56e670e6e4ea58d4538397
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Feuerwehrkommission%20%28Pr%C3%A4sident%29?cHash=9a57ce287bb39b94bab3ed82a42216bb
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Finanzen?cHash=8dda133acd394dbd2a01feda653bbcd5
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Finanzplanung?cHash=bbe4e7141fd3f2288cd2317c063923d9
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Finanzverwaltung?cHash=cccf88bc8f3649452f2bf0996c1a24cf
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Flurwege?cHash=ab4efb61ea6776276d684c9d093f703c
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Fremdenkontrolle?cHash=c410dde459d1a45b40ffe170b8704cf8
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Friedhof?cHash=bc07ea26375bbd68b63c2ea60abbb49d
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/G%C3%BCllenbeauftragter?cHash=f271a591a5928b3dcea5b153e35d056c
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindef%C3%BChrung?cHash=9bc377d7595f5a930dda1080a840fd88
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindepolizei?cHash=f7af4364f16dafccf50c986fc0499849
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindepr%C3%A4sident?cHash=fd8cb1e696eb9a58967ece54ef475cff
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeinderat%20%28Sekret%C3%A4rin%29?cHash=10ea8bf8461f620059fb68fcdc814e78
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeinderat?cHash=b0bfb1211cc74ba2a4012c6c2c992c30
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindeschreiberei%20%28Leitung%29?cHash=ec62490cba242555c726ab520494876c
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindestrassen?cHash=e76bce0f248035a4c4df5a5c42253919
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindeverband%20ARA%20Region%20T%C3%A4uffelen%20%28Abgeordneter%29?cHash=2df242cd4e35e9d8dab2f7aaa907989b
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindeverband%20ARA%20Region%20T%C3%A4uffelen?cHash=fb516e82387b826cb728c8f6f55962c0
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindeverband%20Schulimont%20%28Delegierter%29?cHash=0962e40fe432eb8fa5b0108eed04ce7b
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindeversammlung%20%28Sekret%C3%A4rin%29?cHash=206bfcaaceb20d565eb9ecf5c92e543e
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindeversammlung?cHash=8e5f5d4490ad0cc722da32fe0f44c3a9
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindewald?cHash=902292e1689137e2fd222f06b47da58d
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindewerkmeister%20Stellvertreter?cHash=3196aecd376a8b77d80aef0a82078c60
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gemeindewerkmeister?cHash=e7014933b2e18998dffc85489a7d0243
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gesundheit?cHash=9af02b00c06fbede9420e0eaea2745d5
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Gew%C3%A4sser?cHash=f9e1e734ca145c898792e23bd7b5e9b3
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Hafenwart?cHash=c756215990aa5906488258cdbc62ff12
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Heizungsanlagen?cHash=ffedfa888060f0b2089aa0b9ed981830
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Hundetaxe?cHash=2cde454c83a273899db37ed99e1c0051
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Inkasso?cHash=b4f554b371d7a1e00cc0ed14bbccafbf
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Jahresrechnung?cHash=8efe6ff7fd60f964b6e2a427e98c861e
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Jugendarbeit?cHash=3a3f6e9f4a627c828a7fc54f4178518e
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Kadaverentsorgung?cHash=6c3eef71a31cf22a0c65c03e045cc5b2
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Kommunikation?cHash=12eecd2f367e51938db546a280f68ee8
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Koordination?cHash=69dd58d456ea61dd03b4df24378e1faa
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Kulturelles?cHash=20ba061070293334fc2b79eb4be0c631
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Landwirtschaft?cHash=5d6de6dc3daa0506c2b2ab75e54e15c0
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Liegenschaften%20%28Hochbauten%29?cHash=b3f660751fc21a94662362382cc3075f
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Liegenschaften?cHash=d05cafa6060b5a9449a6c71364d22cb8
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Milit%C3%A4r?cHash=37c8bf7b7098783a7e0323344508679a
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Museen?cHash=f49cde8f50f44dcfcdae90dda855cf24
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Musikschule%20Seeland%20%28Abgeordnete%29?cHash=574f1a4c4784c6b9621fc94b0658164f
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Natur-%20und%20Umwelt?cHash=c7ac1fb02053cc97867dcb922d630d2d
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Oberstufenschulkommission%20Erlach%20%28Mitglied%29?cHash=89fb11f7dc7d9bbc6de7afbc53aff936
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Orts-%20und%20Gemeindepolizei?cHash=ec2c4528448e043be6fd3124ae8a0ca7
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Pachtland?cHash=959033ed322aabc90bc59a9ee7f1c420
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Parkbussen?cHash=e02422d96ef19a2b97852e47d5941d9e
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Personaldienst?cHash=595f115cae75cbb01931c1a5acf71be7
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Raumplanung?cHash=d89e2b9d9c1960908fe109b4f7cd7627
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Rechnungswesen?cHash=647ea303e3cf5e331da848b005589485
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Redaktion%20Webseite?cHash=a5d6cf7865ffa467ecec2354caca420b
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Schulsozialarbeit?cHash=e08d63a285df3634eeae256d53f9be98
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Siegelungsbeauftragte?cHash=2768bf430d35bdbb9c76dede889371f4
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Soziales?cHash=2607a2cc38e6f440d9cba74cf9051016
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/andere%20Schulen?cHash=4c1d3dbcaed5e26d23195f03e3e4ca89
-- https://www.luescherz.ch/wirtschaft/firmenverzeichnis
-
-## https://finsterhennen.ch/
-
-### Neue Seiten
-- https://finsterhennen.ch/
-- https://finsterhennen.ch/entsorgung
-- https://finsterhennen.ch/entsorgung/alteisen-entsorgung
-- https://finsterhennen.ch/entsorgung/altkarton-und-altpapier-entsorgung
-- https://finsterhennen.ch/entsorgung/gruengut-entsorgung
-- https://finsterhennen.ch/entsorgung/hauskehricht
-- https://finsterhennen.ch/entsorgung/kunststoffsammlung
-- https://finsterhennen.ch/index.php?id=64
-- https://finsterhennen.ch/kultur-und-freizeit
-- https://finsterhennen.ch/kultur-und-freizeit/impressionen
-- https://finsterhennen.ch/kultur-und-freizeit/reservationen
-- https://finsterhennen.ch/kultur-und-freizeit/vereine
-- https://finsterhennen.ch/links
-- https://finsterhennen.ch/links/in-und-um-finsterhennen
-- https://finsterhennen.ch/links/soziales
-- https://finsterhennen.ch/news
-- https://finsterhennen.ch/online-schalter
-- https://finsterhennen.ch/online-schalter-1
-- https://finsterhennen.ch/online-schalter/amtliche-dokumente
-- https://finsterhennen.ch/online-schalter/flugblaetter
-- https://finsterhennen.ch/online-schalter/reglemente
-- https://finsterhennen.ch/online-schalter/reglemente-1
-- https://finsterhennen.ch/politik
-- https://finsterhennen.ch/politik/funktionaere
-- https://finsterhennen.ch/politik/gemeinderat
-- https://finsterhennen.ch/politik/gemeindeversammlung
-- https://finsterhennen.ch/politik/kommissionen
-- https://finsterhennen.ch/portraet/ortsplan
-- https://finsterhennen.ch/portraet/willkommen-in-finsterhennen
-- https://finsterhennen.ch/portraet/zahlen-und-fakten
-- https://finsterhennen.ch/schule
-- https://finsterhennen.ch/schule/ferienordnung
-- https://finsterhennen.ch/schule/schulkommission
-- https://finsterhennen.ch/schule/spielgruppe
-- https://finsterhennen.ch/schule/tagesschule
-- https://finsterhennen.ch/subnav/impressum-und-datenschutz
-- https://finsterhennen.ch/subnav/impressum-und-datenschutz/
-- https://finsterhennen.ch/subnav/sitemap
-- https://finsterhennen.ch/verwaltung
-- https://finsterhennen.ch/verwaltung/amtsstellen
-- https://finsterhennen.ch/verwaltung/kontakt
-- https://finsterhennen.ch/verwaltung/team
+### Nicht mehr gefundene Seiten
+- https://www.bruettelen.ch/anlaesseaktuelles/7110635
 
 ## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
 - https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
-### Neue Seiten
+### Nicht mehr gefundene Seiten
 - https://www.treiten.ch/gemeinde-treiten/Gemeinderat/index.php?navid=228709228709
 - https://www.treiten.ch/gemeinde-treiten/Gemeinderat/index.php?navid=500622500622
 - https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/1815138049.php
@@ -599,161 +267,82 @@
 - https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_307812
 - https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_895508
 
-## https://vinelz.ch/
-
-### Neue Seiten
-- https://vinelz.ch/
-- https://vinelz.ch/aktuelles
-- https://vinelz.ch/geschichte
-- https://vinelz.ch/geschichte/geschichte
-- https://vinelz.ch/geschichte/geschichte-in-zahlen
-- https://vinelz.ch/geschichte/historisches-archiv
-- https://vinelz.ch/informationen
-- https://vinelz.ch/informationen/aemter-und-adressen
-- https://vinelz.ch/informationen/aemter-und-adressen/ahv-zweigstelle-jolimont
-- https://vinelz.ch/informationen/aemter-und-adressen/arbeitsvermittlung
-- https://vinelz.ch/informationen/aemter-und-adressen/betreibungsamt-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/bibliothek
-- https://vinelz.ch/informationen/aemter-und-adressen/energieberatung-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/feuerwehr-jolimont
-- https://vinelz.ch/informationen/aemter-und-adressen/grundbuchamt-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/kaminfeger
-- https://vinelz.ch/informationen/aemter-und-adressen/kantonspolizei-bern
-- https://vinelz.ch/informationen/aemter-und-adressen/kesb-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/kibez-kinderbetreuung-region-erlach
-- https://vinelz.ch/informationen/aemter-und-adressen/kindertagesstaetten
-- https://vinelz.ch/informationen/aemter-und-adressen/miet-und-arbeitsrecht
-- https://vinelz.ch/informationen/aemter-und-adressen/muetter-und-vaeterberatung-kanton-bern
-- https://vinelz.ch/informationen/aemter-und-adressen/pass-und-identitaetskartendienst-des-kantons-bern
-- https://vinelz.ch/informationen/aemter-und-adressen/pfadi-hasenburg
-- https://vinelz.ch/informationen/aemter-und-adressen/pro-infirmis-biel-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/pro-senectute-bielbienne-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/regierungsstatthalteramt-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/regionaler-sozialdienst-erlach
-- https://vinelz.ch/informationen/aemter-und-adressen/regionalgericht-berner-jura-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/rotkreuz-fahrdienst-srk
-- https://vinelz.ch/informationen/aemter-und-adressen/spitex-seeland
-- https://vinelz.ch/informationen/aemter-und-adressen/strassenverkehrs-und-schifffahrtsamt-des-kantons-bern
-- https://vinelz.ch/informationen/aemter-und-adressen/verein-pro-fenis-hasenburg
-- https://vinelz.ch/informationen/aemter-und-adressen/verein-pro-fenis-hasenburg-1
-- https://vinelz.ch/informationen/aemter-und-adressen/wagrom
-- https://vinelz.ch/informationen/aemter-und-adressen/wildhut
-- https://vinelz.ch/informationen/aemter-und-adressen/zivilschutzorganisation-bielersee-sued-west
-- https://vinelz.ch/informationen/aemter-und-adressen/zivilstandsamt-seeland
-- https://vinelz.ch/informationen/bildung
-- https://vinelz.ch/informationen/campingplaetze
-- https://vinelz.ch/informationen/gewerbe
-- https://vinelz.ch/informationen/kirche
-- https://vinelz.ch/informationen/tourismus
-- https://vinelz.ch/informationen/vereine
-- https://vinelz.ch/informationen/vinelz-in-zahlen
-- https://vinelz.ch/online-schalter
-- https://vinelz.ch/online-schalter/ahv-zweigstelle
-- https://vinelz.ch/online-schalter/bauland-gebaeude-und-wohnungen
-- https://vinelz.ch/online-schalter/bauwesen
-- https://vinelz.ch/online-schalter/betreuungsgutscheine
-- https://vinelz.ch/online-schalter/bootshafen
-- https://vinelz.ch/online-schalter/entsorgung
-- https://vinelz.ch/online-schalter/formulare
-- https://vinelz.ch/online-schalter/gemeindeinfo
-- https://vinelz.ch/online-schalter/hundehaltung
-- https://vinelz.ch/online-schalter/notfalltreffpunkt
-- https://vinelz.ch/online-schalter/reglemente
-- https://vinelz.ch/online-schalter/verkauf
-- https://vinelz.ch/online-schalter/vermietung
-- https://vinelz.ch/online-schalter/waermeverbund
-- https://vinelz.ch/projekte
-- https://vinelz.ch/standard-titel/standard-titel
-- https://vinelz.ch/subnav/anmeldeformular-warteliste-bootshafen
-- https://vinelz.ch/subnav/impressum
-- https://vinelz.ch/subnav/kontakt
-- https://vinelz.ch/subnav/links
-- https://vinelz.ch/subnav/sitemap
-- https://vinelz.ch/veranstaltungen
-- https://vinelz.ch/veranstaltungen/alte-landi
-- https://vinelz.ch/veranstaltungen/dorfverein
-- https://vinelz.ch/veranstaltungen/feldschuetzengesellschaft
-- https://vinelz.ch/veranstaltungen/gemeinde
-- https://vinelz.ch/veranstaltungen/kirchgemeinde
-- https://vinelz.ch/veranstaltungen/landfrauenverein
-- https://vinelz.ch/veranstaltungen/turnverein
-- https://vinelz.ch/veranstaltungen/waldspielgruppe
-- https://vinelz.ch/verwaltung
-- https://vinelz.ch/verwaltung/behoerden-kommissionen
-- https://vinelz.ch/verwaltung/gemeindearbeiter
-- https://vinelz.ch/verwaltung/gemeinderat
-- https://vinelz.ch/verwaltung/gemeindeversammlung
-- https://vinelz.ch/verwaltung/verwaltungspersonal
-
 ## https://www.ins.ch/
 
 ### Geänderte Seiten
-- https://www.ins.ch/
-- https://www.ins.ch/?fnsContrast=1
-- https://www.ins.ch/de/
-- https://www.ins.ch/de/?fnsContrast=1
 - https://www.ins.ch/de/aktuelles/
-- https://www.ins.ch/de/onlineschalter/downloads/
-- https://www.ins.ch/de/politik/abstimmungen-und-wahlen/
-- https://www.ins.ch/de/politik/parteien/
-- https://www.ins.ch/de/sitemap/
-- https://www.ins.ch/de/veranstaltungen/
+- https://www.ins.ch/de/aktuelles/archiv.php
+- https://www.ins.ch/de/aktuelles/meldungen/Ressortverteilung-Gemeinderat.php
+- https://www.ins.ch/de/aktuelles/meldungen/Silvestervorstellung-Kino.php
+- https://www.ins.ch/de/aktuelles/meldungen/Weihnachtsbaumverkauf.php
+- https://www.ins.ch/de/aktuelles/meldungen/schliessung-gemeindeverwaltung.php
+- https://www.ins.ch/de/barrierefrei/
+- https://www.ins.ch/de/datenschutz/
+- https://www.ins.ch/de/datenschutz/nutzungsbedingungen.php
+- https://www.ins.ch/de/impressum/
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=1
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=3
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=4
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=6
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=7
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=8
 - https://www.ins.ch/de/verwaltung/dienstleistungen/
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?fnsContrast=1
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=B
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=C
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=D
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=E
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=F
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=G
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=H
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=I
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=J
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=K
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=N
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=O
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Q
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=R
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=S
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=T
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=U
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=V
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=W
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=X
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Y
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Z
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=10
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=11
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=110
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=118
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=119
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=12
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=137
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=14
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=149
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=151
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=152
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=155
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=171
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=173
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=181
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=201
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=202
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=206
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=21
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=213
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=214
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=25
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=27
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=32
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=37
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=39
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=4
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=48
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=5
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=50
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=51
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=59
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=6
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=60
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=64
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=66
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=7
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=72
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=75
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=76
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=79
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=8
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=80
-
-### Neue Seiten
-- https://www.ins.ch/de/aktuelles/meldungen/schliessung-gemeindeverwaltung.php
-
-### Nicht mehr gefundene Seiten
-- https://www.ins.ch/de/aktuelles/meldungen/Stromversorgung.php
-- https://www.ins.ch/de/gemeinde/wirtschaft-und-gewerbe/detail/detail.php
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=41
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=83
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=89
 
 ## https://www.erlach.ch/de/
 
 ### Geänderte Seiten
-- https://www.erlach.ch/de/
-- https://www.erlach.ch/de/abfallwirtschaft/?navid=291019291019
-- https://www.erlach.ch/de/abfallwirtschaft/?navid=872415872415
-- https://www.erlach.ch/de/abfallwirtschaft/index.php
-- https://www.erlach.ch/de/aktuelles/
-- https://www.erlach.ch/de/aktuelles/meldungen/LEG.php
 - https://www.erlach.ch/de/barrierefrei/
 - https://www.erlach.ch/de/datenschutz/
 - https://www.erlach.ch/de/datenschutz/index.php
 - https://www.erlach.ch/de/datenschutz/nutzungsbedingungen.php
-- https://www.erlach.ch/de/veranstaltungen/
 - https://www.erlach.ch/de/veranstaltungen/591_bar
 - https://www.erlach.ch/de/veranstaltungen/677_-quot;ich-bin-meine-mutter-quot;-erz%C3%A4hltheater-von-andreas-schertenleib-im-rahmen-des-projektes---quot;sagen-geschichten-geschichte?-quot;
 - https://www.erlach.ch/de/veranstaltungen/678_abschluss--quot;sagen-geschichten-geschichte?-quot;---lesung,-musik-und-worte
@@ -765,76 +354,6 @@
 - https://www.erlach.ch/de/verwaltung/lebenslagen/29_n%C3%BCtzliche-links
 - https://www.erlach.ch/de/verwaltung/lebenslagen/49_reservationen
 
-### Neue Seiten
-- https://www.erlach.ch/de/aktuelles/meldungen/Bauarbeiten-Gostel.php
-
-### Nicht mehr gefundene Seiten
-- https://www.erlach.ch/de/aktuelles/meldungen/oeff-Mitwirkung-Gravure.php
-
-## https://tschugg.ch/
-
-### Neue Seiten
-- https://tschugg.ch/
-- https://tschugg.ch/aktuell/informationen-und-termine
-- https://tschugg.ch/bildung/bibliothek
-- https://tschugg.ch/bildung/kindergarten-primarschule
-- https://tschugg.ch/bildung/musikschule-seeland
-- https://tschugg.ch/bildung/oberstufenschule
-- https://tschugg.ch/bildung/spielgruppe
-- https://tschugg.ch/bildung/tagesschule
-- https://tschugg.ch/energie-und-verkehr/energie
-- https://tschugg.ch/energie-und-verkehr/oeffentlicher-verkehr
-- https://tschugg.ch/freizeit-und-tourismus/attraktionen
-- https://tschugg.ch/freizeit-und-tourismus/mehrzweckgebaeude
-- https://tschugg.ch/freizeit-und-tourismus/rebbau-in-tschugg
-- https://tschugg.ch/freizeit-und-tourismus/swin-golf
-- https://tschugg.ch/freizeit-und-tourismus/vereine
-- https://tschugg.ch/freizeit-und-tourismus/wanderung-jolimont
-- https://tschugg.ch/gemeindeverwaltung/ahv-zweigstelle-jolimont
-- https://tschugg.ch/gemeindeverwaltung/gemeindepersonal
-- https://tschugg.ch/gemeindeverwaltung/gemeindeverwaltung
-- https://tschugg.ch/gemeindeverwaltung/mitteilungsblatt
-- https://tschugg.ch/gemeindeverwaltung/wichtige-adressen
-- https://tschugg.ch/gewerbe/lokales-gewerbe
-- https://tschugg.ch/gewerbe/rehaklinik-tschugg
-- https://tschugg.ch/index.php?id=14
-- https://tschugg.ch/notfalltreffpunkte
-- https://tschugg.ch/notfalltreffpunkte/
-- https://tschugg.ch/online-schalter/abfallentsorgung
-- https://tschugg.ch/online-schalter/bauwesen
-- https://tschugg.ch/online-schalter/betreuungsgutscheine
-- https://tschugg.ch/online-schalter/formulare-gemeinde-und-kanton
-- https://tschugg.ch/online-schalter/kulturlegi
-- https://tschugg.ch/online-schalter/oereb-kataster
-- https://tschugg.ch/online-schalter/paesse-und-identitaetskarten
-- https://tschugg.ch/online-schalter/reglemente-und-dokumente-gemeinde-tschugg
-- https://tschugg.ch/online-schalter/senderliste-upc
-- https://tschugg.ch/politik/gemeinderat
-- https://tschugg.ch/politik/gemeindeversammlung
-- https://tschugg.ch/politik/kommissionen
-- https://tschugg.ch/portraet/geschichte
-- https://tschugg.ch/portraet/uebersicht
-- https://tschugg.ch/portraet/zahlen-und-fakten
-- https://tschugg.ch/soziales-und-gesundheit/blaues-kreuz-bern
-- https://tschugg.ch/soziales-und-gesundheit/kantonspolizei
-- https://tschugg.ch/soziales-und-gesundheit/katholische-pfarrei-ins-taeuffelen
-- https://tschugg.ch/soziales-und-gesundheit/muetter-und-vaeterberatung
-- https://tschugg.ch/soziales-und-gesundheit/reformierte-kirche-erlach-tschugg
-- https://tschugg.ch/soziales-und-gesundheit/regionaler-sozialdienst-erlach
-- https://tschugg.ch/soziales-und-gesundheit/rotkreuzfahrdienst
-- https://tschugg.ch/soziales-und-gesundheit/selbsthilfe-be
-- https://tschugg.ch/soziales-und-gesundheit/tageseltern-region-erlach
-- https://tschugg.ch/subnav/impressum-und-datenschutz
-- https://tschugg.ch/subnav/kontakt
-- https://tschugg.ch/subnav/links
-- https://tschugg.ch/subnav/sitemap
-- https://tschugg.ch/veranstaltungen/gemeindetag
-- https://tschugg.ch/veranstaltungen/region
-- https://tschugg.ch/veranstaltungen/tschugg
-- https://tschugg.ch/wohnen/immobilienmarkt
-- https://tschugg.ch/wohnen/interaktive-karte
-- https://tschugg.ch/wohnen/zonenplan
-
 ## https://www.gampelen.ch/
 
 ### Geänderte Seiten
@@ -842,7 +361,7 @@
 
 ## https://www.fraeschels.ch/
 
-### Geänderte Seiten
+### Nicht mehr gefundene Seiten
 - https://www.fraeschels.ch/
 - https://www.fraeschels.ch/aktuelles
 - https://www.fraeschels.ch/aktuelles/page/2
@@ -850,21 +369,151 @@
 - https://www.fraeschels.ch/aktuelles/page/4
 - https://www.fraeschels.ch/aktuelles/page/5
 - https://www.fraeschels.ch/aktuelles/page/6
+- https://www.fraeschels.ch/datenschutz
+- https://www.fraeschels.ch/gemeinde/abfallentsorgung
+- https://www.fraeschels.ch/gemeinde/bevoelkerungsschutz-zsa
+- https://www.fraeschels.ch/gemeinde/feuerwehr
+- https://www.fraeschels.ch/gemeinde/friedhof
+- https://www.fraeschels.ch/gemeinde/kinder-jugendarbeit
+- https://www.fraeschels.ch/gemeinde/kultur-vereine
+- https://www.fraeschels.ch/gemeinde/lageplan
+- https://www.fraeschels.ch/gemeinde/natur-freizeit
+- https://www.fraeschels.ch/gemeinde/portrait
+- https://www.fraeschels.ch/gemeinde/schule
+- https://www.fraeschels.ch/gemeinde/wasser/abwasser
+- https://www.fraeschels.ch/gemeinde/wasser/trinkwasser
+- https://www.fraeschels.ch/gemeindeinfo
+- https://www.fraeschels.ch/gemeindeinfo/page/2
+- https://www.fraeschels.ch/gemeindeinfo/page/3
+- https://www.fraeschels.ch/gemeindeinfo/page/4
 - https://www.fraeschels.ch/gemeindeversammlung
 - https://www.fraeschels.ch/gemeindeversammlung?tx_news_pi1%5B%40widget_0%5D%5BcurrentPage%5D=2&cHash=98030354438bdf4065899ff4fae38d9b
 - https://www.fraeschels.ch/gemeindeversammlung?tx_news_pi1%5B%40widget_0%5D%5BcurrentPage%5D=3&cHash=d5b8a3623451c42cbb2bfbd36f6ac448
-
-### Neue Seiten
+- https://www.fraeschels.ch/impressum
+- https://www.fraeschels.ch/news/administrative-aushilfskraft-fuer-verwaltungsarbeiten-gesucht
+- https://www.fraeschels.ch/news/ausserordentliche-gemeindeversammlung-vom-22102019
+- https://www.fraeschels.ch/news/bericht-ueber-die-gemeindefinanzen-amt-fuer-gemeinden
+- https://www.fraeschels.ch/news/digitalisierung-der-baubewilligungsverfahren-vollstaendig-elektronische-bearbeitung-ab-anfang-202
+- https://www.fraeschels.ch/news/einladung-informationsanlass-planung-zukunft-wasserversorgung-06042023
+- https://www.fraeschels.ch/news/ergaenzungswahl-gemeinderat
+- https://www.fraeschels.ch/news/ergebnisse-nationalratswahl-221023
+- https://www.fraeschels.ch/news/ergebnisse-staenderatswahl-2-wg-121123
+- https://www.fraeschels.ch/news/ergebnisse-staenderatswahl-221023
+- https://www.fraeschels.ch/news/feuerverbot-ausserhalb-der-waldgebiete-aufgehoben
+- https://www.fraeschels.ch/news/gemeindeinfo-01-2026
+- https://www.fraeschels.ch/news/gemeindeinfo-02-2026
+- https://www.fraeschels.ch/news/gemeindeinfo-03-2026
+- https://www.fraeschels.ch/news/gemeindeinfo-1-21
+- https://www.fraeschels.ch/news/gemeindeinfo-1-22
+- https://www.fraeschels.ch/news/gemeindeinfo-1-23
+- https://www.fraeschels.ch/news/gemeindeinfo-1-24
+- https://www.fraeschels.ch/news/gemeindeinfo-1-25
+- https://www.fraeschels.ch/news/gemeindeinfo-2-20
+- https://www.fraeschels.ch/news/gemeindeinfo-2-21
+- https://www.fraeschels.ch/news/gemeindeinfo-2-22
+- https://www.fraeschels.ch/news/gemeindeinfo-2-23
+- https://www.fraeschels.ch/news/gemeindeinfo-2-24
+- https://www.fraeschels.ch/news/gemeindeinfo-2-25
+- https://www.fraeschels.ch/news/gemeindeinfo-3-20
+- https://www.fraeschels.ch/news/gemeindeinfo-3-21
+- https://www.fraeschels.ch/news/gemeindeinfo-3-22
+- https://www.fraeschels.ch/news/gemeindeinfo-3-23
+- https://www.fraeschels.ch/news/gemeindeinfo-3-24
+- https://www.fraeschels.ch/news/gemeindeinfo-3-25
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-01122022
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-02052012
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-02052013
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-02122010
 - https://www.fraeschels.ch/news/gemeindeversammlung-vom-03122014
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-05052011
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-07122020
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-08092020
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-09122019
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-09122021
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-10122018
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-10122026
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-18122025
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-21-april-2021
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-21052019
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-22112012
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-23052022
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-25112013
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-28042014
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-28052025
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-28052026
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-281124
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-290524
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-301123
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-36
+- https://www.fraeschels.ch/news/genehmigungsentscheid-ortsplanung-fraeschels
+- https://www.fraeschels.ch/news/gesamtrevision-der-ortsplanung-2-oeffentliche-auflage
+- https://www.fraeschels.ch/news/geschlossene-gemeindeverwaltung-ueber-die-feiertage-vom-24122026-bis-und-mit-05012027
+- https://www.fraeschels.ch/news/gr-wahlen-legislatur-2026-2031-eidg-abstimmung-08032026
+- https://www.fraeschels.ch/news/hochwasserschutz-und-revitalisierung-grosses-moos
+- https://www.fraeschels.ch/news/info-befall-buchsbaumzuensler-schaedling
+- https://www.fraeschels.ch/news/information-biometrische-identitaetskarte
+- https://www.fraeschels.ch/news/informationen-zu-op-infoveranstaltung-trinkwasser-feuerverbot
+- https://www.fraeschels.ch/news/informationsveranstaltung-zur-ortsplanungsrevsion
+- https://www.fraeschels.ch/news/kantonale-veranstaltung-zum-internationalen-tag-der-betreuenden-und-pflegenden-angehoerigen
+- https://www.fraeschels.ch/news/konstituierung-des-gemeinderates
+- https://www.fraeschels.ch/news/neue-stimmabgabe-ab-27-september-2026
+- https://www.fraeschels.ch/news/oeffentliche-auflage-gesamtrevision-der-ortsplanung
+- https://www.fraeschels.ch/news/protokoll-1-dv-gvb-240523
+- https://www.fraeschels.ch/news/protokoll-dv-gvb-051125-provisorische-fassung
+- https://www.fraeschels.ch/news/protokoll-dv-gvb-110626-provisorische-fassung
+- https://www.fraeschels.ch/news/protokoll-dv-gvb-121023
+- https://www.fraeschels.ch/news/protokoll-dv-gvb-vom-05112026-provisorische-fassung
+- https://www.fraeschels.ch/news/protokoll-dv-soziale-dienste-see-280923
+- https://www.fraeschels.ch/news/protokoll-eidg-abstimmung-241124
+- https://www.fraeschels.ch/news/protokoll-eidg-abstimmung-250922
+- https://www.fraeschels.ch/news/protokoll-eidg-abstimmung-vom-14062026
+- https://www.fraeschels.ch/news/protokoll-eidg-abstimmung-vom-27092026
+- https://www.fraeschels.ch/news/protokoll-eidg-abstimmung-vom-29112026
+- https://www.fraeschels.ch/news/protokoll-gemeindeversammlung-vom-28052026-vor-genehmigung-gv
+- https://www.fraeschels.ch/news/protokoll-gv-01122022
+- https://www.fraeschels.ch/news/protokoll-gv-23052022
+- https://www.fraeschels.ch/news/protokoll-gv-250523
+- https://www.fraeschels.ch/news/protokoll-gv-280525
+- https://www.fraeschels.ch/news/protokoll-gv-281124
+- https://www.fraeschels.ch/news/protokoll-gv-290524
+- https://www.fraeschels.ch/news/protokoll-gv-30112023
+- https://www.fraeschels.ch/news/protokoll-gv-vom-18122025-vor-genehmigung-gv
+- https://www.fraeschels.ch/news/protokoll-kant-abstimmung-121123
+- https://www.fraeschels.ch/news/protokoll-kant-abstimmung-vom-26042026
+- https://www.fraeschels.ch/news/protokoll-kant-wahlen-vom-08112026
+- https://www.fraeschels.ch/news/protokoll-kant-wahlen-vom-29112026
 - https://www.fraeschels.ch/news/protokoll-zur-gemeindeversammlung-vom-10122026-vor-genehmigung-durch-gv
-
-### Nicht mehr gefundene Seiten
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-11122017
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-28052018
+- https://www.fraeschels.ch/news/protokolle-abstimmungen-180623
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-090225
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-090624
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-220924
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-280925
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-301125
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmungen-030324
+- https://www.fraeschels.ch/news/statuten-soziale-dienste-ab-01012026
+- https://www.fraeschels.ch/news/unterlagen-und-informationen-zur-infoveranstaltung-op-revision-vom-26112026
+- https://www.fraeschels.ch/news/wichtig-wasserversorgung-der-gemeinde
+- https://www.fraeschels.ch/ortsplanung
+- https://www.fraeschels.ch/politik/gemeinderat
+- https://www.fraeschels.ch/politik/gemeinderat/ratsmitglieder
+- https://www.fraeschels.ch/politik/gemeindeversammlung
+- https://www.fraeschels.ch/politik/kommissionen
+- https://www.fraeschels.ch/politik/wahlen-abstimmungen
+- https://www.fraeschels.ch/politik/wahlen-abstimmungen/stimmabgabe
+- https://www.fraeschels.ch/service
+- https://www.fraeschels.ch/service/links
+- https://www.fraeschels.ch/service/reglemente
+- https://www.fraeschels.ch/service/richtlinien
+- https://www.fraeschels.ch/sitemap
+- https://www.fraeschels.ch/verwaltung
+- https://www.fraeschels.ch/verwaltung/bauwesen
+- https://www.fraeschels.ch/verwaltung/dienstleistungen
+- https://www.fraeschels.ch/verwaltung/einwohnerkontrolle
+- https://www.fraeschels.ch/verwaltung/finanzielles
 
 ## https://www.kerzers.ch/
 
-### Neue Seiten
+### Nicht mehr gefundene Seiten
 - https://www.kerzers.ch/
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/15
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/425/eventdate/341
