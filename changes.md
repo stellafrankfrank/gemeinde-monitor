@@ -1,42 +1,31 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.ligerz.ch/
+## https://www.sutz-lattrigen.ch/de/
 
 ### Geänderte Seiten
-- https://www.ligerz.ch/datenschutz
-
-## https://www.jens.ch/de/willkommen/
-
-### Geänderte Seiten
-- https://www.jens.ch/de/aktuell/agenda/
-- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=12&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=68835b0ca2f2830d0ff9610206c1abfe
-- https://www.jens.ch/de/aktuell/news/news-details/protokoll-der-gemeindeversammlung/
-- https://www.jens.ch/de/leben-freizeit/agenda/
-- https://www.jens.ch/de/willkommen/
+- https://www.sutz-lattrigen.ch/de/
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/?navid=843225843225
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/?navid=900528900528
 
 ### Neue Seiten
-- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=105&cHash=9c280bee1c667757aa0bcc14ae2095f0
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=519
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=520
 
 ### Nicht mehr gefundene Seiten
-- https://www.jens.ch/de/aktuell/agenda/details/gruenabfuhr/
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=465
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=506
 
 ## https://hermrigen.ch/
 
 ### Geänderte Seiten
-- https://hermrigen.ch/aktuelles/
 - https://hermrigen.ch/kontakt/
-- https://hermrigen.ch/verwaltung/
-- https://hermrigen.ch/verwaltung/downloads/
-
-### Neue Seiten
-- https://hermrigen.ch/wahlausschuss-2027/
 
 ## https://www.moerigen.ch/
 
 ### Geänderte Seiten
 - https://www.moerigen.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.moerigen.ch/?Abstimmungen_=&Wahlen=
 - https://www.moerigen.ch/?Pressemitteilung=
 - https://www.moerigen.ch/abstimmungen-wahlen-0
@@ -223,21 +212,62 @@
 
 ### Geänderte Seiten
 - https://www.walperswil.ch/de/aktuelles/dorfzyt/
+- https://www.walperswil.ch/de/verwaltung/abteilungen/
+- https://www.walperswil.ch/de/verwaltung/onlineschalter.php
 
 ### Neue Seiten
-- https://www.walperswil.ch/de/aktuelles/dorfzyt/?searchTerm=&pageId=2
+- https://www.walperswil.ch/de/aktuelles/dorfzyt/?pageId=2
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=1
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=10
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=11
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=12
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=3
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=5
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=6
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=7
+- https://www.walperswil.ch/de/verwaltung/abteilungen/detail/detail.php?i=8
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=1
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=10
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=12
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=13
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=14
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=29
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=30
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=9
 
 ### Nicht mehr gefundene Seiten
-- https://www.walperswil.ch/de/aktuelles/dorfzyt/?pageId=2
+- https://www.walperswil.ch/de/aktuelles/dorfzyt/?searchTerm=&pageId=2
+- https://www.walperswil.ch/de/verwaltung/abteilungen/10_weta-bus
+- https://www.walperswil.ch/de/verwaltung/abteilungen/11_hauswart-schulanlage
+- https://www.walperswil.ch/de/verwaltung/abteilungen/12_einwohner----fremdenkontrolle
+- https://www.walperswil.ch/de/verwaltung/abteilungen/1_gemeindeschreiberei
+- https://www.walperswil.ch/de/verwaltung/abteilungen/3_ahv-zweigstelle
+- https://www.walperswil.ch/de/verwaltung/abteilungen/5_finanzverwaltung
+- https://www.walperswil.ch/de/verwaltung/abteilungen/6_bauverwaltung
+- https://www.walperswil.ch/de/verwaltung/abteilungen/7_schulsekretariat
+- https://www.walperswil.ch/de/verwaltung/abteilungen/8_steuerb%C3%BCro
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/10_ausweis-%C3%BCber-den-registrierten-familienstand---bestellen
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/12_heirat-und-eingetragene-partnerschaft
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/13_familienausweis---bestellen
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/14_personenstandsausweis---bestellen
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/1_abfallentsorgung
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/20_m%C3%BCtter--und-v%C3%A4terberatungsstelle---informationen-einholen
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/2_ahv-zweigstelle---informationen-
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/32_jugendfachstelle
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/40_versichertenausweis-(ahv-karte)---bestellen
+- https://www.walperswil.ch/de/verwaltung/dienstleistungen/9_pass-und-identit%C3%A4tskarte
 
 ## https://hagneck.ch/
 
 ### Geänderte Seiten
+- https://hagneck.ch/aktuelles/
 - https://hagneck.ch/kontakt/
 
 ## https://www.siselen.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.siselen.ch/
 - https://www.siselen.ch/12
 - https://www.siselen.ch/aktuell
@@ -290,7 +320,7 @@
 
 ## https://www.luescherz.ch/startseite
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.luescherz.ch/aktuell/luescherzer-info
 - https://www.luescherz.ch/aktuell/neophyten
 - https://www.luescherz.ch/aktuell/news
@@ -443,7 +473,7 @@
 
 ## https://finsterhennen.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://finsterhennen.ch/
 - https://finsterhennen.ch/entsorgung
 - https://finsterhennen.ch/entsorgung/alteisen-entsorgung
@@ -487,20 +517,12 @@
 - https://finsterhennen.ch/verwaltung/kontakt
 - https://finsterhennen.ch/verwaltung/team
 
-## https://www.bruettelen.ch/
-
-### Geänderte Seiten
-- https://www.bruettelen.ch/datenschutz
-
-### Neue Seiten
-- https://www.bruettelen.ch/publikationendf/590654
-
 ## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
 - https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.treiten.ch/gemeinde-treiten/Gemeinderat/index.php?navid=228709228709
 - https://www.treiten.ch/gemeinde-treiten/Gemeinderat/index.php?navid=500622500622
 - https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/1815138049.php
@@ -579,7 +601,7 @@
 
 ## https://vinelz.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://vinelz.ch/
 - https://vinelz.ch/aktuelles
 - https://vinelz.ch/geschichte
@@ -671,80 +693,52 @@
 - https://www.ins.ch/de/
 - https://www.ins.ch/de/?fnsContrast=1
 - https://www.ins.ch/de/aktuelles/
-- https://www.ins.ch/de/aktuelles/archiv.php
-- https://www.ins.ch/de/aktuelles/meldungen/Ressortverteilung-Gemeinderat.php
-- https://www.ins.ch/de/aktuelles/meldungen/Stromversorgung.php
-- https://www.ins.ch/de/aktuelles/meldungen/Weihnachtsbaumverkauf.php
-- https://www.ins.ch/de/barrierefrei/
-- https://www.ins.ch/de/datenschutz/
-- https://www.ins.ch/de/datenschutz/nutzungsbedingungen.php
-- https://www.ins.ch/de/impressum/
+- https://www.ins.ch/de/onlineschalter/downloads/
+- https://www.ins.ch/de/politik/abstimmungen-und-wahlen/
+- https://www.ins.ch/de/politik/parteien/
 - https://www.ins.ch/de/sitemap/
 - https://www.ins.ch/de/veranstaltungen/
-- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=1
-- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=3
-- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=4
-- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=6
-- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=7
 - https://www.ins.ch/de/verwaltung/dienstleistungen/
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?fnsContrast=1
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=B
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=C
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=D
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=E
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=F
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=G
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=H
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=I
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=J
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=K
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=N
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=O
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Q
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=R
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=S
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=T
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=U
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=V
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=W
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=X
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Y
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=10
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=11
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=110
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=118
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=119
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Z
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=12
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=137
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=14
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=149
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=151
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=152
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=155
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=171
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=173
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=181
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=201
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=202
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=206
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=21
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=213
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=25
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=27
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=32
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=37
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=39
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=4
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=41
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=5
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=50
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=51
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=59
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=6
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=60
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=64
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=7
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=72
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=75
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=76
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=8
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=80
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=83
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=89
 
 ### Neue Seiten
-- https://www.ins.ch/de/aktuelles/meldungen/Silvestervorstellung-Kino.php
-- https://www.ins.ch/de/gemeinde/wirtschaft-und-gewerbe/detail/detail.php
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2066
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2215
+- https://www.ins.ch/de/aktuelles/meldungen/schliessung-gemeindeverwaltung.php
 
 ### Nicht mehr gefundene Seiten
-- https://www.ins.ch/de/aktuelles/meldungen/stelle-fachmann-betriebsunterhalt.php
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2049
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2204
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=145
+- https://www.ins.ch/de/aktuelles/meldungen/Stromversorgung.php
+- https://www.ins.ch/de/gemeinde/wirtschaft-und-gewerbe/detail/detail.php
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=41
 
 ## https://www.erlach.ch/de/
 
@@ -752,150 +746,34 @@
 - https://www.erlach.ch/de/
 - https://www.erlach.ch/de/abfallwirtschaft/?navid=291019291019
 - https://www.erlach.ch/de/abfallwirtschaft/?navid=872415872415
-- https://www.erlach.ch/de/abfallwirtschaft/abfallkalender/
-- https://www.erlach.ch/de/abfallwirtschaft/abfallsammelstellen/
 - https://www.erlach.ch/de/abfallwirtschaft/index.php
 - https://www.erlach.ch/de/aktuelles/
-- https://www.erlach.ch/de/aktuelles/kulturpreis-2025/
-- https://www.erlach.ch/de/aktuelles/meldungen/Medienmitteilung-Gemeindeversammlung.php
-- https://www.erlach.ch/de/aktuelles/meldungen/oeff-Mitwirkung-Gravure.php
-- https://www.erlach.ch/de/aktuelles/offene-stellen/
-- https://www.erlach.ch/de/aktuelles/stedtliinfo/
+- https://www.erlach.ch/de/aktuelles/meldungen/LEG.php
 - https://www.erlach.ch/de/barrierefrei/
-- https://www.erlach.ch/de/bildung-soziales/
-- https://www.erlach.ch/de/bildung-soziales/bildung/
-- https://www.erlach.ch/de/bildung-soziales/kinder-jugend/
-- https://www.erlach.ch/de/bildung-soziales/kinder-jugend/kindertagesstaette-verein-kinderhaus-erlach/
-- https://www.erlach.ch/de/bildung-soziales/kinder-jugend/roja-jugendarbeit/
-- https://www.erlach.ch/de/bildung-soziales/soziales/
-- https://www.erlach.ch/de/bildung-soziales/soziales/Schulsozialarbeit-Region-Erlach/
-- https://www.erlach.ch/de/bildung-soziales/soziales/formulare/
-- https://www.erlach.ch/de/bildung-soziales/soziales/kulturlegi/
 - https://www.erlach.ch/de/datenschutz/
 - https://www.erlach.ch/de/datenschutz/index.php
 - https://www.erlach.ch/de/datenschutz/nutzungsbedingungen.php
-- https://www.erlach.ch/de/gemeinde-wirtschaft/
-- https://www.erlach.ch/de/gemeinde-wirtschaft/gemeinde/ueber-uns/?navid=723458723458
-- https://www.erlach.ch/de/gemeinde-wirtschaft/gemeinde/ueber-uns/?navid=865761865761
-- https://www.erlach.ch/de/gemeinde-wirtschaft/gemeinde/ueber-uns/geschichte/
-- https://www.erlach.ch/de/gemeinde-wirtschaft/gemeinde/ueber-uns/videos-fotos/
-- https://www.erlach.ch/de/gemeinde-wirtschaft/gemeinde/ueber-uns/zahlen-fakten/
-- https://www.erlach.ch/de/gemeinde-wirtschaft/invasive-neophyten/
-- https://www.erlach.ch/de/gemeinde-wirtschaft/wirtschaft/
-- https://www.erlach.ch/de/impressum/
-- https://www.erlach.ch/de/kontakt/
-- https://www.erlach.ch/de/kontakte/?kategorie_id=1&navid=843822843822
-- https://www.erlach.ch/de/kontakte/?kategorie_id=8&navid=646780646780
-- https://www.erlach.ch/de/login/
-- https://www.erlach.ch/de/politik-verwaltung/
-- https://www.erlach.ch/de/politik-verwaltung/politik/
-- https://www.erlach.ch/de/politik-verwaltung/politik/abstimmungen-wahlen/
-- https://www.erlach.ch/de/politik-verwaltung/politik/datenschutzaufsichtsstelle-der-gemeinde-erlach/
-- https://www.erlach.ch/de/politik-verwaltung/politik/gemeinderat/leitbilder-legislaturplan/
-- https://www.erlach.ch/de/politik-verwaltung/politik/gemeindeversammlung/
-- https://www.erlach.ch/de/politik-verwaltung/politik/nachhaltige-entwicklung-energie/
-- https://www.erlach.ch/de/politik-verwaltung/politik/rechnungspruefungsorgan/
-- https://www.erlach.ch/de/politik/cdws/gremien.php
-- https://www.erlach.ch/de/politik/cdws/gremium.php?gid=384c2d0c843c4ac39247af40e9ae5988
-- https://www.erlach.ch/de/politik/cdws/mitglieder.php
-- https://www.erlach.ch/de/politik/cdws/parteien.php
-- https://www.erlach.ch/de/sitemap/
-- https://www.erlach.ch/de/tourismus/
-- https://www.erlach.ch/de/tourismus/index.php
-- https://www.erlach.ch/de/tourismus/parkierung/?navid=234412234412
-- https://www.erlach.ch/de/tourismus/parkierung/?navid=698149698149
-- https://www.erlach.ch/de/tourismus/parkierung/index.php
-- https://www.erlach.ch/de/tourismus/sehenswuerdigkeiten/
-- https://www.erlach.ch/de/tourismus/winterstandplatz-lochmatte/?navid=197100197100
-- https://www.erlach.ch/de/tourismus/winterstandplatz-lochmatte/?navid=578171578171
-- https://www.erlach.ch/de/unternehmensverzeichnis/
-- https://www.erlach.ch/de/unternehmensverzeichnis/?kategorie_id=2
 - https://www.erlach.ch/de/veranstaltungen/
 - https://www.erlach.ch/de/veranstaltungen/591_bar
 - https://www.erlach.ch/de/veranstaltungen/677_-quot;ich-bin-meine-mutter-quot;-erz%C3%A4hltheater-von-andreas-schertenleib-im-rahmen-des-projektes---quot;sagen-geschichten-geschichte?-quot;
 - https://www.erlach.ch/de/veranstaltungen/678_abschluss--quot;sagen-geschichten-geschichte?-quot;---lesung,-musik-und-worte
 - https://www.erlach.ch/de/veranstaltungen/679_offene-t%C3%BCre---h%C3%B6rstationen---ausschnitte-der-gesammelten-lebensgeschichten
 - https://www.erlach.ch/de/veranstaltungen/681_offene-t%C3%BCre---h%C3%B6rstationen---ausschnitte-der-gesammelten-lebensgeschichten
-- https://www.erlach.ch/de/vereinsverzeichnis/
-- https://www.erlach.ch/de/verwaltung/
-- https://www.erlach.ch/de/verwaltung/abteilungen/
-- https://www.erlach.ch/de/verwaltung/abteilungen/15_tourismusb%C3%BCro
 - https://www.erlach.ch/de/verwaltung/abteilungen/1_gemeindeschreiberei
-- https://www.erlach.ch/de/verwaltung/abteilungen/2_einwohnerkontrolle
-- https://www.erlach.ch/de/verwaltung/abteilungen/5_regionaler-sozialdienst-erlach
-- https://www.erlach.ch/de/verwaltung/abteilungen/5_sozialabteilung---regionaler-sozialdienst-erlach
-- https://www.erlach.ch/de/verwaltung/abteilungen/6_bildung
-- https://www.erlach.ch/de/verwaltung/abteilungen/9_stedtlibibliothek-erlach
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/108_tagesschule-und-kindertagesst%C3%A4tte
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/110_betreuungsgutscheine
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/121_spielgruppen---jugendarbeit
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/122_musikschule
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/123_bootshafen
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/124_camping
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/33_kinderbetreuung-ausserhalb-der-schulstunden
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/39_altersrente-(ahv)-anmelden
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/40_versichertenausweis-(ahv-karte)-bestellen
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/41_sozialhilfe
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/45_suchthilfe-und-pr%C3%A4vention
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/48_basisstufe---primarschule-erlach
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/49_primarschule
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/4_heimatausweis-bestellen
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/50_oberstufe-erlach
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/50_sekundarschule---oberstufe-erlach
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/53_kulturf%C3%B6rderung
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/54_benutzung-%C3%B6ffentlichen-grundes-(f%C3%BCr-veranstaltungen)---bewilligung-beantragen
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/60_stedtlibibliothek
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/60_stedtlibibliothek----einsehen
 - https://www.erlach.ch/de/verwaltung/dienstleistungen/67_ga-tageskarten
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/6_handlungsf%C3%A4higkeitszeugnis-beantragen
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/7_heimatausweis-verl%C3%A4ngern
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/8_lebensbescheinigung-bestellen
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/9_pass-und-identit%C3%A4tskarte
-- https://www.erlach.ch/de/verwaltung/dokumente/
-- https://www.erlach.ch/de/verwaltung/formulare.php
-- https://www.erlach.ch/de/verwaltung/lebenslagen/
-- https://www.erlach.ch/de/verwaltung/lebenslagen/10_soziale-sicherheit&navid=701326701326
-- https://www.erlach.ch/de/verwaltung/lebenslagen/11_sucht-und-drogen&navid=701326701326
-- https://www.erlach.ch/de/verwaltung/lebenslagen/12_archive-und-bibliotheken&navid=289837289837
-- https://www.erlach.ch/de/verwaltung/lebenslagen/15_bewilligungspflichtige-veranstaltungen&navid=289837289837
-- https://www.erlach.ch/de/verwaltung/lebenslagen/16_kulturelle-einrichtungen&navid=289837289837
-- https://www.erlach.ch/de/verwaltung/lebenslagen/17_kulturf%C3%B6rderung&navid=289837289837
 - https://www.erlach.ch/de/verwaltung/lebenslagen/18_schiene-und-%C3%B6ffentlicher-verkehr
-- https://www.erlach.ch/de/verwaltung/lebenslagen/18_schiene-und-%C3%B6ffentlicher-verkehr&navid=827886827886
-- https://www.erlach.ch/de/verwaltung/lebenslagen/19_ausweise-und-bescheinigungen&navid=196820196820
-- https://www.erlach.ch/de/verwaltung/lebenslagen/1_arbeitslosigkeit&navid=932822932822
-- https://www.erlach.ch/de/verwaltung/lebenslagen/20_kinder-und-jugendliche&navid=196820196820
 - https://www.erlach.ch/de/verwaltung/lebenslagen/29_n%C3%BCtzliche-links
-- https://www.erlach.ch/de/verwaltung/lebenslagen/2_pensionierung&navid=932822932822
 - https://www.erlach.ch/de/verwaltung/lebenslagen/49_reservationen
-- https://www.erlach.ch/de/verwaltung/lebenslagen/4_obligatorische-schulzeit&navid=616786616786
-- https://www.erlach.ch/de/verwaltung/lebenslagen/5_vorschule&navid=616786616786
-- https://www.erlach.ch/de/verwaltung/lebenslagen/6_ahv---iv&navid=701326701326
-- https://www.erlach.ch/de/verwaltung/lebenslagen/8_lebensmittelsicherheit&navid=701326701326
-- https://www.erlach.ch/de/verwaltung/lebenslagen/9_pr%C3%A4vention&navid=701326701326
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=1
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=10
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=2
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=3
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=4
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=5
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=6
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=7
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=8
-- https://www.erlach.ch/de/verwaltung/lebenslagen/?kat_id=9
 
 ### Neue Seiten
-- https://www.erlach.ch/de/aktuelles/meldungen/LEG.php
-- https://www.erlach.ch/de/aktuelles/meldungen/Oeffnungszeiten-Weihnachten-Neujahr-26.php
+- https://www.erlach.ch/de/aktuelles/meldungen/Bauarbeiten-Gostel.php
 
 ### Nicht mehr gefundene Seiten
-- https://www.erlach.ch/de/aktuelles/meldungen/Adventsfenster-und-Anlaesse.php
-- https://www.erlach.ch/de/aktuelles/meldungen/Strassenbelagssanierung-Galsstrasse2.php
+- https://www.erlach.ch/de/aktuelles/meldungen/oeff-Mitwirkung-Gravure.php
 
 ## https://tschugg.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://tschugg.ch/
 - https://tschugg.ch/aktuell/informationen-und-termine
 - https://tschugg.ch/bildung/bibliothek
@@ -973,24 +851,24 @@
 - https://www.fraeschels.ch/aktuelles/page/5
 - https://www.fraeschels.ch/aktuelles/page/6
 - https://www.fraeschels.ch/gemeindeversammlung
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-10122026
-- https://www.fraeschels.ch/news/informationsveranstaltung-zur-ortsplanungsrevsion
-- https://www.fraeschels.ch/news/unterlagen-und-informationen-zur-infoveranstaltung-op-revision-vom-26112026
-- https://www.fraeschels.ch/ortsplanung
+- https://www.fraeschels.ch/gemeindeversammlung?tx_news_pi1%5B%40widget_0%5D%5BcurrentPage%5D=2&cHash=98030354438bdf4065899ff4fae38d9b
+- https://www.fraeschels.ch/gemeindeversammlung?tx_news_pi1%5B%40widget_0%5D%5BcurrentPage%5D=3&cHash=d5b8a3623451c42cbb2bfbd36f6ac448
 
 ### Neue Seiten
-- https://www.fraeschels.ch/news/geschlossene-gemeindeverwaltung-ueber-die-feiertage-vom-24122026-bis-und-mit-05012027
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-03122014
+- https://www.fraeschels.ch/news/protokoll-zur-gemeindeversammlung-vom-10122026-vor-genehmigung-durch-gv
 
 ### Nicht mehr gefundene Seiten
-- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmungen-15052022
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-11122017
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-28052018
 
 ## https://www.kerzers.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.kerzers.ch/
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/15
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/250/eventdate/210
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/425/eventdate/341
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/511/eventdate/396
 - https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/12
 - https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/47
 - https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/52
@@ -1016,8 +894,8 @@
 - https://www.kerzers.ch/portrait/webcam.html/25
 - https://www.kerzers.ch/portrait/zahlen-fakten.html/21
 - https://www.kerzers.ch/route/core-hp/page/19
+- https://www.kerzers.ch/route/core-hp/page/36
 - https://www.kerzers.ch/route/core-hp/page/37
-- https://www.kerzers.ch/route/core-hp/page/39
 - https://www.kerzers.ch/route/core-hp/page/44
 - https://www.kerzers.ch/services/sitemap.html/5
 - https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
