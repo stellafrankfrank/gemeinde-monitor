@@ -1,23 +1,14 @@
 # Änderungen auf Gemeinde-Websites
 
+## https://www.ligerz.ch/
+
+### Geänderte Seiten
+- https://www.ligerz.ch/datenschutz
+
 ## https://www.sutz-lattrigen.ch/de/
 
 ### Geänderte Seiten
-- https://www.sutz-lattrigen.ch/de/gemeinde/portrait/fakten-und-zahlen.php
-
-## https://www.jens.ch/de/willkommen/
-
-### Geänderte Seiten
-- https://www.jens.ch/de/aktuell/agenda/
-- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=12&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=68835b0ca2f2830d0ff9610206c1abfe
-- https://www.jens.ch/de/leben-freizeit/agenda/
-- https://www.jens.ch/de/willkommen/
-
-### Neue Seiten
-- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=103&cHash=fc474b6f74396eb9cad03541c32418be
-
-### Nicht mehr gefundene Seiten
-- https://www.jens.ch/de/aktuell/agenda/details/schule-jens-adventsfenster-vernissage/
+- https://www.sutz-lattrigen.ch/de/politik/behoerdenmitglieder/
 
 ## https://merzligen.ch/
 
@@ -25,6 +16,7 @@
 - https://merzligen.ch/
 - https://merzligen.ch/aktuelles/
 - https://merzligen.ch/category/aktuelles/
+- https://merzligen.ch/oeffnungszeiten-ueber-die-festtage/
 
 ## https://hermrigen.ch/
 
@@ -69,7 +61,7 @@
 
 ## https://www.taeuffelen.ch/de/startseite/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.taeuffelen.ch/
 - https://www.taeuffelen.ch/abfall
 - https://www.taeuffelen.ch/abstimmungen-und-wahlen
@@ -154,7 +146,6 @@
 - https://www.taeuffelen.ch/onlineschalter/162934/detail
 - https://www.taeuffelen.ch/onlineschalter/162937/detail
 - https://www.taeuffelen.ch/onlineschalter/162946/detail
-- https://www.taeuffelen.ch/onlineschalter/162952/detail
 - https://www.taeuffelen.ch/onlineschalter/162976/detail
 - https://www.taeuffelen.ch/onlineschalter/162979/detail
 - https://www.taeuffelen.ch/ortsplan
@@ -186,36 +177,27 @@
 ## https://www.walperswil.ch/de/
 
 ### Geänderte Seiten
-- https://www.walperswil.ch/de/dorfleben/kultur-freizeit/
-- https://www.walperswil.ch/de/sitemap/
+- https://www.walperswil.ch/de/verwaltung/formulare.php
 
 ## https://hagneck.ch/
 
 ### Geänderte Seiten
 - https://hagneck.ch/kontakt/
 
-## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
+## https://www.bruettelen.ch/
 
 ### Geänderte Seiten
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/1815138049.php
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/2811126601.php
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/7305859290.php
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/8423175812.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/3115964365.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/5657998808.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Landyeggen.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Malerei-Gipserei-Maeder-AG.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Restaurant-Baeren-Treiten-1.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumacher-Tief-und-Gartenbau.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Adventsmaerit.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Treite-Choerli.php
+- https://www.bruettelen.ch/datenschutz
 
 ## https://www.ins.ch/
 
 ### Geänderte Seiten
+- https://www.ins.ch/
+- https://www.ins.ch/?fnsContrast=1
+- https://www.ins.ch/de/
+- https://www.ins.ch/de/?fnsContrast=1
 - https://www.ins.ch/de/aktuelles/
 - https://www.ins.ch/de/aktuelles/archiv.php
-- https://www.ins.ch/de/aktuelles/meldungen/Ressortverteilung-Gemeinderat.php
 - https://www.ins.ch/de/aktuelles/meldungen/Silvestervorstellung-Kino.php
 - https://www.ins.ch/de/aktuelles/meldungen/Weihnachtsbaumverkauf.php
 - https://www.ins.ch/de/aktuelles/meldungen/schliessung-gemeindeverwaltung.php
@@ -223,6 +205,19 @@
 - https://www.ins.ch/de/datenschutz/
 - https://www.ins.ch/de/datenschutz/nutzungsbedingungen.php
 - https://www.ins.ch/de/impressum/
+- https://www.ins.ch/de/sitemap/
+- https://www.ins.ch/de/veranstaltungen/
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2066
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2171
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2215
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=1
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=3
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=4
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=6
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=7
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=8
+- https://www.ins.ch/de/verwaltung/dienstleistungen/
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?fnsContrast=1
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=B
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=D
@@ -236,7 +231,6 @@
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=N
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=O
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Q
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=R
@@ -247,28 +241,85 @@
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=W
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=X
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Z
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=10
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=11
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=110
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=118
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=119
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=12
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=137
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=14
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=149
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=151
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=152
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=155
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=171
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=173
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=181
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=201
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=202
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=206
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=21
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=213
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=214
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=25
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=27
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=32
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=37
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=39
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=4
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=48
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=5
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=50
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=51
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=59
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=6
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=60
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=64
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=66
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=7
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=72
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=75
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=76
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=79
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=8
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=80
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=83
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=89
 
-## https://tschugg.ch/
+### Neue Seiten
+- https://www.ins.ch/de/aktuelles/meldungen/Schulleitung.php
+- https://www.ins.ch/de/onlineschalter/e-bau/
+
+### Nicht mehr gefundene Seiten
+- https://www.ins.ch/de/aktuelles/meldungen/Ressortverteilung-Gemeinderat.php
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=145
+
+## https://www.erlach.ch/de/
 
 ### Geänderte Seiten
-- https://tschugg.ch/
+- https://www.erlach.ch/de/veranstaltungen/
 
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
 - https://www.kerzers.ch/
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/15
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/9
-
-### Neue Seiten
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/252/eventdate/212
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/256/eventdate/247
-- https://www.kerzers.ch/route/core-hp/page/19
-- https://www.kerzers.ch/route/core-hp/page/36
-- https://www.kerzers.ch/route/core-hp/page/37
-- https://www.kerzers.ch/route/core-hp/page/39
-- https://www.kerzers.ch/route/core-hp/page/44
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/425/eventdate/341
+- https://www.kerzers.ch/leben-in-kerzers/freizeit/sehenswuerdigkeiten.html/28
+- https://www.kerzers.ch/leben-in-kerzers/kerzers-im-alter/alters-und-pflegeheime-des-seebezirks.html/44
+- https://www.kerzers.ch/leben-in-kerzers/kirche.html/37
+- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
+- https://www.kerzers.ch/leben-in-kerzers/umwelt/entsorgung.html/19
+- https://www.kerzers.ch/portrait.html/10
+- https://www.kerzers.ch/portrait/geschichte.html/11
+- https://www.kerzers.ch/portrait/zahlen-fakten.html/21
+- https://www.kerzers.ch/services/sitemap.html/5
+- https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
 
 ### Nicht mehr gefundene Seiten
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/399/eventdate/393
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/12
+- https://www.kerzers.ch/route/core-hp/page/36
