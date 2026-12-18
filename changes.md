@@ -1,23 +1,5 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.ligerz.ch/
-
-### Geänderte Seiten
-- https://www.ligerz.ch/datenschutz
-
-## https://www.sutz-lattrigen.ch/de/
-
-### Geänderte Seiten
-- https://www.sutz-lattrigen.ch/de/politik/behoerdenmitglieder/
-
-## https://merzligen.ch/
-
-### Geänderte Seiten
-- https://merzligen.ch/
-- https://merzligen.ch/aktuelles/
-- https://merzligen.ch/category/aktuelles/
-- https://merzligen.ch/oeffnungszeiten-ueber-die-festtage/
-
 ## https://hermrigen.ch/
 
 ### Geänderte Seiten
@@ -61,118 +43,8 @@
 
 ## https://www.taeuffelen.ch/de/startseite/
 
-### Neue Seiten
-- https://www.taeuffelen.ch/
-- https://www.taeuffelen.ch/abfall
-- https://www.taeuffelen.ch/abstimmungen-und-wahlen
-- https://www.taeuffelen.ch/abwasser/133234
-- https://www.taeuffelen.ch/aemter
-- https://www.taeuffelen.ch/aktuellesinformationen
-- https://www.taeuffelen.ch/aktuellesinformationen/3085900
-- https://www.taeuffelen.ch/aktuellesinformationen/3094255
-- https://www.taeuffelen.ch/aktuellesinformationen/3094273
-- https://www.taeuffelen.ch/alter
-- https://www.taeuffelen.ch/anlaesseaktuelles
-- https://www.taeuffelen.ch/anlaesseaktuelles/7010887
-- https://www.taeuffelen.ch/anlaesseaktuelles/7056086
-- https://www.taeuffelen.ch/anlaesseaktuelles/7737853
-- https://www.taeuffelen.ch/bauen/128623
-- https://www.taeuffelen.ch/behoerdenmitglieder
-- https://www.taeuffelen.ch/bibliotheken/133243
-- https://www.taeuffelen.ch/bilder
-- https://www.taeuffelen.ch/bilder/detail/52429
-- https://www.taeuffelen.ch/bilder/detail/52435
-- https://www.taeuffelen.ch/bootshafen/133246
-- https://www.taeuffelen.ch/datenschutz
-- https://www.taeuffelen.ch/dienstleistungen
-- https://www.taeuffelen.ch/finanzhaushalt
-- https://www.taeuffelen.ch/friedhof/133231
-- https://www.taeuffelen.ch/gemeinderat/41737
-- https://www.taeuffelen.ch/gemeindeversammlung
-- https://www.taeuffelen.ch/geschichte/15925
-- https://www.taeuffelen.ch/gewerbeverzeichnis
-- https://www.taeuffelen.ch/impressum
-- https://www.taeuffelen.ch/index/%C3%9C
-- https://www.taeuffelen.ch/index/A
-- https://www.taeuffelen.ch/index/B
-- https://www.taeuffelen.ch/index/D
-- https://www.taeuffelen.ch/index/E
-- https://www.taeuffelen.ch/index/F
-- https://www.taeuffelen.ch/index/G
-- https://www.taeuffelen.ch/index/H
-- https://www.taeuffelen.ch/index/I
-- https://www.taeuffelen.ch/index/J
-- https://www.taeuffelen.ch/index/K
-- https://www.taeuffelen.ch/index/L
-- https://www.taeuffelen.ch/index/M
-- https://www.taeuffelen.ch/index/N
-- https://www.taeuffelen.ch/index/O
-- https://www.taeuffelen.ch/index/P
-- https://www.taeuffelen.ch/index/R
-- https://www.taeuffelen.ch/index/S
-- https://www.taeuffelen.ch/index/T
-- https://www.taeuffelen.ch/index/U
-- https://www.taeuffelen.ch/index/V
-- https://www.taeuffelen.ch/index/W
-- https://www.taeuffelen.ch/index/Z
-- https://www.taeuffelen.ch/kindergarten
-- https://www.taeuffelen.ch/kindertagesstaette/133141
-- https://www.taeuffelen.ch/kommissionen
-- https://www.taeuffelen.ch/login
-- https://www.taeuffelen.ch/musikschule/133135
-- https://www.taeuffelen.ch/myservice/create
-- https://www.taeuffelen.ch/myservice/password/reset
-- https://www.taeuffelen.ch/naherholung-im-freien
-- https://www.taeuffelen.ch/oberstufenzentrum
-- https://www.taeuffelen.ch/onlineschalter
-- https://www.taeuffelen.ch/onlineschalter/153607/detail
-- https://www.taeuffelen.ch/onlineschalter/155077/detail
-- https://www.taeuffelen.ch/onlineschalter/155089/detail
-- https://www.taeuffelen.ch/onlineschalter/155092/detail
-- https://www.taeuffelen.ch/onlineschalter/155116/detail
-- https://www.taeuffelen.ch/onlineschalter/155128/detail
-- https://www.taeuffelen.ch/onlineschalter/161626/detail
-- https://www.taeuffelen.ch/onlineschalter/161773/detail
-- https://www.taeuffelen.ch/onlineschalter/161944/detail
-- https://www.taeuffelen.ch/onlineschalter/162895/detail
-- https://www.taeuffelen.ch/onlineschalter/162901/detail
-- https://www.taeuffelen.ch/onlineschalter/162907/detail
-- https://www.taeuffelen.ch/onlineschalter/162910/detail
-- https://www.taeuffelen.ch/onlineschalter/162916/detail
-- https://www.taeuffelen.ch/onlineschalter/162919/detail
-- https://www.taeuffelen.ch/onlineschalter/162925/detail
-- https://www.taeuffelen.ch/onlineschalter/162928/detail
-- https://www.taeuffelen.ch/onlineschalter/162931/detail
-- https://www.taeuffelen.ch/onlineschalter/162934/detail
-- https://www.taeuffelen.ch/onlineschalter/162937/detail
+### Nicht mehr gefundene Seiten
 - https://www.taeuffelen.ch/onlineschalter/162946/detail
-- https://www.taeuffelen.ch/onlineschalter/162976/detail
-- https://www.taeuffelen.ch/onlineschalter/162979/detail
-- https://www.taeuffelen.ch/ortsplan
-- https://www.taeuffelen.ch/parteien
-- https://www.taeuffelen.ch/personenregister
-- https://www.taeuffelen.ch/primarschule
-- https://www.taeuffelen.ch/projekte
-- https://www.taeuffelen.ch/projekte/35770
-- https://www.taeuffelen.ch/projekte/35773
-- https://www.taeuffelen.ch/projekte/35776
-- https://www.taeuffelen.ch/projekte/37450
-- https://www.taeuffelen.ch/publikationen/605645
-- https://www.taeuffelen.ch/publikationen/605651
-- https://www.taeuffelen.ch/reglemente
-- https://www.taeuffelen.ch/roja/133144
-- https://www.taeuffelen.ch/sicherheit
-- https://www.taeuffelen.ch/sitemap
-- https://www.taeuffelen.ch/soziale-dienstleistungen
-- https://www.taeuffelen.ch/steuern
-- https://www.taeuffelen.ch/stimmberechtigte
-- https://www.taeuffelen.ch/suchen
-- https://www.taeuffelen.ch/taegliches-leben
-- https://www.taeuffelen.ch/taegliches-leben/132178
-- https://www.taeuffelen.ch/tagesschule/133147
-- https://www.taeuffelen.ch/todesfall/132391
-- https://www.taeuffelen.ch/vereinsliste
-- https://www.taeuffelen.ch/zahlen-fakten
 
 ## https://www.walperswil.ch/de/
 
@@ -184,10 +56,13 @@
 ### Geänderte Seiten
 - https://hagneck.ch/kontakt/
 
-## https://www.bruettelen.ch/
+## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
-- https://www.bruettelen.ch/datenschutz
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/2811126601.php
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/7305859290.php
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/8423175812.php
+- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php
 
 ## https://www.ins.ch/
 
@@ -198,6 +73,7 @@
 - https://www.ins.ch/de/?fnsContrast=1
 - https://www.ins.ch/de/aktuelles/
 - https://www.ins.ch/de/aktuelles/archiv.php
+- https://www.ins.ch/de/aktuelles/meldungen/Schulleitung.php
 - https://www.ins.ch/de/aktuelles/meldungen/Silvestervorstellung-Kino.php
 - https://www.ins.ch/de/aktuelles/meldungen/Weihnachtsbaumverkauf.php
 - https://www.ins.ch/de/aktuelles/meldungen/schliessung-gemeindeverwaltung.php
@@ -207,8 +83,6 @@
 - https://www.ins.ch/de/impressum/
 - https://www.ins.ch/de/sitemap/
 - https://www.ins.ch/de/veranstaltungen/
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2066
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2171
 - https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2215
 - https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=1
 - https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=3
@@ -231,6 +105,7 @@
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=N
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=O
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Q
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=R
@@ -290,36 +165,40 @@
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=89
 
 ### Neue Seiten
-- https://www.ins.ch/de/aktuelles/meldungen/Schulleitung.php
-- https://www.ins.ch/de/onlineschalter/e-bau/
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2137
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2205
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=145
 
 ### Nicht mehr gefundene Seiten
-- https://www.ins.ch/de/aktuelles/meldungen/Ressortverteilung-Gemeinderat.php
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=145
+- https://www.ins.ch/de/onlineschalter/e-bau/
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2066
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2171
 
 ## https://www.erlach.ch/de/
 
 ### Geänderte Seiten
-- https://www.erlach.ch/de/veranstaltungen/
+- https://www.erlach.ch/de/
+- https://www.erlach.ch/de/aktuelles/
+- https://www.erlach.ch/de/aktuelles/meldungen/Bauarbeiten-Gostel.php
+
+### Neue Seiten
+- https://www.erlach.ch/de/verwaltung/dienstleistungen/109_regionale-kinder--und-jugendfachstelle-t%C3%A4uffelen---ins---erlach
+
+### Nicht mehr gefundene Seiten
+- https://www.erlach.ch/de/aktuelles/meldungen/Medienmitteilung-Gemeindeversammlung.php
 
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
-- https://www.kerzers.ch/
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/15
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/252/eventdate/212
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/256/eventdate/247
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/425/eventdate/341
-- https://www.kerzers.ch/leben-in-kerzers/freizeit/sehenswuerdigkeiten.html/28
-- https://www.kerzers.ch/leben-in-kerzers/kerzers-im-alter/alters-und-pflegeheime-des-seebezirks.html/44
-- https://www.kerzers.ch/leben-in-kerzers/kirche.html/37
-- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
-- https://www.kerzers.ch/leben-in-kerzers/umwelt/entsorgung.html/19
-- https://www.kerzers.ch/portrait.html/10
-- https://www.kerzers.ch/portrait/geschichte.html/11
-- https://www.kerzers.ch/portrait/zahlen-fakten.html/21
-- https://www.kerzers.ch/services/sitemap.html/5
-- https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
+- https://www.kerzers.ch/gemeinde/politik/gemeinderat.html/58
+- https://www.kerzers.ch/leben-in-kerzers/bildung/berufsberatung.html/39
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/2
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/3
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/4
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/17
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/18
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/19
+- https://www.kerzers.ch/route/core-hp/page/35
 - https://www.kerzers.ch/route/core-hp/page/36
