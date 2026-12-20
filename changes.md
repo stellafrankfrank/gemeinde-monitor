@@ -1,22 +1,5 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.ligerz.ch/
-
-### Geänderte Seiten
-- https://www.ligerz.ch/
-- https://www.ligerz.ch/abfallartendf/25024
-- https://www.ligerz.ch/abfallartendf/25030
-- https://www.ligerz.ch/abfallartendf/25421
-- https://www.ligerz.ch/abfallartendf/25427
-- https://www.ligerz.ch/abfalldaten
-- https://www.ligerz.ch/datenschutz
-
-### Neue Seiten
-- https://www.ligerz.ch/sitzung/7760989
-
-### Nicht mehr gefundene Seiten
-- https://www.ligerz.ch/abfalldaten/7218203
-
 ## https://hermrigen.ch/
 
 ### Geänderte Seiten
@@ -58,149 +41,137 @@
 - https://epsach.ch/verwaltung/regio-feuerwehr/
 - https://epsach.ch/verwaltung/reglemente/
 
-## https://www.walperswil.ch/de/
-
-### Geänderte Seiten
-- https://www.walperswil.ch/de/dorfleben/kultur-freizeit/
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/
-
-### Neue Seiten
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/107_weta-bus
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/108_einb%C3%BCrgerung&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/109_oberstufe&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/10_ausweis-%C3%BCber-den-registrierten-familienstand---bestellen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/110_betreuungsgutscheine&navid=912258912258
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/112_altersleitbild
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/118_amtliche-bewertung&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/120_grundbuch&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/121_ausweisverlust-(identit%C3%A4tskarte,-pass-oder-ausl%C3%A4nderausweis)&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/122_eintritt-in-ein-alters--oder-pflegeheim---anmelden&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/123_friedhof&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/124_heimatausweis-bestellen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/125_wohnsitzbescheinigung-bestellen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/126_jahresrechnung-2021
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/127_seniorenrat
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/128_budget-2023&navid=424383424383
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/12_heirat-und-eingetragene-partnerschaft&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/130_jahresrechnung-2022
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/131_budget-2024
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/132_jahresrechnung-2023
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/133_papiergesuch-betreuungsgutscheine-2024_2025
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/134_budget-2025
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/135_jahresrechnung-2024
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/136_budget-2026
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/137_jahresrechnung-2025
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/138_budget-2027
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/13_familienausweis---bestellen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/14_personenstandsausweis---bestellen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/1_abfallentsorgung&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/20_m%C3%BCtter--und-v%C3%A4terberatungsstelle---informationen-einholen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/2_ahv-zweigstelle---informationen-&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/31_wohnsitz---anmelden
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/32_jugendfachstelle
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/32_jugendfachstelle&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/39_altersrente-(ahv)---anmelden
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/40_versichertenausweis-(ahv-karte)---bestellen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/40_versichertenausweis-(ahv-karte)---bestellen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/41_sozialhilfe---beantragen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/47_trinkwasser---informationen-einholen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/48_kindergarten-&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/50_obligatorische-schulzeit&navid=666395666395
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/55_festwirtschaft---gesuch-einreichen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/5_n%C3%BCtzliche-links
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/64_baugesuch---einreichen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/65_amtliche-vermessung-/-grundbuchpl%C3%A4ne---ausz%C3%BCge-bestellen&navid=865708865708
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/72_fundb%C3%BCro---gegenstand-abgeben,-abholen
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/73_polizeiliche-beratungsstellen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/74_feuerwehr&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/79_gemeindesteuern---steuererkl%C3%A4rung-einreichen&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/84_gesuchsformular-datensperre&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/9_pass-und-identit%C3%A4tskarte&navid=596101596101
+## https://www.taeuffelen.ch/de/startseite/
 
 ### Nicht mehr gefundene Seiten
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=1&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=10&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=107
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=108&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=109&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=110&navid=912258912258
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=112
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=118&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=12&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=120&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=121&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=122&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=123&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=124
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=125
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=126
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=127
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=128&navid=424383424383
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=13&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=130
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=131
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=132
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=133
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=134
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=135
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=136
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=137
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=138
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=14&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=29
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=30
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=31
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=32&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=39
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=40&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=41&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=47&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=48&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=5
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=50&navid=666395666395
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=55&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=64
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=65&navid=865708865708
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=72
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=73&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=74&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=79&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=84&navid=596101596101
-- https://www.walperswil.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=9&navid=596101596101
+- https://www.taeuffelen.ch/
+- https://www.taeuffelen.ch/abfall
+- https://www.taeuffelen.ch/abstimmungen-und-wahlen
+- https://www.taeuffelen.ch/abwasser/133234
+- https://www.taeuffelen.ch/aemter
+- https://www.taeuffelen.ch/aktuellesinformationen
+- https://www.taeuffelen.ch/aktuellesinformationen/3085900
+- https://www.taeuffelen.ch/aktuellesinformationen/3094255
+- https://www.taeuffelen.ch/aktuellesinformationen/3094273
+- https://www.taeuffelen.ch/alter
+- https://www.taeuffelen.ch/anlaesseaktuelles
+- https://www.taeuffelen.ch/anlaesseaktuelles/7010887
+- https://www.taeuffelen.ch/anlaesseaktuelles/7056086
+- https://www.taeuffelen.ch/anlaesseaktuelles/7740355
+- https://www.taeuffelen.ch/bauen/128623
+- https://www.taeuffelen.ch/behoerdenmitglieder
+- https://www.taeuffelen.ch/bibliotheken/133243
+- https://www.taeuffelen.ch/bilder
+- https://www.taeuffelen.ch/bilder/detail/52429
+- https://www.taeuffelen.ch/bilder/detail/52435
+- https://www.taeuffelen.ch/bootshafen/133246
+- https://www.taeuffelen.ch/datenschutz
+- https://www.taeuffelen.ch/dienstleistungen
+- https://www.taeuffelen.ch/finanzhaushalt
+- https://www.taeuffelen.ch/friedhof/133231
+- https://www.taeuffelen.ch/gemeinderat/41737
+- https://www.taeuffelen.ch/gemeindeversammlung
+- https://www.taeuffelen.ch/geschichte/15925
+- https://www.taeuffelen.ch/gewerbeverzeichnis
+- https://www.taeuffelen.ch/impressum
+- https://www.taeuffelen.ch/index/%C3%9C
+- https://www.taeuffelen.ch/index/A
+- https://www.taeuffelen.ch/index/B
+- https://www.taeuffelen.ch/index/D
+- https://www.taeuffelen.ch/index/E
+- https://www.taeuffelen.ch/index/F
+- https://www.taeuffelen.ch/index/G
+- https://www.taeuffelen.ch/index/H
+- https://www.taeuffelen.ch/index/I
+- https://www.taeuffelen.ch/index/J
+- https://www.taeuffelen.ch/index/K
+- https://www.taeuffelen.ch/index/L
+- https://www.taeuffelen.ch/index/M
+- https://www.taeuffelen.ch/index/N
+- https://www.taeuffelen.ch/index/O
+- https://www.taeuffelen.ch/index/P
+- https://www.taeuffelen.ch/index/R
+- https://www.taeuffelen.ch/index/S
+- https://www.taeuffelen.ch/index/T
+- https://www.taeuffelen.ch/index/U
+- https://www.taeuffelen.ch/index/V
+- https://www.taeuffelen.ch/index/W
+- https://www.taeuffelen.ch/index/Z
+- https://www.taeuffelen.ch/kindergarten
+- https://www.taeuffelen.ch/kindertagesstaette/133141
+- https://www.taeuffelen.ch/kommissionen
+- https://www.taeuffelen.ch/login
+- https://www.taeuffelen.ch/musikschule/133135
+- https://www.taeuffelen.ch/myservice/create
+- https://www.taeuffelen.ch/myservice/password/reset
+- https://www.taeuffelen.ch/naherholung-im-freien
+- https://www.taeuffelen.ch/oberstufenzentrum
+- https://www.taeuffelen.ch/onlineschalter
+- https://www.taeuffelen.ch/onlineschalter/153607/detail
+- https://www.taeuffelen.ch/onlineschalter/155077/detail
+- https://www.taeuffelen.ch/onlineschalter/155089/detail
+- https://www.taeuffelen.ch/onlineschalter/155092/detail
+- https://www.taeuffelen.ch/onlineschalter/155116/detail
+- https://www.taeuffelen.ch/onlineschalter/155128/detail
+- https://www.taeuffelen.ch/onlineschalter/161626/detail
+- https://www.taeuffelen.ch/onlineschalter/161773/detail
+- https://www.taeuffelen.ch/onlineschalter/161944/detail
+- https://www.taeuffelen.ch/onlineschalter/162895/detail
+- https://www.taeuffelen.ch/onlineschalter/162901/detail
+- https://www.taeuffelen.ch/onlineschalter/162907/detail
+- https://www.taeuffelen.ch/onlineschalter/162910/detail
+- https://www.taeuffelen.ch/onlineschalter/162916/detail
+- https://www.taeuffelen.ch/onlineschalter/162919/detail
+- https://www.taeuffelen.ch/onlineschalter/162925/detail
+- https://www.taeuffelen.ch/onlineschalter/162928/detail
+- https://www.taeuffelen.ch/onlineschalter/162931/detail
+- https://www.taeuffelen.ch/onlineschalter/162934/detail
+- https://www.taeuffelen.ch/onlineschalter/162937/detail
+- https://www.taeuffelen.ch/onlineschalter/162946/detail
+- https://www.taeuffelen.ch/onlineschalter/162976/detail
+- https://www.taeuffelen.ch/onlineschalter/162979/detail
+- https://www.taeuffelen.ch/ortsplan
+- https://www.taeuffelen.ch/parteien
+- https://www.taeuffelen.ch/personenregister
+- https://www.taeuffelen.ch/primarschule
+- https://www.taeuffelen.ch/projekte
+- https://www.taeuffelen.ch/projekte/35770
+- https://www.taeuffelen.ch/projekte/35773
+- https://www.taeuffelen.ch/projekte/35776
+- https://www.taeuffelen.ch/projekte/37450
+- https://www.taeuffelen.ch/publikationen/605645
+- https://www.taeuffelen.ch/publikationen/605651
+- https://www.taeuffelen.ch/reglemente
+- https://www.taeuffelen.ch/roja/133144
+- https://www.taeuffelen.ch/sicherheit
+- https://www.taeuffelen.ch/sitemap
+- https://www.taeuffelen.ch/soziale-dienstleistungen
+- https://www.taeuffelen.ch/steuern
+- https://www.taeuffelen.ch/stimmberechtigte
+- https://www.taeuffelen.ch/suchen
+- https://www.taeuffelen.ch/taegliches-leben
+- https://www.taeuffelen.ch/taegliches-leben/132178
+- https://www.taeuffelen.ch/tagesschule/133147
+- https://www.taeuffelen.ch/todesfall/132391
+- https://www.taeuffelen.ch/vereinsliste
+- https://www.taeuffelen.ch/zahlen-fakten
 
 ## https://hagneck.ch/
 
 ### Geänderte Seiten
 - https://hagneck.ch/kontakt/
 
-## https://www.bruettelen.ch/
-
-### Geänderte Seiten
-- https://www.bruettelen.ch/
-- https://www.bruettelen.ch/datenschutz
-
-### Neue Seiten
-- https://www.bruettelen.ch/anlaesseaktuelles/7858768
-
-### Nicht mehr gefundene Seiten
-- https://www.bruettelen.ch/anlaesseaktuelles/7448575
-
 ## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/3115964365.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/7517219309.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Landyeggen.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Malerei-Gipserei-Maeder-AG.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumacher-Tief-und-Gartenbau.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Adventsmaerit.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Feldschuetzen-Treiten.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Hochzeitschuetzen.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Treite-Choerli.php
-- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php
-- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_307812
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/8423175812.php
+- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1519928067.php
+- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2554545685.php
+- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/5657998808.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Restaurant-Baeren-Treiten-1.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Waelti-Werkstatt-AG.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Landfrauen-Treiten.php
+- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_895508
 
 ## https://www.ins.ch/
 
@@ -232,10 +203,10 @@
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=B
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=E
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=S
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=T
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=X
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Y
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=G
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=W
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=10
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=11
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=110
@@ -285,40 +256,52 @@
 - https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=89
 
 ### Neue Seiten
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2226
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2228
 
 ### Nicht mehr gefundene Seiten
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2215
-- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=145
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2137
 
 ## https://www.erlach.ch/de/
 
-### Geänderte Seiten
-- https://www.erlach.ch/de/
-- https://www.erlach.ch/de/veranstaltungen/
-
 ### Neue Seiten
-- https://www.erlach.ch/de/veranstaltungen/684_der-pulverturm
+- https://www.erlach.ch/de/index.php
 
 ### Nicht mehr gefundene Seiten
-- https://www.erlach.ch/de/index.php
+- https://www.erlach.ch/de/veranstaltungen/679_offene-t%C3%BCre---h%C3%B6rstationen---ausschnitte-der-gesammelten-lebensgeschichten
 
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
-- https://www.kerzers.ch/
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/15
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/9
+- https://www.kerzers.ch/gemeinde/ortsplanung/ortsplanung.html/132
+- https://www.kerzers.ch/gemeinde/politik/gemeinderat.html/58
+- https://www.kerzers.ch/gemeinde/wirtschaft/finanzkennzahlen.html/70
+- https://www.kerzers.ch/leben-in-kerzers/bildung/berufsberatung.html/39
+- https://www.kerzers.ch/leben-in-kerzers/integration.html/36
+- https://www.kerzers.ch/leben-in-kerzers/kerzers-im-alter/alters-und-pflegeheime-des-seebezirks.html/44
+- https://www.kerzers.ch/portrait.html/10
+- https://www.kerzers.ch/portrait/geschichte.html/11
+- https://www.kerzers.ch/portrait/ortsplan.html/23
+- https://www.kerzers.ch/portrait/serie-blick-hinter-die-kulissen-der-gemeinde-kerzers.html/24
+- https://www.kerzers.ch/portrait/webcam.html/25
+- https://www.kerzers.ch/portrait/zahlen-fakten.html/21
+- https://www.kerzers.ch/services/sitemap.html/5
+- https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
 
 ### Neue Seiten
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/258/eventdate/216
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/264/eventdate/248
-
-### Nicht mehr gefundene Seiten
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/252/eventdate/212
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/256/eventdate/247
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/2
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/3
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/4
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/14
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/15
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/16
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/17
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/18
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/19
 - https://www.kerzers.ch/route/core-hp/page/35
+- https://www.kerzers.ch/route/core-hp/page/36
 - https://www.kerzers.ch/route/core-hp/page/39
+
+### Nicht mehr gefundene Seiten
+- https://www.kerzers.ch/route/core-hp/page/49
