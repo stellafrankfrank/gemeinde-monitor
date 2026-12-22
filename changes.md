@@ -1,23 +1,72 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.ligerz.ch/
+## https://www.jens.ch/de/willkommen/
 
 ### Geänderte Seiten
-- https://www.ligerz.ch/datenschutz
-
-## https://www.sutz-lattrigen.ch/de/
-
-### Geänderte Seiten
-- https://www.sutz-lattrigen.ch/de/
-- https://www.sutz-lattrigen.ch/de/aktuelles/
+- https://www.jens.ch/de/aktuell/agenda/
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2022&cHash=1b0175895f8eb66c34a9696c54e7a505
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2023&cHash=bd13ec5b73a052b349b5b4e4102a2c2d
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2025&cHash=2e6a519b55a2fa6de0e1a0d9502f7cc2
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=02&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2022&cHash=c895ffcbc7430287e89c667ab54a9a22
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=02&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2025&cHash=8bebfe42893858ff717aa058f65fe4ee
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=02&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=6cd271b3d7dd83acfbc642bbf8ca4232
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=03&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2022&cHash=9c0b23309a3dc4c1314e8ba46dbf8839
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=03&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2023&cHash=21018c6246adc6b836127b6610dbc037
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=03&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=bf3bd910b17635f38906f8340e77937a
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=04&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2023&cHash=6b9dfd2d98613184aaa343710bcc7c6b
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=04&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=f5ef5fb31415db59ac30cebb58c2dd27
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=05&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2024&cHash=29cd9b0352a47899d530a1def2ba15d1
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=05&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2025&cHash=aabca8b5464e5162ae5fe16bfa3f46b1
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=05&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=5013d4eb87621478ac8f3f628626e727
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=06&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2024&cHash=407c589e91035751f5dd21a2eb6349ec
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=06&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2025&cHash=f2d61f198ba9e5eb33c634048556eb0b
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=06&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=8e50ebef009dea6e3430ced28ee28acf
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=07&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2022&cHash=f5efaa1a4b239bf5f30722adb7a1c593
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=07&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2024&cHash=720b29db45278924961b8dbfade89d39
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=07&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=7e386448ff22d99e30c57badbc4a3460
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=08&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2022&cHash=6a4608373278146e3dc6dbdeb4ef3ac5
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=08&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=9ae4a6cc8fe575a772acc85987c3838d
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=09&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2024&cHash=a78287d5176b41e5711dad72755ac5a2
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=09&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2025&cHash=029532fc68b6e9478936ac028803daab
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=09&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=ce17c4e80da516009724203bd5e9c2ab
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=10&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2024&cHash=06a24c2af22b052e4d20a48778b080e6
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=10&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=642e56e5721a107c352eda29eebfe47f
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=11&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2021&cHash=e7c490425ad7990eae058ec13053dd2d
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=11&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=18eb3b51f504723045627733088ec44f
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=12&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2022&cHash=3a2064bbbe95fd201befa81bde161492
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=12&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2023&cHash=2cadfc3ed9a285244d9c231bc43185b4
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=12&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=68835b0ca2f2830d0ff9610206c1abfe
+- https://www.jens.ch/de/leben-freizeit/agenda/
+- https://www.jens.ch/de/politik-behoerden/gemeindeversammlung/
+- https://www.jens.ch/de/willkommen/
 
 ### Neue Seiten
-- https://www.sutz-lattrigen.ch/de/aktuelles/meldungen/Oeffnungszeiten-ueber-die-Festtage-2026-27.php
-- https://www.sutz-lattrigen.ch/de/aktuelles/meldungen/Weihnachtsbaumaktion.php
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2027&cHash=72f33761aa4b33906ec943fad5e8dbc0
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=02&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2027&cHash=bc53aff1ebc04b2614f02b8c6c858ae0
+- https://www.jens.ch/de/aktuell/agenda/currentPage/2/
+- https://www.jens.ch/de/aktuell/agenda/details/altmetall-kartonsammlung/
+- https://www.jens.ch/de/aktuell/agenda/details/gemeinderat-1/
+- https://www.jens.ch/de/aktuell/agenda/details/gruenabfuhr/
+- https://www.jens.ch/de/aktuell/agenda/details/holzete-heckenpflege/
+- https://www.jens.ch/de/aktuell/agenda/details/kirchgemeinde-buerglen-seniorennachmittage-jensmerzligen/
+- https://www.jens.ch/de/aktuell/agenda/details/kultur-us-em-topf-musikabend-in-jens/
+- https://www.jens.ch/de/aktuell/agenda/details/landfrauenverein-jens-kaffeetrinkete/
+- https://www.jens.ch/de/aktuell/agenda/details/sitzung-der-baukommission-3/
+- https://www.jens.ch/de/aktuell/agenda/details/uebung-der-regio-feuerwehr-aarberg-1/
 
 ### Nicht mehr gefundene Seiten
-- https://www.sutz-lattrigen.ch/de/aktuelles/meldungen/Gemeindeversammlung-3.-Dezember-2026.php
-- https://www.sutz-lattrigen.ch/de/aktuelles/meldungen/Info-Zusammenarbeit-Primarschule-SuLaMoe.php
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2026&cHash=93993c4b65ad81192f5950658b894ed2
+- https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=03&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2025&cHash=072662cdbd408e828d6db4cb3f303b69
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=102&cHash=281ead61d6f49ddfdd6902b0a0816ecc
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=103&cHash=fc474b6f74396eb9cad03541c32418be
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=105&cHash=9c280bee1c667757aa0bcc14ae2095f0
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=106&cHash=53ab1ee22eeb5962a8b854e281f0c959
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=107&cHash=58ea7d8061f9d976343e40daaf8d2333
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=108&cHash=56a23f21234dbc1c999068ee18fcf87a
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=110&cHash=ffa3c15d69cf0237ab6d9f8466f4740a
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=111&cHash=d8d782019c688130dab3a2f22b16fb92
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=112&cHash=97ee9a5995ecddebf065bba0245d5864
+- https://www.jens.ch/de/verwaltung/zustaendigkeiten/liste-der-eintraege/?categories=113&cHash=2e0c1cb8515d82ad4a6e631efa742d01
 
 ## https://hermrigen.ch/
 
@@ -27,7 +76,38 @@
 ## https://epsach.ch/
 
 ### Geänderte Seiten
+- https://epsach.ch/
+- https://epsach.ch/ahv-zweigstelle/
+- https://epsach.ch/aktuelles/
+- https://epsach.ch/altersleitbild-sozialregion-erlach-2023/
+- https://epsach.ch/asiatische-hornisse/
+- https://epsach.ch/ausserordentliche-gemeindeversammlung/
+- https://epsach.ch/datenschutz/
+- https://epsach.ch/der-neue-weta-bus-ist-da/
+- https://epsach.ch/epsiger-info-02-2026/
+- https://epsach.ch/epsiger-info-2024-2/
+- https://epsach.ch/epsiger-info-2024-4/
+- https://epsach.ch/epsiger-info-gemeindeversammlung/
+- https://epsach.ch/gemeindeversammlung-vom-14-juni-2024/
+- https://epsach.ch/gemeindeversammlung-vom-21-11-2025/
+- https://epsach.ch/gemeindeversammlung/
+- https://epsach.ch/gewerbe/
+- https://epsach.ch/impressum/
+- https://epsach.ch/kontakt/
+- https://epsach.ch/notfalltreffpunkt/
+- https://epsach.ch/oeffnungszeiten-gemeindeverwaltung/
+- https://epsach.ch/politik/
+- https://epsach.ch/politik/funktionaere/
+- https://epsach.ch/portraet/
+- https://epsach.ch/regionaler-richtplan-windenergie-mitwirkung-der-gemeinden/
+- https://epsach.ch/sanierung-walperswilbruecke-2/
+- https://epsach.ch/schule-epsach/
+- https://epsach.ch/vereine/
+- https://epsach.ch/verwaltung/
 - https://epsach.ch/verwaltung/dienstleistungen/
+- https://epsach.ch/verwaltung/entsorgen/
+- https://epsach.ch/verwaltung/regio-feuerwehr/
+- https://epsach.ch/verwaltung/reglemente/
 
 ## https://www.taeuffelen.ch/de/startseite/
 
@@ -35,10 +115,12 @@
 - https://www.taeuffelen.ch/
 
 ### Neue Seiten
-- https://www.taeuffelen.ch/anlaesseaktuelles/7010884
+- https://www.taeuffelen.ch/anlaesseaktuelles/7928632
+- https://www.taeuffelen.ch/anlaesseaktuelles/7928635
 
 ### Nicht mehr gefundene Seiten
-- https://www.taeuffelen.ch/anlaesseaktuelles/7740355
+- https://www.taeuffelen.ch/anlaesseaktuelles/7010884
+- https://www.taeuffelen.ch/anlaesseaktuelles/7927483
 
 ## https://www.walperswil.ch/de/
 
@@ -50,14 +132,11 @@
 ### Geänderte Seiten
 - https://hagneck.ch/kontakt/
 
-## https://www.bruettelen.ch/
-
-### Geänderte Seiten
-- https://www.bruettelen.ch/datenschutz
-
 ## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/3389007576.php
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/7305859290.php
 - https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1003548268.php
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1519928067.php
@@ -69,7 +148,6 @@
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Garage-Ren-Waelti.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Landyeggen.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Malerei-Gipserei-Maeder-AG.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Restaurant-Baeren-Treiten-1.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schreinerei-Handwerkershop.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumacher-Tief-und-Gartenbau.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumibau.php
@@ -88,6 +166,10 @@
 ## https://www.ins.ch/
 
 ### Geänderte Seiten
+- https://www.ins.ch/
+- https://www.ins.ch/?fnsContrast=1
+- https://www.ins.ch/de/
+- https://www.ins.ch/de/?fnsContrast=1
 - https://www.ins.ch/de/aktuelles/
 - https://www.ins.ch/de/aktuelles/archiv.php
 - https://www.ins.ch/de/aktuelles/meldungen/Schulleitung.php
@@ -100,47 +182,29 @@
 - https://www.ins.ch/de/impressum/
 - https://www.ins.ch/de/sitemap/
 - https://www.ins.ch/de/veranstaltungen/
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2205
 - https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2226
-- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2228
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=B
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=C
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=D
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=E
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=F
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=G
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=H
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=I
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=J
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=K
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=N
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=O
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Q
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=R
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=S
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=T
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=U
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=V
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=W
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=X
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Y
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=Z
+
+### Neue Seiten
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2260
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2263
+
+### Nicht mehr gefundene Seiten
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2205
+- https://www.ins.ch/de/veranstaltungen/detail/detail.php?i=2228
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=145
 
 ## https://www.erlach.ch/de/
 
 ### Geänderte Seiten
-- https://www.erlach.ch/de/
-- https://www.erlach.ch/de/aktuelles/
+- https://www.erlach.ch/de/abfallwirtschaft/abfallkalender/
 - https://www.erlach.ch/de/barrierefrei/
 - https://www.erlach.ch/de/datenschutz/
 - https://www.erlach.ch/de/datenschutz/index.php
 - https://www.erlach.ch/de/datenschutz/nutzungsbedingungen.php
-- https://www.erlach.ch/de/impressum/
-- https://www.erlach.ch/de/sitemap/
+- https://www.erlach.ch/de/veranstaltungen/
 - https://www.erlach.ch/de/veranstaltungen/665_mittagstisch
 - https://www.erlach.ch/de/veranstaltungen/677_-quot;ich-bin-meine-mutter-quot;-erz%C3%A4hltheater-von-andreas-schertenleib-im-rahmen-des-projektes---quot;sagen-geschichten-geschichte?-quot;
 - https://www.erlach.ch/de/veranstaltungen/678_abschluss--quot;sagen-geschichten-geschichte?-quot;---lesung,-musik-und-worte
@@ -152,185 +216,53 @@
 - https://www.erlach.ch/de/verwaltung/lebenslagen/29_n%C3%BCtzliche-links
 - https://www.erlach.ch/de/verwaltung/lebenslagen/49_reservationen
 
+## https://www.fraeschels.ch/
+
+### Geänderte Seiten
+- https://www.fraeschels.ch/
+- https://www.fraeschels.ch/gemeindeinfo
+- https://www.fraeschels.ch/gemeindeinfo/page/2
+- https://www.fraeschels.ch/gemeindeinfo/page/3
+- https://www.fraeschels.ch/gemeindeinfo/page/4
+- https://www.fraeschels.ch/news/geschlossene-gemeindeverwaltung-ueber-die-feiertage-vom-24122026-bis-und-mit-05012027
+- https://www.fraeschels.ch/sitemap
+- https://www.fraeschels.ch/verwaltung/bauwesen
+
 ### Neue Seiten
-- https://www.erlach.ch/de/aktuelles/meldungen/Infos-GR-Sitzungen-24.11-15.12.php
+- https://www.fraeschels.ch/news/gemeindeinfo-04-2026
 
 ### Nicht mehr gefundene Seiten
-- https://www.erlach.ch/de/aktuelles/meldungen/Oeffnungszeiten-Weihnachten-Neujahr-26.php
+- https://www.fraeschels.ch/news/gemeindeinfo-2-20
 
 ## https://www.ried.ch/
 
 ### Geänderte Seiten
-- https://www.ried.ch/
-- https://www.ried.ch/?fnsContrast=1
-- https://www.ried.ch/?pageId2d1e7b50=2
-- https://www.ried.ch/?pageId2d1e7b50=3
-- https://www.ried.ch/?pageId2d1e7b50=4
-- https://www.ried.ch/?pageId2d1e7b50=5
-- https://www.ried.ch/?pageId2d1e7b50=6
-- https://www.ried.ch/de/
-- https://www.ried.ch/de/?fnsContrast=1
-- https://www.ried.ch/de/?pageId2d1e7b50=2
-- https://www.ried.ch/de/?pageId2d1e7b50=3
-- https://www.ried.ch/de/?pageId2d1e7b50=4
-- https://www.ried.ch/de/?pageId2d1e7b50=5
-- https://www.ried.ch/de/?pageId2d1e7b50=6
-- https://www.ried.ch/de/aktuelles/
-- https://www.ried.ch/de/aktuelles/meldungen/Digitalisierung-der-Baubewilligungsverfahren-2026.php
-- https://www.ried.ch/de/aktuelles/meldungen/Wass.php
-- https://www.ried.ch/de/aktuelles/meldungen/bb.php
-- https://www.ried.ch/de/barrierefrei/
-- https://www.ried.ch/de/datenschutz/
-- https://www.ried.ch/de/datenschutz/nutzungsbedingungen.php
-- https://www.ried.ch/de/gemeinde/gemeindeinfrastruktur/
 - https://www.ried.ch/de/gemeinde/gemeindeinfrastruktur/feuerstelle-lochholz.php
-- https://www.ried.ch/de/gemeinde/gemeindeinfrastruktur/riederhalle.php
-- https://www.ried.ch/de/gemeinde/gemeindeinfrastruktur/riederhalle.php?fnsContrast=1
-- https://www.ried.ch/de/gemeinde/geschichte-ried/
-- https://www.ried.ch/de/gemeinde/kultur-und-freizeit/
-- https://www.ried.ch/de/gemeinde/kultur-und-freizeit/riederlied.php
-- https://www.ried.ch/de/gemeinde/projekte/
-- https://www.ried.ch/de/gemeinde/ried-in-kuerze/?navid=443192268804
-- https://www.ried.ch/de/gemeinde/ried-in-kuerze/?navid=865811236635
-- https://www.ried.ch/de/gemeinde/ried-in-kuerze/Ried-in-Zahlen.php
-- https://www.ried.ch/de/impressum/
-- https://www.ried.ch/de/kontakt/
-- https://www.ried.ch/de/kontakt/?fnsContrast=1
-- https://www.ried.ch/de/kontakte/
-- https://www.ried.ch/de/kontakte/?navid=186215537683&abteilung_id=8&navid=186215537683
-- https://www.ried.ch/de/kontakte/?navid=186215537683&abteilung_id=8&navid=992657344331
-- https://www.ried.ch/de/login/
-- https://www.ried.ch/de/login/?fnsContrast=1
-- https://www.ried.ch/de/passwort-vergessen/
-- https://www.ried.ch/de/politik-und-verwaltung/
-- https://www.ried.ch/de/politik-und-verwaltung/politik/abstimmungen-wahlen.php
-- https://www.ried.ch/de/politik/behoerden/?navid=499474499474
-- https://www.ried.ch/de/politik/behoerden/?navid=761195334790
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=10
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=11
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=12
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=13
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=14
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=15
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=16
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=3
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=5
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=6
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=7
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=8
-- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=9
-- https://www.ried.ch/de/politik/parteien/Parteien.php
-- https://www.ried.ch/de/register/
-- https://www.ried.ch/de/sitemap/
-- https://www.ried.ch/de/sitemap/?fnsContrast=1
-- https://www.ried.ch/de/unternehmensverzeichnis/
-- https://www.ried.ch/de/veranstaltungen/?navid=188962188962
-- https://www.ried.ch/de/veranstaltungen/?navid=307423782488
-- https://www.ried.ch/de/veranstaltungen/detail/detail.php?i=365
-- https://www.ried.ch/de/veranstaltungen/detail/detail.php?i=371
-- https://www.ried.ch/de/vereinsverzeichnis/
-- https://www.ried.ch/de/verwaltung/Reglemente.php
-- https://www.ried.ch/de/verwaltung/abteilungen/
-- https://www.ried.ch/de/verwaltung/dienstleistungen/
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?fnsContrast=1
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=B
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=C
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=D
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=E
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=F
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=G
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=H
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=I
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=J
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=K
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=N
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=O
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=Q
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=R
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=S
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=T
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=U
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=V
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=W
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=X
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=Y
-- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=Z
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=1
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=101
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=102
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=103
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=109
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=110
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=114
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=117
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=121
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=122
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=123
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=125
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=129
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=130
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=3
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=32
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=34
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=4
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=48
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=5
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=50
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=54
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=61
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=65
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=69
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=7
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=72
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=74
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=9
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=92
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=95
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=96
-- https://www.ried.ch/de/verwaltung/dokumente/
-- https://www.ried.ch/de/verwaltung/formulare.php
-- https://www.ried.ch/de/verwaltung/lebenslagen/
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=10
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=2
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=3
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=4
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=5
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=6
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=7
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=8
-- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=9
-- https://www.ried.ch/de/verwaltung/onlineschalter.php
-
-### Neue Seiten
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=46
-- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=73
-
-### Nicht mehr gefundene Seiten
-- https://www.ried.ch/de/politik-und-verwaltung/politik/gemeindeversammlung-archiv.php
-- https://www.ried.ch/de/politik/gemeindeversammlung.php
 
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/266/eventdate/219
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/268/eventdate/218
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/515/eventdate/398
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/47
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/52
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/55
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/9
 - https://www.kerzers.ch/gemeinde/ortsplanung/ortsplanung.html/132
-- https://www.kerzers.ch/leben-in-kerzers/bildung/berufsberatung.html/39
+- https://www.kerzers.ch/gemeinde/politik/gemeinderat.html/58
+- https://www.kerzers.ch/gemeinde/wirtschaft/finanzkennzahlen.html/70
+- https://www.kerzers.ch/leben-in-kerzers/freizeit/sehenswuerdigkeiten.html/28
+- https://www.kerzers.ch/leben-in-kerzers/integration.html/36
 - https://www.kerzers.ch/leben-in-kerzers/kerzers-im-alter/alters-und-pflegeheime-des-seebezirks.html/44
-- https://www.kerzers.ch/leben-in-kerzers/kirche.html/37
-- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
-- https://www.kerzers.ch/portrait.html/10
-- https://www.kerzers.ch/portrait/geschichte.html/11
-- https://www.kerzers.ch/portrait/serie-blick-hinter-die-kulissen-der-gemeinde-kerzers.html/24
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/35
+- https://www.kerzers.ch/portrait/fotogalerie.html/22
+- https://www.kerzers.ch/portrait/ortsplan.html/23
 - https://www.kerzers.ch/portrait/webcam.html/25
-- https://www.kerzers.ch/portrait/zahlen-fakten.html/21
 - https://www.kerzers.ch/services/sitemap.html/5
 - https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
 
-### Neue Seiten
+### Nicht mehr gefundene Seiten
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/2
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/3
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/4
@@ -339,6 +271,10 @@
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/17
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/18
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/19
+- https://www.kerzers.ch/route/core-hp/page/19
 - https://www.kerzers.ch/route/core-hp/page/35
+- https://www.kerzers.ch/route/core-hp/page/36
 - https://www.kerzers.ch/route/core-hp/page/37
+- https://www.kerzers.ch/route/core-hp/page/39
+- https://www.kerzers.ch/route/core-hp/page/44
 - https://www.kerzers.ch/route/core-hp/page/49
