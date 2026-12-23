@@ -1,8 +1,26 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.jens.ch/de/willkommen/
+## https://www.ligerz.ch/
+
+### Geänderte Seiten
+- https://www.ligerz.ch/datenschutz
+
+## https://www.sutz-lattrigen.ch/de/
+
+### Geänderte Seiten
+- https://www.sutz-lattrigen.ch/de/
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/?navid=843225843225
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/?navid=900528900528
+
+### Neue Seiten
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=521
 
 ### Nicht mehr gefundene Seiten
+- https://www.sutz-lattrigen.ch/de/veranstaltungen/detail.php?i=511
+
+## https://www.jens.ch/de/willkommen/
+
+### Neue Seiten
 - https://www.jens.ch/de/aktuell/agenda/
 - https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2022&cHash=1b0175895f8eb66c34a9696c54e7a505
 - https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2023&cHash=bd13ec5b73a052b349b5b4e4102a2c2d
@@ -153,7 +171,7 @@
 
 ## https://merzligen.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://merzligen.ch/
 - https://merzligen.ch/agenda/
 - https://merzligen.ch/aktuelles/
@@ -205,7 +223,7 @@
 
 ## https://hermrigen.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://hermrigen.ch/
 - https://hermrigen.ch/ab-maerz-2020-koennen-sie-uns-ihr-baugesuch-elektronisch-einreichen/
 - https://hermrigen.ch/adresse/betreibungsamt/
@@ -314,170 +332,9 @@
 - https://hermrigen.ch/weihnachtsmarkt-adventssingen-der-schule-hermrigen-merzligen-jens/
 - https://hermrigen.ch/zauberlaterne-lyss/
 
-## https://www.moerigen.ch/
-
-### Geänderte Seiten
-- https://www.moerigen.ch/
-- https://www.moerigen.ch/?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/?Pressemitteilung=
-- https://www.moerigen.ch/abstimmungen-wahlen-0
-- https://www.moerigen.ch/aktuelles/agenda
-- https://www.moerigen.ch/aktuelles/agenda?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/aktuelles/agenda?Pressemitteilung=
-- https://www.moerigen.ch/aktuelles/projekte/gesamtmelioration
-- https://www.moerigen.ch/aktuelles/projekte/gesamtmelioration?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/aktuelles/projekte/gesamtmelioration?Pressemitteilung=
-- https://www.moerigen.ch/aktuelles/projekte/renovation-schulhaus
-- https://www.moerigen.ch/aktuelles/projekte/renovation-schulhaus?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/aktuelles/projekte/renovation-schulhaus?Pressemitteilung=
-- https://www.moerigen.ch/aktuelles/publikationen
-- https://www.moerigen.ch/aktuelles/publikationen/protokoll-der-gemeindeversammlung-vom-30112026-oeffentliche-auflage
-- https://www.moerigen.ch/aktuelles/publikationen?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/aktuelles/publikationen?Pressemitteilung=
-- https://www.moerigen.ch/burgergemeinde-gewerbe-vereine
-- https://www.moerigen.ch/burgergemeinde-gewerbe-vereine/burgergemeinde-moerigen
-- https://www.moerigen.ch/freizeit-tourismus
-- https://www.moerigen.ch/freizeit-tourismus/freizeitanlagen-am-see
-- https://www.moerigen.ch/freizeit-tourismus/gastronomie
-- https://www.moerigen.ch/freizeit-tourismus/gemeinde-raeumlichkeiten
-- https://www.moerigen.ch/freizeit-tourismus/hafen
-- https://www.moerigen.ch/freizeit-tourismus/uebernachten
-- https://www.moerigen.ch/gemeinde
-- https://www.moerigen.ch/gemeinde-info-01-2025-mai
-- https://www.moerigen.ch/gemeinde/archiv
-- https://www.moerigen.ch/gemeinde/archiv?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/archiv?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/behoerden
-- https://www.moerigen.ch/gemeinde/behoerden/reglemente
-- https://www.moerigen.ch/gemeinde/behoerden/reglemente?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/behoerden/reglemente?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/behoerden?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/behoerden?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/die-dorfgeschichte
-- https://www.moerigen.ch/gemeinde/die-dorfgeschichte?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/die-dorfgeschichte?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/gemeindeverbaende
-- https://www.moerigen.ch/gemeinde/gemeindeverbaende?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/gemeindeverbaende?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/moerigen-zahlen
-- https://www.moerigen.ch/gemeinde/moerigen-zahlen?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/moerigen-zahlen?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/ortsplan
-- https://www.moerigen.ch/gemeinde/ortsplan?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/ortsplan?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/verwaltung
-- https://www.moerigen.ch/gemeinde/verwaltung/online-schalter
-- https://www.moerigen.ch/gemeinde/verwaltung/online-schalter?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/verwaltung/online-schalter?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/verwaltung?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/verwaltung?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde?Pressemitteilung=
-- https://www.moerigen.ch/gewerbe-vereine/gewerbe
-- https://www.moerigen.ch/gewerbe-vereine/gewerbe/das-lokale-und-regionale-gewerbe-kmu-taeuffelen-und-umgebung
-- https://www.moerigen.ch/gewerbe-vereine/vereine
-- https://www.moerigen.ch/impressum
-- https://www.moerigen.ch/index.php/
-- https://www.moerigen.ch/index.php/abstimmungen-wahlen-0
-- https://www.moerigen.ch/index.php/aktuelles/agenda
-- https://www.moerigen.ch/index.php/aktuelles/projekte/gesamtmelioration
-- https://www.moerigen.ch/index.php/aktuelles/projekte/renovation-schulhaus
-- https://www.moerigen.ch/index.php/aktuelles/publikationen
-- https://www.moerigen.ch/index.php/burgergemeinde-gewerbe-vereine
-- https://www.moerigen.ch/index.php/burgergemeinde-gewerbe-vereine/burgergemeinde-moerigen
-- https://www.moerigen.ch/index.php/freizeit-tourismus
-- https://www.moerigen.ch/index.php/freizeit-tourismus/freizeitanlagen-am-see
-- https://www.moerigen.ch/index.php/freizeit-tourismus/gastronomie
-- https://www.moerigen.ch/index.php/freizeit-tourismus/gemeinde-raeumlichkeiten
-- https://www.moerigen.ch/index.php/freizeit-tourismus/hafen
-- https://www.moerigen.ch/index.php/freizeit-tourismus/uebernachten
-- https://www.moerigen.ch/index.php/gemeinde
-- https://www.moerigen.ch/index.php/gemeinde/archiv
-- https://www.moerigen.ch/index.php/gemeinde/behoerden
-- https://www.moerigen.ch/index.php/gemeinde/behoerden/reglemente
-- https://www.moerigen.ch/index.php/gemeinde/die-dorfgeschichte
-- https://www.moerigen.ch/index.php/gemeinde/gemeindeverbaende
-- https://www.moerigen.ch/index.php/gemeinde/moerigen-zahlen
-- https://www.moerigen.ch/index.php/gemeinde/ortsplan
-- https://www.moerigen.ch/index.php/gemeinde/verwaltung
-- https://www.moerigen.ch/index.php/gemeinde/verwaltung/online-schalter
-- https://www.moerigen.ch/index.php/gewerbe-vereine/gewerbe
-- https://www.moerigen.ch/index.php/gewerbe-vereine/gewerbe/das-lokale-und-regionale-gewerbe-kmu-taeuffelen-und-umgebung
-- https://www.moerigen.ch/index.php/gewerbe-vereine/vereine
-- https://www.moerigen.ch/index.php/leben-moerigen
-- https://www.moerigen.ch/index.php/leben-moerigen/bildung
-- https://www.moerigen.ch/index.php/leben-moerigen/kinder-jugend
-- https://www.moerigen.ch/index.php/leben-moerigen/kirchgemeinden
-- https://www.moerigen.ch/index.php/leben-moerigen/senioren-alter
-- https://www.moerigen.ch/index.php/leben-moerigen/soziales
-- https://www.moerigen.ch/index.php/node/1350
-- https://www.moerigen.ch/index.php/politik
-- https://www.moerigen.ch/index.php/politik/gemeinderat
-- https://www.moerigen.ch/index.php/politik/parteien
-- https://www.moerigen.ch/leben-moerigen
-- https://www.moerigen.ch/leben-moerigen/bildung
-- https://www.moerigen.ch/leben-moerigen/bildung?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/leben-moerigen/bildung?Pressemitteilung=
-- https://www.moerigen.ch/leben-moerigen/kinder-jugend
-- https://www.moerigen.ch/leben-moerigen/kinder-jugend?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/leben-moerigen/kinder-jugend?Pressemitteilung=
-- https://www.moerigen.ch/leben-moerigen/kirchgemeinden
-- https://www.moerigen.ch/leben-moerigen/senioren-alter
-- https://www.moerigen.ch/leben-moerigen/soziales
-- https://www.moerigen.ch/leben-moerigen?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/leben-moerigen?Pressemitteilung=
-- https://www.moerigen.ch/node/1032
-- https://www.moerigen.ch/node/1092
-- https://www.moerigen.ch/node/1174
-- https://www.moerigen.ch/node/1194
-- https://www.moerigen.ch/node/1247
-- https://www.moerigen.ch/node/1256
-- https://www.moerigen.ch/node/1268
-- https://www.moerigen.ch/node/1269
-- https://www.moerigen.ch/node/1352
-- https://www.moerigen.ch/node/248
-- https://www.moerigen.ch/node/260
-- https://www.moerigen.ch/node/765
-- https://www.moerigen.ch/node/866
-- https://www.moerigen.ch/node/946
-- https://www.moerigen.ch/node/947
-- https://www.moerigen.ch/politik
-- https://www.moerigen.ch/politik/gemeinderat
-- https://www.moerigen.ch/politik/gemeinderat?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/politik/gemeinderat?Pressemitteilung=
-- https://www.moerigen.ch/politik/parteien
-- https://www.moerigen.ch/politik/parteien?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/politik/parteien?Pressemitteilung=
-- https://www.moerigen.ch/politik?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/politik?Pressemitteilung=
-- https://www.moerigen.ch/praesentation-abteilung-strukturverbesserungen-und-produktion-asp-fachstelle-tiefbau-13092022
-- https://www.moerigen.ch/praesentation-geoplanteam-13092022
-- https://www.moerigen.ch/sbb-tageskarten
-- https://www.moerigen.ch/sitemap
-- https://www.moerigen.ch/user/login
-- https://www.moerigen.ch/user/password
-
-### Neue Seiten
-- https://www.moerigen.ch/aktuelles/publikationen/abfallinfo-2027
-- https://www.moerigen.ch/index.php/aktuelles/publikationen/abfallinfo-2027
-- https://www.moerigen.ch/index.php/sbb-tageskarten
-- https://www.moerigen.ch/index.php/user/login
-- https://www.moerigen.ch/index.php/user/login?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/index.php/user/login?Pressemitteilung=
-- https://www.moerigen.ch/node/1353
-
-### Nicht mehr gefundene Seiten
-- https://www.moerigen.ch/aktuelles/agenda/mittagstisch-fr-24072026-0731
-- https://www.moerigen.ch/aktuelles/agenda/samichlousfeier-mo-05012026-1727
-- https://www.moerigen.ch/aktuelles/publikationen/adventsfenster-moerigen-2026
-- https://www.moerigen.ch/aktuelles/publikationen/ordentliche-gemeindeversammlung-vom-montag-30-november-2026-1930-uhr-der
-- https://www.moerigen.ch/index.php/aktuelles/agenda/mittagstisch-fr-24072026-0731
-- https://www.moerigen.ch/user/login?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/user/login?Pressemitteilung=
-
 ## https://epsach.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://epsach.ch/
 - https://epsach.ch/ahv-zweigstelle/
 - https://epsach.ch/aktuelles/
@@ -521,7 +378,7 @@
 
 ## https://hagneck.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://hagneck.ch/
 - https://hagneck.ch/2124-2/
 - https://hagneck.ch/2170-2/
@@ -577,6 +434,22 @@
 - https://hagneck.ch/zahlungsmittel-schalter-gemeindeverwaltung/
 - https://hagneck.ch/zurueckschneiden-hecken-und-straeucher/
 
+## https://www.bruettelen.ch/
+
+### Geänderte Seiten
+- https://www.bruettelen.ch/datenschutz
+
+## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
+
+### Geänderte Seiten
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/1815138049.php
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/8423175812.php
+- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/7517219309.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Garage-Ren-Waelti.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Landyeggen.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schreinerei-Handwerkershop.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Waelti-Werkstatt-AG.php
+
 ## https://www.ins.ch/
 
 ### Geänderte Seiten
@@ -591,47 +464,148 @@
 - https://www.ins.ch/de/datenschutz/nutzungsbedingungen.php
 - https://www.ins.ch/de/impressum/
 - https://www.ins.ch/de/sitemap/
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=1
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=3
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=4
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=6
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=7
+- https://www.ins.ch/de/verwaltung/abteilungen/detail/detail.php?i=8
+- https://www.ins.ch/de/verwaltung/dienstleistungen/
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?fnsContrast=1
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=C
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=H
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=I
-- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=J
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=K
 - https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
+- https://www.ins.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=10
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=11
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=110
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=118
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=119
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=12
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=137
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=14
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=149
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=151
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=152
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=155
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=171
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=173
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=181
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=2
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=201
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=202
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=206
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=21
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=213
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=214
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=25
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=27
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=32
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=37
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=39
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=4
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=48
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=5
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=50
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=51
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=59
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=6
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=60
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=64
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=66
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=7
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=72
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=75
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=76
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=79
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=8
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=80
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=83
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=89
 
 ### Neue Seiten
+- https://www.ins.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=145
+
+### Nicht mehr gefundene Seiten
 - https://www.ins.ch/de/gemeinde/wirtschaft-und-gewerbe/detail/detail.php
 
 ## https://www.erlach.ch/de/
 
 ### Geänderte Seiten
-- https://www.erlach.ch/de/
-- https://www.erlach.ch/de/aktuelles/
-- https://www.erlach.ch/de/aktuelles/meldungen/Infos-GR-Sitzungen-24.11-15.12.php
-- https://www.erlach.ch/de/barrierefrei/
-- https://www.erlach.ch/de/datenschutz/
-- https://www.erlach.ch/de/datenschutz/index.php
-- https://www.erlach.ch/de/datenschutz/nutzungsbedingungen.php
 - https://www.erlach.ch/de/impressum/
-- https://www.erlach.ch/de/veranstaltungen/665_mittagstisch
-- https://www.erlach.ch/de/veranstaltungen/677_-quot;ich-bin-meine-mutter-quot;-erz%C3%A4hltheater-von-andreas-schertenleib-im-rahmen-des-projektes---quot;sagen-geschichten-geschichte?-quot;
-- https://www.erlach.ch/de/veranstaltungen/678_abschluss--quot;sagen-geschichten-geschichte?-quot;---lesung,-musik-und-worte
-- https://www.erlach.ch/de/veranstaltungen/683_deutschkurse-in-ins;-einstufungsabend
-- https://www.erlach.ch/de/veranstaltungen/684_der-pulverturm
-- https://www.erlach.ch/de/verwaltung/abteilungen/1_gemeindeschreiberei
-- https://www.erlach.ch/de/verwaltung/dienstleistungen/67_ga-tageskarten
-- https://www.erlach.ch/de/verwaltung/lebenslagen/18_schiene-und-%C3%B6ffentlicher-verkehr
-- https://www.erlach.ch/de/verwaltung/lebenslagen/29_n%C3%BCtzliche-links
-- https://www.erlach.ch/de/verwaltung/lebenslagen/49_reservationen
+
+## https://tschugg.ch/
+
+### Geänderte Seiten
+- https://tschugg.ch/
+- https://tschugg.ch/aktuell/informationen-und-termine
+- https://tschugg.ch/bildung/bibliothek
+- https://tschugg.ch/bildung/kindergarten-primarschule
+- https://tschugg.ch/bildung/musikschule-seeland
+- https://tschugg.ch/bildung/oberstufenschule
+- https://tschugg.ch/bildung/spielgruppe
+- https://tschugg.ch/bildung/tagesschule
+- https://tschugg.ch/energie-und-verkehr/energie
+- https://tschugg.ch/energie-und-verkehr/oeffentlicher-verkehr
+- https://tschugg.ch/freizeit-und-tourismus/attraktionen
+- https://tschugg.ch/freizeit-und-tourismus/mehrzweckgebaeude
+- https://tschugg.ch/freizeit-und-tourismus/rebbau-in-tschugg
+- https://tschugg.ch/freizeit-und-tourismus/swin-golf
+- https://tschugg.ch/freizeit-und-tourismus/vereine
+- https://tschugg.ch/freizeit-und-tourismus/wanderung-jolimont
+- https://tschugg.ch/gemeindeverwaltung/ahv-zweigstelle-jolimont
+- https://tschugg.ch/gemeindeverwaltung/gemeindepersonal
+- https://tschugg.ch/gemeindeverwaltung/gemeindeverwaltung
+- https://tschugg.ch/gemeindeverwaltung/mitteilungsblatt
+- https://tschugg.ch/gemeindeverwaltung/wichtige-adressen
+- https://tschugg.ch/gewerbe/lokales-gewerbe
+- https://tschugg.ch/gewerbe/rehaklinik-tschugg
+- https://tschugg.ch/index.php?id=14
+- https://tschugg.ch/notfalltreffpunkte
+- https://tschugg.ch/notfalltreffpunkte/
+- https://tschugg.ch/online-schalter/abfallentsorgung
+- https://tschugg.ch/online-schalter/bauwesen
+- https://tschugg.ch/online-schalter/betreuungsgutscheine
+- https://tschugg.ch/online-schalter/formulare-gemeinde-und-kanton
+- https://tschugg.ch/online-schalter/kulturlegi
+- https://tschugg.ch/online-schalter/oereb-kataster
+- https://tschugg.ch/online-schalter/paesse-und-identitaetskarten
+- https://tschugg.ch/online-schalter/reglemente-und-dokumente-gemeinde-tschugg
+- https://tschugg.ch/online-schalter/senderliste-upc
+- https://tschugg.ch/politik/gemeinderat
+- https://tschugg.ch/politik/gemeindeversammlung
+- https://tschugg.ch/politik/kommissionen
+- https://tschugg.ch/portraet/geschichte
+- https://tschugg.ch/portraet/uebersicht
+- https://tschugg.ch/portraet/zahlen-und-fakten
+- https://tschugg.ch/soziales-und-gesundheit/blaues-kreuz-bern
+- https://tschugg.ch/soziales-und-gesundheit/kantonspolizei
+- https://tschugg.ch/soziales-und-gesundheit/katholische-pfarrei-ins-taeuffelen
+- https://tschugg.ch/soziales-und-gesundheit/muetter-und-vaeterberatung
+- https://tschugg.ch/soziales-und-gesundheit/reformierte-kirche-erlach-tschugg
+- https://tschugg.ch/soziales-und-gesundheit/regionaler-sozialdienst-erlach
+- https://tschugg.ch/soziales-und-gesundheit/rotkreuzfahrdienst
+- https://tschugg.ch/soziales-und-gesundheit/selbsthilfe-be
+- https://tschugg.ch/soziales-und-gesundheit/tageseltern-region-erlach
+- https://tschugg.ch/subnav/impressum-und-datenschutz
+- https://tschugg.ch/subnav/kontakt
+- https://tschugg.ch/subnav/links
+- https://tschugg.ch/subnav/sitemap
+- https://tschugg.ch/veranstaltungen/gemeindetag
+- https://tschugg.ch/veranstaltungen/region
+- https://tschugg.ch/veranstaltungen/tschugg
+- https://tschugg.ch/wohnen/immobilienmarkt
+- https://tschugg.ch/wohnen/interaktive-karte
+- https://tschugg.ch/wohnen/zonenplan
 
 ### Neue Seiten
-- https://www.erlach.ch/de/aktuelles/meldungen/Oeffnungszeiten-Weihnachten-Neujahr-26.php
-
-### Nicht mehr gefundene Seiten
-- https://www.erlach.ch/de/aktuelles/meldungen/LEG.php
+- https://tschugg.ch/freizeit-und-tourismus/gaestezimmer-traube
 
 ## https://www.fraeschels.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.fraeschels.ch/
 - https://www.fraeschels.ch/aktuelles
 - https://www.fraeschels.ch/aktuelles/page/2
@@ -781,9 +755,179 @@
 - https://www.fraeschels.ch/verwaltung/einwohnerkontrolle
 - https://www.fraeschels.ch/verwaltung/finanzielles
 
-## https://www.kerzers.ch/
+## https://www.ried.ch/
+
+### Geänderte Seiten
+- https://www.ried.ch/
+- https://www.ried.ch/?fnsContrast=1
+- https://www.ried.ch/?pageId2d1e7b50=2
+- https://www.ried.ch/?pageId2d1e7b50=3
+- https://www.ried.ch/?pageId2d1e7b50=4
+- https://www.ried.ch/?pageId2d1e7b50=5
+- https://www.ried.ch/?pageId2d1e7b50=6
+- https://www.ried.ch/de/
+- https://www.ried.ch/de/?fnsContrast=1
+- https://www.ried.ch/de/?pageId2d1e7b50=2
+- https://www.ried.ch/de/?pageId2d1e7b50=3
+- https://www.ried.ch/de/?pageId2d1e7b50=4
+- https://www.ried.ch/de/?pageId2d1e7b50=5
+- https://www.ried.ch/de/?pageId2d1e7b50=6
+- https://www.ried.ch/de/aktuelles/
+- https://www.ried.ch/de/aktuelles/meldungen/Digitalisierung-der-Baubewilligungsverfahren-2026.php
+- https://www.ried.ch/de/aktuelles/meldungen/Wass.php
+- https://www.ried.ch/de/aktuelles/meldungen/bb.php
+- https://www.ried.ch/de/barrierefrei/
+- https://www.ried.ch/de/datenschutz/
+- https://www.ried.ch/de/datenschutz/nutzungsbedingungen.php
+- https://www.ried.ch/de/gemeinde/gemeindeinfrastruktur/
+- https://www.ried.ch/de/gemeinde/gemeindeinfrastruktur/feuerstelle-lochholz.php
+- https://www.ried.ch/de/gemeinde/gemeindeinfrastruktur/riederhalle.php
+- https://www.ried.ch/de/gemeinde/gemeindeinfrastruktur/riederhalle.php?fnsContrast=1
+- https://www.ried.ch/de/gemeinde/geschichte-ried/
+- https://www.ried.ch/de/gemeinde/kultur-und-freizeit/
+- https://www.ried.ch/de/gemeinde/kultur-und-freizeit/riederlied.php
+- https://www.ried.ch/de/gemeinde/projekte/
+- https://www.ried.ch/de/gemeinde/ried-in-kuerze/?navid=443192268804
+- https://www.ried.ch/de/gemeinde/ried-in-kuerze/?navid=865811236635
+- https://www.ried.ch/de/gemeinde/ried-in-kuerze/Ried-in-Zahlen.php
+- https://www.ried.ch/de/impressum/
+- https://www.ried.ch/de/kontakt/
+- https://www.ried.ch/de/kontakt/?fnsContrast=1
+- https://www.ried.ch/de/kontakte/
+- https://www.ried.ch/de/kontakte/?navid=186215537683&abteilung_id=8&navid=186215537683
+- https://www.ried.ch/de/kontakte/?navid=186215537683&abteilung_id=8&navid=992657344331
+- https://www.ried.ch/de/login/
+- https://www.ried.ch/de/login/?fnsContrast=1
+- https://www.ried.ch/de/passwort-vergessen/
+- https://www.ried.ch/de/politik-und-verwaltung/
+- https://www.ried.ch/de/politik-und-verwaltung/politik/abstimmungen-wahlen.php
+- https://www.ried.ch/de/politik/behoerden/?navid=499474499474
+- https://www.ried.ch/de/politik/behoerden/?navid=761195334790
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=10
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=11
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=12
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=13
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=14
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=15
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=16
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=3
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=5
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=6
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=7
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=8
+- https://www.ried.ch/de/politik/behoerden/detail/detail.php?i=9
+- https://www.ried.ch/de/politik/parteien/Parteien.php
+- https://www.ried.ch/de/register/
+- https://www.ried.ch/de/sitemap/
+- https://www.ried.ch/de/sitemap/?fnsContrast=1
+- https://www.ried.ch/de/unternehmensverzeichnis/
+- https://www.ried.ch/de/veranstaltungen/?navid=188962188962
+- https://www.ried.ch/de/veranstaltungen/?navid=307423782488
+- https://www.ried.ch/de/veranstaltungen/detail/detail.php?i=365
+- https://www.ried.ch/de/veranstaltungen/detail/detail.php?i=371
+- https://www.ried.ch/de/vereinsverzeichnis/
+- https://www.ried.ch/de/verwaltung/Reglemente.php
+- https://www.ried.ch/de/verwaltung/abteilungen/
+- https://www.ried.ch/de/verwaltung/dienstleistungen/
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?fnsContrast=1
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=A
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=B
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=C
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=D
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=E
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=F
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=G
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=H
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=I
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=J
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=K
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=L
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=M
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=N
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=O
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=P
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=Q
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=R
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=S
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=T
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=U
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=V
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=W
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=X
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=Y
+- https://www.ried.ch/de/verwaltung/dienstleistungen/?startCharFilter=Z
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=1
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=101
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=102
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=103
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=109
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=110
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=114
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=117
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=121
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=122
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=123
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=125
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=129
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=130
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=20
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=3
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=32
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=34
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=4
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=48
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=5
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=50
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=54
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=61
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=65
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=69
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=7
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=72
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=74
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=92
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=95
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=96
+- https://www.ried.ch/de/verwaltung/dokumente/
+- https://www.ried.ch/de/verwaltung/formulare.php
+- https://www.ried.ch/de/verwaltung/lebenslagen/
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=10
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=2
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=3
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=4
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=5
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=6
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=7
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=8
+- https://www.ried.ch/de/verwaltung/lebenslagen/?kat_id=9
+- https://www.ried.ch/de/verwaltung/onlineschalter.php
 
 ### Neue Seiten
+- https://www.ried.ch/de/aktuelles/meldungen/neuuuu.php
+- https://www.ried.ch/de/politik-und-verwaltung/politik/gemeindeversammlung-archiv.php
+- https://www.ried.ch/de/politik/gemeindeversammlung.php
+
+### Nicht mehr gefundene Seiten
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=46
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=73
+- https://www.ried.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=9
+
+## https://www.kerzers.ch/
+
+### Geänderte Seiten
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/15
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/266/eventdate/219
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/268/eventdate/218
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/515/eventdate/398
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/9
+- https://www.kerzers.ch/gemeinde/politik/gemeinderat.html/58
+- https://www.kerzers.ch/gemeinde/wirtschaft/finanzkennzahlen.html/70
+- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
+- https://www.kerzers.ch/portrait/webcam.html/25
+- https://www.kerzers.ch/services/sitemap.html/5
+- https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
+
+### Nicht mehr gefundene Seiten
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/2
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/3
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/4
@@ -792,7 +936,6 @@
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/17
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/18
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/19
-- https://www.kerzers.ch/route/core-hp/page/19
 - https://www.kerzers.ch/route/core-hp/page/35
 - https://www.kerzers.ch/route/core-hp/page/36
 - https://www.kerzers.ch/route/core-hp/page/37
