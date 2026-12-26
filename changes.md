@@ -1,13 +1,8 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.ligerz.ch/
-
-### Geänderte Seiten
-- https://www.ligerz.ch/datenschutz
-
 ## https://www.jens.ch/de/willkommen/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.jens.ch/de/aktuell/agenda/
 - https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2022&cHash=1b0175895f8eb66c34a9696c54e7a505
 - https://www.jens.ch/de/aktuell/agenda/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5BoverwriteDemand%5D%5Bmonth%5D=01&tx_news_pi1%5BoverwriteDemand%5D%5Byear%5D=2023&cHash=bd13ec5b73a052b349b5b4e4102a2c2d
@@ -158,7 +153,7 @@
 
 ## https://merzligen.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://merzligen.ch/
 - https://merzligen.ch/agenda/
 - https://merzligen.ch/aktuelles/
@@ -210,7 +205,7 @@
 
 ## https://hermrigen.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://hermrigen.ch/
 - https://hermrigen.ch/ab-maerz-2020-koennen-sie-uns-ihr-baugesuch-elektronisch-einreichen/
 - https://hermrigen.ch/adresse/betreibungsamt/
@@ -321,7 +316,7 @@
 
 ## https://epsach.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://epsach.ch/
 - https://epsach.ch/ahv-zweigstelle/
 - https://epsach.ch/aktuelles/
@@ -360,7 +355,7 @@
 
 ## https://hagneck.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://hagneck.ch/
 - https://hagneck.ch/2124-2/
 - https://hagneck.ch/2170-2/
@@ -416,50 +411,31 @@
 - https://hagneck.ch/zahlungsmittel-schalter-gemeindeverwaltung/
 - https://hagneck.ch/zurueckschneiden-hecken-und-straeucher/
 
-## https://www.bruettelen.ch/
-
-### Geänderte Seiten
-- https://www.bruettelen.ch/datenschutz
-
 ## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1003548268.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1519928067.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2520047407.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2554545685.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/3115964365.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/5657998808.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumibau.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Gewerbeverein-Muentschemier.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Treite-Choerli.php
-- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php
-- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_895508
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/3389007576.php
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/8423175812.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Garage-Ren-Waelti.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Restaurant-Baeren-Treiten-1.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Landfrauen-Treiten.php
 
 ## https://www.fraeschels.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.fraeschels.ch/news/gemeindeinfo-1-23
 - https://www.fraeschels.ch/news/gemeindeinfo-2-23
 
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
-- https://www.kerzers.ch/
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/15
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/272/eventdate/221
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/509/eventdate/395
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/9
-- https://www.kerzers.ch/gemeinde/ortsplanung/ortsplanung.html/132
-- https://www.kerzers.ch/gemeinde/politik/gemeinderat.html/58
-- https://www.kerzers.ch/gemeinde/verwaltung/gemeindeverwaltung.html/49
-- https://www.kerzers.ch/leben-in-kerzers/bildung/berufsberatung.html/39
-- https://www.kerzers.ch/leben-in-kerzers/kerzers-im-alter/alters-und-pflegeheime-des-seebezirks.html/44
-- https://www.kerzers.ch/leben-in-kerzers/umwelt/entsorgung.html/19
-- https://www.kerzers.ch/portrait/serie-blick-hinter-die-kulissen-der-gemeinde-kerzers.html/24
+- https://www.kerzers.ch/gemeinde/wirtschaft/finanzkennzahlen.html/70
+- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
+- https://www.kerzers.ch/portrait/geschichte.html/11
+- https://www.kerzers.ch/portrait/ortsplan.html/23
+- https://www.kerzers.ch/portrait/zahlen-fakten.html/21
 
-### Neue Seiten
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/417/eventdate/294
+### Nicht mehr gefundene Seiten
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/2
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/3
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/4
@@ -471,9 +447,7 @@
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/19
 - https://www.kerzers.ch/route/core-hp/page/35
 - https://www.kerzers.ch/route/core-hp/page/36
+- https://www.kerzers.ch/route/core-hp/page/37
 - https://www.kerzers.ch/route/core-hp/page/39
 - https://www.kerzers.ch/route/core-hp/page/44
 - https://www.kerzers.ch/route/core-hp/page/49
-
-### Nicht mehr gefundene Seiten
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/270/eventdate/220
