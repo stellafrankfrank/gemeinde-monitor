@@ -2,7 +2,7 @@
 
 ## https://www.xn--twann-tscherz-2ob.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://gis.geoplangis.ch/twann-tuescherz/
 - https://www.xn--twann-tscherz-2ob.ch/
 - https://www.xn--twann-tscherz-2ob.ch/abfallarten
@@ -123,7 +123,7 @@
 
 ## https://www.ligerz.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.ligerz.ch/
 - https://www.ligerz.ch/abfallarten
 - https://www.ligerz.ch/abfallartendf/25018
@@ -221,7 +221,7 @@
 
 ## https://www.jens.ch/de/willkommen/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.jens.ch/de/aktuell/agenda/details/gemeinderat-1/
 - https://www.jens.ch/de/aktuell/agenda/details/kirchgemeinde-buerglen-seniorennachmittage-jensmerzligen/
 
@@ -273,7 +273,7 @@
 
 ## https://www.taeuffelen.ch/de/startseite/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.taeuffelen.ch/
 - https://www.taeuffelen.ch/abfall
 - https://www.taeuffelen.ch/abstimmungen-und-wahlen
@@ -393,7 +393,7 @@
 
 ## https://www.bruettelen.ch/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://www.bruettelen.ch/
 - https://www.bruettelen.ch/abfallarten/25586
 - https://www.bruettelen.ch/abfalldaten
@@ -491,42 +491,23 @@
 ## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2520047407.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2554545685.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/5657998808.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/7517219309.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Malerei-Gipserei-Maeder-AG.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumacher-Tief-und-Gartenbau.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Waelti-Werkstatt-AG.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Adventsmaerit.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Feldschuetzen-Treiten.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Gewerbeverein-Muentschemier.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Hochzeitschuetzen.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Theaterverein-Treiten.php
-- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_307812
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/3389007576.php
+- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/8423175812.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Garage-Ren-Waelti.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Restaurant-Baeren-Treiten-1.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Landfrauen-Treiten.php
 
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
-- https://www.kerzers.ch/
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/47
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/52
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/55
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/9
-- https://www.kerzers.ch/gemeinde/verwaltung/gemeindeverwaltung.html/49
-- https://www.kerzers.ch/leben-in-kerzers/bildung/berufsberatung.html/39
-- https://www.kerzers.ch/leben-in-kerzers/freizeit/sehenswuerdigkeiten.html/28
-- https://www.kerzers.ch/leben-in-kerzers/kerzers-im-alter/alters-und-pflegeheime-des-seebezirks.html/44
-- https://www.kerzers.ch/leben-in-kerzers/kirche.html/37
-- https://www.kerzers.ch/leben-in-kerzers/vereine.html/35
-- https://www.kerzers.ch/portrait/fotogalerie.html/22
+- https://www.kerzers.ch/gemeinde/wirtschaft/finanzkennzahlen.html/70
+- https://www.kerzers.ch/leben-in-kerzers/integration.html/36
+- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
+- https://www.kerzers.ch/portrait/geschichte.html/11
+- https://www.kerzers.ch/portrait/webcam.html/25
 
-### Neue Seiten
+### Nicht mehr gefundene Seiten
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/3
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/4
 - https://www.kerzers.ch/route/core-hp/page/35
-- https://www.kerzers.ch/route/core-hp/page/36
-- https://www.kerzers.ch/route/core-hp/page/37
-- https://www.kerzers.ch/route/core-hp/page/39
-- https://www.kerzers.ch/route/core-hp/page/44
 - https://www.kerzers.ch/route/core-hp/page/49
