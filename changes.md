@@ -1,10 +1,5 @@
 # Änderungen auf Gemeinde-Websites
 
-## https://www.ligerz.ch/
-
-### Geänderte Seiten
-- https://www.ligerz.ch/datenschutz
-
 ## https://merzligen.ch/
 
 ### Geänderte Seiten
@@ -16,9 +11,6 @@
 - https://hermrigen.ch/kontakt/
 
 ### Neue Seiten
-- https://hermrigen.ch/aus-dem-gemeinderat-januar-bis-juli-2023/
-
-### Nicht mehr gefundene Seiten
 - https://hermrigen.ch/medienmitteilung-zur-gemeindeversammlung-vom-25-juni-2025/
 
 ## https://epsach.ch/
@@ -62,21 +54,45 @@
 ### Geänderte Seiten
 - https://hagneck.ch/kontakt/
 
-## https://www.bruettelen.ch/
+## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
-- https://www.bruettelen.ch/datenschutz
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Malerei-Gipserei-Maeder-AG.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Restaurant-Baeren-Treiten-1.php
+- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Adventsmaerit.php
+- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php
+- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_307812
 
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
+- https://www.kerzers.ch/
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/15
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/417/eventdate/294
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/517/eventdate/400
+- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/520/eventdate/407
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/47
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/52
+- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/55
+- https://www.kerzers.ch/gemeinde/ortsplanung/ortsplanung.html/132
+- https://www.kerzers.ch/gemeinde/verwaltung/gemeindeverwaltung.html/49
+- https://www.kerzers.ch/leben-in-kerzers/bildung/berufsberatung.html/39
+- https://www.kerzers.ch/leben-in-kerzers/freizeit/sehenswuerdigkeiten.html/28
+- https://www.kerzers.ch/leben-in-kerzers/kerzers-im-alter/alters-und-pflegeheime-des-seebezirks.html/44
+- https://www.kerzers.ch/leben-in-kerzers/kirche.html/37
+- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
+- https://www.kerzers.ch/leben-in-kerzers/umwelt/entsorgung.html/19
+- https://www.kerzers.ch/leben-in-kerzers/vereine.html/35
 - https://www.kerzers.ch/portrait.html/10
-- https://www.kerzers.ch/portrait/geschichte.html/11
+- https://www.kerzers.ch/portrait/ortsplan.html/23
 - https://www.kerzers.ch/portrait/webcam.html/25
 - https://www.kerzers.ch/services/sitemap.html/5
 - https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
 
 ### Neue Seiten
+- https://www.kerzers.ch/route/core-hp/page/36
+
+### Nicht mehr gefundene Seiten
+- https://www.kerzers.ch/route/core-hp/page/19
 - https://www.kerzers.ch/route/core-hp/page/37
-- https://www.kerzers.ch/route/core-hp/page/39
 - https://www.kerzers.ch/route/core-hp/page/44
