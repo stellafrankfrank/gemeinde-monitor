@@ -15,8 +15,11 @@
 ### Geänderte Seiten
 - https://hermrigen.ch/kontakt/
 
-### Nicht mehr gefundene Seiten
+### Neue Seiten
 - https://hermrigen.ch/aus-dem-gemeinderat-januar-bis-juli-2023/
+
+### Nicht mehr gefundene Seiten
+- https://hermrigen.ch/medienmitteilung-zur-gemeindeversammlung-vom-25-juni-2025/
 
 ## https://epsach.ch/
 
@@ -64,40 +67,16 @@
 ### Geänderte Seiten
 - https://www.bruettelen.ch/datenschutz
 
-## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
-
-### Geänderte Seiten
-- https://www.treiten.ch/gemeinde-treiten/aktuelles/index.php
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2520047407.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2554545685.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/5657998808.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Gewerbeverein-Muentschemier.php
-
-## https://tschugg.ch/
-
-### Geänderte Seiten
-- https://tschugg.ch/aktuell/informationen-und-termine
-
 ## https://www.kerzers.ch/
 
 ### Geänderte Seiten
-- https://www.kerzers.ch/
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/15
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/47
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/52
-- https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/55
-- https://www.kerzers.ch/gemeinde/verwaltung/gemeindeverwaltung.html/49
-- https://www.kerzers.ch/leben-in-kerzers/freizeit/sehenswuerdigkeiten.html/28
+- https://www.kerzers.ch/portrait.html/10
+- https://www.kerzers.ch/portrait/geschichte.html/11
+- https://www.kerzers.ch/portrait/webcam.html/25
+- https://www.kerzers.ch/services/sitemap.html/5
+- https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
 
 ### Neue Seiten
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/517/eventdate/400
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/520/eventdate/407
-
-### Nicht mehr gefundene Seiten
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/272/eventdate/221
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/509/eventdate/395
-- https://www.kerzers.ch/route/core-hp/page/36
 - https://www.kerzers.ch/route/core-hp/page/37
 - https://www.kerzers.ch/route/core-hp/page/39
 - https://www.kerzers.ch/route/core-hp/page/44
