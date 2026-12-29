@@ -144,7 +144,7 @@
     "https://hagneck.ch/impressum/": "291545503bdf09daa384fdec8d311d557b00d9aef79853c4d5f1e400886033fc",
     "https://hagneck.ch/information-ueber-notfalltreffpunkt/": "4f94e35cba1e782ac1fdddbefa99e38b295884c548f2cc4b835dc077d3f6fd26",
     "https://hagneck.ch/jaehrliche-informationspflicht-trinkwasserqualitaet/": "03321bbc45e3971e117793ff46de04dbf7eb58eb4a9165f3db76a705ba3d5ee4",
-    "https://hagneck.ch/kontakt/": "c8c7cac0ef2671be224ffb9c07678f89e9f024b6a38791bc8d404357d9602025",
+    "https://hagneck.ch/kontakt/": "9c259df869ef49b032603b60ee15904c28f8dabcc3efba8ba53307a43ec9b035",
     "https://hagneck.ch/kurzbeitrag-gemeindeversammlung-25-november-2026/": "baa1b9249aebb24b0bab98c0a084225653880c422f814d1ed152fa1c60df9072",
     "https://hagneck.ch/leben/": "a01300a65dfe9febe4061247489526926bdae31f41deac836e133c7245af7518",
     "https://hagneck.ch/neophyten-bekaempfung/": "9327fc32706f64575dfa8f3475adf02de0e76a50ec1b9d2f3fa2664f75f3292b",
@@ -247,7 +247,7 @@
     "https://hermrigen.ch/jungbuergerfeier-2023/": "b2ecc8a14826a54af3d961424abddb61a89aa0bfe58287816460746e9db83c11",
     "https://hermrigen.ch/kampagne-gegen-plastik-in-der-gruenabfuhr/": "133d0bb621ae7b7040ad7f39ea46b94771f3b503c3227c7f99d9e123281cd03c",
     "https://hermrigen.ch/kirchenzettel-der-ref-kirchgemeinde-taeuffelen/": "421324f52c59a39d84ba6138b43b6508da56860fea3fb944b2d736d3055c50fc",
-    "https://hermrigen.ch/kontakt/": "d295675979446ebca39c8f7dbb2f73a4dde3cba1bca96ce872b974a79e2ff4f8",
+    "https://hermrigen.ch/kontakt/": "ae80b5b41d114e290c64b7dc31dec8d50dbce4daeeca417f93713786d4005149",
     "https://hermrigen.ch/medienmitteilung-niederlegung-finanzverwaltungsmandat/": "9c03865851620c4d0efbc4cabdc8ac7337cac15ddc3426fbdff26fd888dc8a88",
     "https://hermrigen.ch/medienmitteilung-zur-gemeindeversammlung-vom-25-juni-2025/": "edb6a78a3d0dfaa24d19be7451267ed14615b2c75169cb91742299c461551928",
     "https://hermrigen.ch/neu-bezahlung-via-twint-moeglich/": "959c06896546b5bf97dff337e8a781590849d64a07fb5993436b6318ba327bdf",
@@ -321,7 +321,7 @@
     "https://merzligen.ch/verwaltung/bauwesen-ebau/": "d84b8ee46a0963b06361193e7cf661b1947acb358b88c1650bccdccd3ac51e1d",
     "https://merzligen.ch/verwaltung/dienstleistungen/": "eed4d1954cc016c3a7c426d8ead3d478b588495ddefdcf7d736c13852b3a689c",
     "https://merzligen.ch/verwaltung/mitarbeitende/": "806509f28f6b00c6ad1700a89eb7c4be56daaddbb8f09b2d08174f3fe9c5b81b",
-    "https://merzligen.ch/verwaltung/online-schalter/": "35b3e31f7ceda36b39a056e1a7d8da8ab5935521dbd6f4835eaf840247e6453e",
+    "https://merzligen.ch/verwaltung/online-schalter/": "7ea05422cfd94344af83e1d08f85f53af7ec97c6ecf12e8e0f422afd4a788d7b",
     "https://merzligen.ch/verwaltung/zustaendigkeiten/": "c1e673088d7cb3cea6397c0c96bff706f86956b1459af270b4199b482099f4a3"
   },
   "https://tschugg.ch/": {
@@ -388,7 +388,7 @@
   },
   "https://vinelz.ch/": {
     "https://vinelz.ch/": "aa1aa4e95b782556cae2ad04d6d43676e21e23ee956f6c491bad351fd2759a33",
-    "https://vinelz.ch/aktuelles": "0056aea224be7fd9495cb1baa7c19d9d3f519bc9b29bcc94c4d848781bcab4e8",
+    "https://vinelz.ch/aktuelles": "077d225fcabff261d48df63c94cd9f57083ab2ed4c0a8076deeeb442a188126c",
     "https://vinelz.ch/geschichte": "359e464ba7acbdf4829a3a6146fd591b59c7a8fc9c12e6d62ec66dc7ef279057",
     "https://vinelz.ch/geschichte/geschichte": "ef89612b8a1ad993c5f5bcea9d2c1dbb9222fbf66fe4fdc6aa6c541441acd802",
     "https://vinelz.ch/geschichte/geschichte-in-zahlen": "fcb40fe1a290f8787b6f50c0dc20254df837cbe3889ee4c041d7eb7bca00b1cd",
@@ -489,7 +489,7 @@
     "https://www.bruettelen.ch/anlaesseaktuelles/7858768": "f91d750e969ef4b83e13d18faec039ebda3650feed79a16e330f85c00891bab0",
     "https://www.bruettelen.ch/burgerstube": "69ca11b25717dc10fcb390f976cf0d1e9935c8e0afaeef651258384f3d664ac9",
     "https://www.bruettelen.ch/carnotzet": "963c126d3f428c40fb8c6f547eb7fe958908c86b1a28f5ae8f1a4c1a0bc6d071",
-    "https://www.bruettelen.ch/datenschutz": "9265896adf0f0ee9e6bba9d6d20326254cd5a647c83fa3d457b92fd0ca36ebee",
+    "https://www.bruettelen.ch/datenschutz": "5f3d1b73ee8dc7db7a0de21e2c18cc61ef114cf5ca8beb4734789feed5416386",
     "https://www.bruettelen.ch/dienstleistungen": "1621f3509246677a307f555ba4a90788a6ee5f122bdf1d6f641a2e6cd2aa6600",
     "https://www.bruettelen.ch/dienstleistungen/122468": "0b028ba0309d5b87c4d19a8567c0590a63718bf7a1e3d2d97c05470890316297",
     "https://www.bruettelen.ch/dienstleistungen/122474": "1ce2dd091180dfe3fd4fc5604e75202edf1beb032aa1e351200dd28ac3603dc9",
@@ -898,7 +898,6 @@
     "https://www.kerzers.ch/portrait/serie-blick-hinter-die-kulissen-der-gemeinde-kerzers.html/24": "44764397762a4e212d8bfcd462330abb1c31c662c191c0f0297335fedfdb6d22",
     "https://www.kerzers.ch/portrait/webcam.html/25": "c944d55b74d68049ccb10f053606b8fdcf7bc085f5fe9a0bd33179a981c9c735",
     "https://www.kerzers.ch/portrait/zahlen-fakten.html/21": "fde6e5764330c7d3f47a4744fa0d0f42a94407f2e2e7b7532d97edac4066411c",
-    "https://www.kerzers.ch/route/core-hp/page/36": "d7eba71750e3ac5508e0d0e850caa4f35ca199a3c8882a131ed2a98d06160cc1",
     "https://www.kerzers.ch/route/core-hp/page/39": "d7eba71750e3ac5508e0d0e850caa4f35ca199a3c8882a131ed2a98d06160cc1",
     "https://www.kerzers.ch/services/sitemap.html/5": "7b0adbfa1528647c836441a2ef3babdfbb6fd2629eb576dd248b88e3c5e59d84",
     "https://www.kerzers.ch/services/sitemap.html/5/l/desitemap": "a0d77d229d5b1bd58554b50d1bfeb22389deda2f204f0f7997d53ae87d8f1bf6"
