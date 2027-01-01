@@ -2,8 +2,7 @@
 
 ## https://www.xn--twann-tscherz-2ob.ch/
 
-### Neue Seiten
-- https://gis.geoplangis.ch/twann-tuescherz/
+### Geänderte Seiten
 - https://www.xn--twann-tscherz-2ob.ch/
 - https://www.xn--twann-tscherz-2ob.ch/abfallarten
 - https://www.xn--twann-tscherz-2ob.ch/abfalldaten
@@ -123,7 +122,7 @@
 
 ## https://www.ligerz.ch/
 
-### Neue Seiten
+### Geänderte Seiten
 - https://www.ligerz.ch/
 - https://www.ligerz.ch/abfallarten
 - https://www.ligerz.ch/abfallartendf/25018
@@ -222,168 +221,62 @@
 ## https://merzligen.ch/
 
 ### Geänderte Seiten
+- https://merzligen.ch/
+- https://merzligen.ch/agenda/
+- https://merzligen.ch/aktuelles/
+- https://merzligen.ch/category/aktuelles/
 - https://merzligen.ch/verwaltung/online-schalter/
+
+### Nicht mehr gefundene Seiten
+- https://merzligen.ch/events/kehrichtabfuhr-in-der-neujahrswoche/
+- https://merzligen.ch/events/kehrichtabfuhr-in-der-weihnachtswoche-2/
+- https://merzligen.ch/events/seniorenweihnachtsfeier-2/
+- https://merzligen.ch/events/weihnachtsmarkt-adventssingen-der-schule-hermrigen-merzligen-jens/
 
 ## https://hermrigen.ch/
 
 ### Geänderte Seiten
 - https://hermrigen.ch/kontakt/
 
-## https://www.moerigen.ch/
+## https://epsach.ch/
 
 ### Geänderte Seiten
-- https://www.moerigen.ch/
-
-### Neue Seiten
-- https://www.moerigen.ch/?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/?Pressemitteilung=
-- https://www.moerigen.ch/abstimmungen-wahlen-0
-- https://www.moerigen.ch/aktuelles/agenda
-- https://www.moerigen.ch/aktuelles/agenda?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/aktuelles/agenda?Pressemitteilung=
-- https://www.moerigen.ch/aktuelles/projekte/gesamtmelioration
-- https://www.moerigen.ch/aktuelles/projekte/gesamtmelioration?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/aktuelles/projekte/gesamtmelioration?Pressemitteilung=
-- https://www.moerigen.ch/aktuelles/projekte/renovation-schulhaus
-- https://www.moerigen.ch/aktuelles/projekte/renovation-schulhaus?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/aktuelles/projekte/renovation-schulhaus?Pressemitteilung=
-- https://www.moerigen.ch/aktuelles/publikationen
-- https://www.moerigen.ch/aktuelles/publikationen/abfallinfo-2027
-- https://www.moerigen.ch/aktuelles/publikationen/protokoll-der-gemeindeversammlung-vom-30112026-oeffentliche-auflage
-- https://www.moerigen.ch/aktuelles/publikationen?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/aktuelles/publikationen?Pressemitteilung=
-- https://www.moerigen.ch/burgergemeinde-gewerbe-vereine
-- https://www.moerigen.ch/burgergemeinde-gewerbe-vereine/burgergemeinde-moerigen
-- https://www.moerigen.ch/freizeit-tourismus
-- https://www.moerigen.ch/freizeit-tourismus/freizeitanlagen-am-see
-- https://www.moerigen.ch/freizeit-tourismus/gastronomie
-- https://www.moerigen.ch/freizeit-tourismus/gemeinde-raeumlichkeiten
-- https://www.moerigen.ch/freizeit-tourismus/hafen
-- https://www.moerigen.ch/freizeit-tourismus/uebernachten
-- https://www.moerigen.ch/gemeinde
-- https://www.moerigen.ch/gemeinde-info-01-2025-mai
-- https://www.moerigen.ch/gemeinde/archiv
-- https://www.moerigen.ch/gemeinde/archiv?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/archiv?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/behoerden
-- https://www.moerigen.ch/gemeinde/behoerden/reglemente
-- https://www.moerigen.ch/gemeinde/behoerden/reglemente?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/behoerden/reglemente?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/behoerden?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/behoerden?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/die-dorfgeschichte
-- https://www.moerigen.ch/gemeinde/die-dorfgeschichte?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/die-dorfgeschichte?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/gemeindeverbaende
-- https://www.moerigen.ch/gemeinde/gemeindeverbaende?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/gemeindeverbaende?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/moerigen-zahlen
-- https://www.moerigen.ch/gemeinde/moerigen-zahlen?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/moerigen-zahlen?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/ortsplan
-- https://www.moerigen.ch/gemeinde/ortsplan?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/ortsplan?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/verwaltung
-- https://www.moerigen.ch/gemeinde/verwaltung/online-schalter
-- https://www.moerigen.ch/gemeinde/verwaltung/online-schalter?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/verwaltung/online-schalter?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde/verwaltung?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde/verwaltung?Pressemitteilung=
-- https://www.moerigen.ch/gemeinde?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/gemeinde?Pressemitteilung=
-- https://www.moerigen.ch/gewerbe-vereine/gewerbe
-- https://www.moerigen.ch/gewerbe-vereine/gewerbe/das-lokale-und-regionale-gewerbe-kmu-taeuffelen-und-umgebung
-- https://www.moerigen.ch/gewerbe-vereine/vereine
-- https://www.moerigen.ch/impressum
-- https://www.moerigen.ch/index.php/
-- https://www.moerigen.ch/index.php/abstimmungen-wahlen-0
-- https://www.moerigen.ch/index.php/aktuelles/agenda
-- https://www.moerigen.ch/index.php/aktuelles/projekte/gesamtmelioration
-- https://www.moerigen.ch/index.php/aktuelles/projekte/renovation-schulhaus
-- https://www.moerigen.ch/index.php/aktuelles/publikationen
-- https://www.moerigen.ch/index.php/aktuelles/publikationen/abfallinfo-2027
-- https://www.moerigen.ch/index.php/burgergemeinde-gewerbe-vereine
-- https://www.moerigen.ch/index.php/burgergemeinde-gewerbe-vereine/burgergemeinde-moerigen
-- https://www.moerigen.ch/index.php/freizeit-tourismus
-- https://www.moerigen.ch/index.php/freizeit-tourismus/freizeitanlagen-am-see
-- https://www.moerigen.ch/index.php/freizeit-tourismus/gastronomie
-- https://www.moerigen.ch/index.php/freizeit-tourismus/gemeinde-raeumlichkeiten
-- https://www.moerigen.ch/index.php/freizeit-tourismus/hafen
-- https://www.moerigen.ch/index.php/freizeit-tourismus/uebernachten
-- https://www.moerigen.ch/index.php/gemeinde
-- https://www.moerigen.ch/index.php/gemeinde/archiv
-- https://www.moerigen.ch/index.php/gemeinde/behoerden
-- https://www.moerigen.ch/index.php/gemeinde/behoerden/reglemente
-- https://www.moerigen.ch/index.php/gemeinde/die-dorfgeschichte
-- https://www.moerigen.ch/index.php/gemeinde/gemeindeverbaende
-- https://www.moerigen.ch/index.php/gemeinde/moerigen-zahlen
-- https://www.moerigen.ch/index.php/gemeinde/ortsplan
-- https://www.moerigen.ch/index.php/gemeinde/verwaltung
-- https://www.moerigen.ch/index.php/gemeinde/verwaltung/online-schalter
-- https://www.moerigen.ch/index.php/gewerbe-vereine/gewerbe
-- https://www.moerigen.ch/index.php/gewerbe-vereine/gewerbe/das-lokale-und-regionale-gewerbe-kmu-taeuffelen-und-umgebung
-- https://www.moerigen.ch/index.php/gewerbe-vereine/vereine
-- https://www.moerigen.ch/index.php/leben-moerigen
-- https://www.moerigen.ch/index.php/leben-moerigen/bildung
-- https://www.moerigen.ch/index.php/leben-moerigen/kinder-jugend
-- https://www.moerigen.ch/index.php/leben-moerigen/kirchgemeinden
-- https://www.moerigen.ch/index.php/leben-moerigen/senioren-alter
-- https://www.moerigen.ch/index.php/leben-moerigen/soziales
-- https://www.moerigen.ch/index.php/node/1350
-- https://www.moerigen.ch/index.php/politik
-- https://www.moerigen.ch/index.php/politik/gemeinderat
-- https://www.moerigen.ch/index.php/politik/parteien
-- https://www.moerigen.ch/index.php/sbb-tageskarten
-- https://www.moerigen.ch/index.php/user/login
-- https://www.moerigen.ch/index.php/user/login?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/index.php/user/login?Pressemitteilung=
-- https://www.moerigen.ch/leben-moerigen
-- https://www.moerigen.ch/leben-moerigen/bildung
-- https://www.moerigen.ch/leben-moerigen/bildung?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/leben-moerigen/bildung?Pressemitteilung=
-- https://www.moerigen.ch/leben-moerigen/kinder-jugend
-- https://www.moerigen.ch/leben-moerigen/kinder-jugend?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/leben-moerigen/kinder-jugend?Pressemitteilung=
-- https://www.moerigen.ch/leben-moerigen/kirchgemeinden
-- https://www.moerigen.ch/leben-moerigen/senioren-alter
-- https://www.moerigen.ch/leben-moerigen/soziales
-- https://www.moerigen.ch/leben-moerigen?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/leben-moerigen?Pressemitteilung=
-- https://www.moerigen.ch/node/1032
-- https://www.moerigen.ch/node/1092
-- https://www.moerigen.ch/node/1174
-- https://www.moerigen.ch/node/1194
-- https://www.moerigen.ch/node/1247
-- https://www.moerigen.ch/node/1256
-- https://www.moerigen.ch/node/1268
-- https://www.moerigen.ch/node/1269
-- https://www.moerigen.ch/node/1352
-- https://www.moerigen.ch/node/1353
-- https://www.moerigen.ch/node/248
-- https://www.moerigen.ch/node/260
-- https://www.moerigen.ch/node/765
-- https://www.moerigen.ch/node/866
-- https://www.moerigen.ch/node/946
-- https://www.moerigen.ch/node/947
-- https://www.moerigen.ch/politik
-- https://www.moerigen.ch/politik/gemeinderat
-- https://www.moerigen.ch/politik/gemeinderat?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/politik/gemeinderat?Pressemitteilung=
-- https://www.moerigen.ch/politik/parteien
-- https://www.moerigen.ch/politik/parteien?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/politik/parteien?Pressemitteilung=
-- https://www.moerigen.ch/politik?Abstimmungen_=&Wahlen=
-- https://www.moerigen.ch/politik?Pressemitteilung=
-- https://www.moerigen.ch/praesentation-abteilung-strukturverbesserungen-und-produktion-asp-fachstelle-tiefbau-13092022
-- https://www.moerigen.ch/praesentation-geoplanteam-13092022
-- https://www.moerigen.ch/sbb-tageskarten
-- https://www.moerigen.ch/sitemap
-- https://www.moerigen.ch/user/login
-- https://www.moerigen.ch/user/password
+- https://epsach.ch/
+- https://epsach.ch/ahv-zweigstelle/
+- https://epsach.ch/aktuelles/
+- https://epsach.ch/altersleitbild-sozialregion-erlach-2023/
+- https://epsach.ch/asiatische-hornisse/
+- https://epsach.ch/ausserordentliche-gemeindeversammlung/
+- https://epsach.ch/datenschutz/
+- https://epsach.ch/der-neue-weta-bus-ist-da/
+- https://epsach.ch/epsiger-info-02-2026/
+- https://epsach.ch/epsiger-info-2024-2/
+- https://epsach.ch/epsiger-info-2024-4/
+- https://epsach.ch/epsiger-info-gemeindeversammlung/
+- https://epsach.ch/gemeindeversammlung-vom-14-juni-2024/
+- https://epsach.ch/gemeindeversammlung-vom-21-11-2025/
+- https://epsach.ch/gemeindeversammlung/
+- https://epsach.ch/gewerbe/
+- https://epsach.ch/impressum/
+- https://epsach.ch/kontakt/
+- https://epsach.ch/notfalltreffpunkt/
+- https://epsach.ch/oeffnungszeiten-gemeindeverwaltung/
+- https://epsach.ch/politik/
+- https://epsach.ch/politik/funktionaere/
+- https://epsach.ch/portraet/
+- https://epsach.ch/regionaler-richtplan-windenergie-mitwirkung-der-gemeinden/
+- https://epsach.ch/sanierung-walperswilbruecke-2/
+- https://epsach.ch/schule-epsach/
+- https://epsach.ch/vereine/
+- https://epsach.ch/verwaltung/
+- https://epsach.ch/verwaltung/dienstleistungen/
+- https://epsach.ch/verwaltung/entsorgen/
+- https://epsach.ch/verwaltung/regio-feuerwehr/
+- https://epsach.ch/verwaltung/reglemente/
 
 ## https://www.taeuffelen.ch/de/startseite/
 
-### Neue Seiten
+### Geänderte Seiten
 - https://www.taeuffelen.ch/
 - https://www.taeuffelen.ch/abfall
 - https://www.taeuffelen.ch/abstimmungen-und-wahlen
@@ -397,7 +290,6 @@
 - https://www.taeuffelen.ch/anlaesseaktuelles
 - https://www.taeuffelen.ch/anlaesseaktuelles/7928629
 - https://www.taeuffelen.ch/anlaesseaktuelles/7928632
-- https://www.taeuffelen.ch/anlaesseaktuelles/7928635
 - https://www.taeuffelen.ch/bauen/128623
 - https://www.taeuffelen.ch/behoerdenmitglieder
 - https://www.taeuffelen.ch/bibliotheken/133243
@@ -479,7 +371,6 @@
 - https://www.taeuffelen.ch/projekte/35773
 - https://www.taeuffelen.ch/projekte/35776
 - https://www.taeuffelen.ch/projekte/37450
-- https://www.taeuffelen.ch/publikationen/605645
 - https://www.taeuffelen.ch/publikationen/605651
 - https://www.taeuffelen.ch/reglemente
 - https://www.taeuffelen.ch/roja/133144
@@ -496,240 +387,152 @@
 - https://www.taeuffelen.ch/vereinsliste
 - https://www.taeuffelen.ch/zahlen-fakten
 
+### Neue Seiten
+- https://www.taeuffelen.ch/anlaesseaktuelles/7928626
+- https://www.taeuffelen.ch/onlineschalter/162952/detail
+
+### Nicht mehr gefundene Seiten
+- https://www.taeuffelen.ch/anlaesseaktuelles/7928635
+- https://www.taeuffelen.ch/publikationen/605645
+
 ## https://hagneck.ch/
 
 ### Geänderte Seiten
 - https://hagneck.ch/kontakt/
 
-## https://www.luescherz.ch/startseite
-
-### Geänderte Seiten
-- https://www.luescherz.ch/aktuell/news
-- https://www.luescherz.ch/aktuell/news-archiv
-- https://www.luescherz.ch/aktuell/news-archiv/3
-
-### Neue Seiten
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/medienmitteilung-gemeindeverammlung
-- https://www.luescherz.ch/verwaltung/zustaendigkeiten/details/Sport?cHash=66063886cd886327c012d45261600c86
-
-### Nicht mehr gefundene Seiten
-- https://www.luescherz.ch/aktuell/news-archiv/archiv-details/unterbruch-bahnlinie
-- https://www.luescherz.ch/aktuell/news/news-details/medienmitteilung-gemeindeverammlung
-
-## https://www.bruettelen.ch/
-
-### Neue Seiten
-- https://www.bruettelen.ch/
-- https://www.bruettelen.ch/abfallarten/25586
-- https://www.bruettelen.ch/abfalldaten
-- https://www.bruettelen.ch/abfallorte/8210
-- https://www.bruettelen.ch/aemterdf/45317
-- https://www.bruettelen.ch/aemterdf/45323
-- https://www.bruettelen.ch/aemterdf/45830
-- https://www.bruettelen.ch/aktuellesinformationen
-- https://www.bruettelen.ch/aktuellesinformationen/3082465
-- https://www.bruettelen.ch/aktuellesinformationen/3085327
-- https://www.bruettelen.ch/altersbeauftragter
-- https://www.bruettelen.ch/anlaesseaktuelles
-- https://www.bruettelen.ch/anlaesseaktuelles/7110374
-- https://www.bruettelen.ch/anlaesseaktuelles/7795966
-- https://www.bruettelen.ch/anlaesseaktuelles/7858768
-- https://www.bruettelen.ch/burgerstube
-- https://www.bruettelen.ch/carnotzet
-- https://www.bruettelen.ch/datenschutz
-- https://www.bruettelen.ch/dienstleistungen
-- https://www.bruettelen.ch/dienstleistungen/122468
-- https://www.bruettelen.ch/dienstleistungen/122474
-- https://www.bruettelen.ch/dienstleistungen/122480
-- https://www.bruettelen.ch/dienstleistungen/122483
-- https://www.bruettelen.ch/dienstleistungen/122510
-- https://www.bruettelen.ch/dienstleistungen/122513
-- https://www.bruettelen.ch/dienstleistungen/122516
-- https://www.bruettelen.ch/dienstleistungen/122534
-- https://www.bruettelen.ch/dienstleistungen/122555
-- https://www.bruettelen.ch/dienstleistungen/122558
-- https://www.bruettelen.ch/dienstleistungen/122561
-- https://www.bruettelen.ch/erwachsenenbildung
-- https://www.bruettelen.ch/eumzug
-- https://www.bruettelen.ch/firmenverzeichnis
-- https://www.bruettelen.ch/gemeindeinzahlen
-- https://www.bruettelen.ch/gemeinderat/42239
-- https://www.bruettelen.ch/geschichte/15361
-- https://www.bruettelen.ch/gruengut
-- https://www.bruettelen.ch/impressumdf
-- https://www.bruettelen.ch/index/A
-- https://www.bruettelen.ch/index/B
-- https://www.bruettelen.ch/index/C
-- https://www.bruettelen.ch/index/D
-- https://www.bruettelen.ch/index/E
-- https://www.bruettelen.ch/index/F
-- https://www.bruettelen.ch/index/G
-- https://www.bruettelen.ch/index/H
-- https://www.bruettelen.ch/index/I
-- https://www.bruettelen.ch/index/J
-- https://www.bruettelen.ch/index/K
-- https://www.bruettelen.ch/index/L
-- https://www.bruettelen.ch/index/M
-- https://www.bruettelen.ch/index/N
-- https://www.bruettelen.ch/index/O
-- https://www.bruettelen.ch/index/P
-- https://www.bruettelen.ch/index/R
-- https://www.bruettelen.ch/index/S
-- https://www.bruettelen.ch/index/T
-- https://www.bruettelen.ch/index/U
-- https://www.bruettelen.ch/index/V
-- https://www.bruettelen.ch/index/W
-- https://www.bruettelen.ch/index/Z
-- https://www.bruettelen.ch/kibon
-- https://www.bruettelen.ch/kindergarten
-- https://www.bruettelen.ch/kommissionen
-- https://www.bruettelen.ch/kontaktstellen
-- https://www.bruettelen.ch/login
-- https://www.bruettelen.ch/mehrzweckhalle
-- https://www.bruettelen.ch/mitarbeitende
-- https://www.bruettelen.ch/neophyten
-- https://www.bruettelen.ch/notfallkontakte
-- https://www.bruettelen.ch/notfallnummern
-- https://www.bruettelen.ch/notfalltreffpunkt
-- https://www.bruettelen.ch/ofenhaus
-- https://www.bruettelen.ch/ortsplan
-- https://www.bruettelen.ch/publikationen
-- https://www.bruettelen.ch/publikationendf/588532
-- https://www.bruettelen.ch/publikationendf/590654
-- https://www.bruettelen.ch/publikationendf/590672
-- https://www.bruettelen.ch/raumreservation
-- https://www.bruettelen.ch/reglemente
-- https://www.bruettelen.ch/reglemente-burgergemeinde
-- https://www.bruettelen.ch/schulen
-- https://www.bruettelen.ch/schulferien
-- https://www.bruettelen.ch/sehenswuerdigkeitendf/36650
-- https://www.bruettelen.ch/sitemap
-- https://www.bruettelen.ch/sitzung
-- https://www.bruettelen.ch/suchen
-- https://www.bruettelen.ch/tagesschule
-- https://www.bruettelen.ch/vereinsliste
-- https://www.bruettelen.ch/verwaltungsstellen
-- https://www.bruettelen.ch/waldhaus
-- https://www.bruettelen.ch/whatsapp-kanal-der-gemeinde
-
 ## https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
 
 ### Geänderte Seiten
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/index.php
-
-### Neue Seiten
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/index.php?navid=228709228709
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/index.php?navid=500622500622
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/1815138049.php
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/2811126601.php
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/3389007576.php
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/7305859290.php
-- https://www.treiten.ch/gemeinde-treiten/Gemeinderat/personen/8423175812.php
-- https://www.treiten.ch/gemeinde-treiten/aktuelles/abfallkalender/index.php
-- https://www.treiten.ch/gemeinde-treiten/aktuelles/agenda/index.php
-- https://www.treiten.ch/gemeinde-treiten/aktuelles/carsharing-autoteilen/index.php
-- https://www.treiten.ch/gemeinde-treiten/aktuelles/index.php
-- https://www.treiten.ch/gemeinde-treiten/aktuelles/oereb-kataster/index.php
-- https://www.treiten.ch/gemeinde-treiten/aktuelles/ortsplanungsrevision/index.php
-- https://www.treiten.ch/gemeinde-treiten/aktuelles/projekte/index.php
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/archiv/index.php
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/bauland/index.php
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/bildergalerie/index.php
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/geschichte/index.php
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/kurzinfo/index.php
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/portrait/index.php
-- https://www.treiten.ch/gemeinde-treiten/gemeinde/vereine/index.php
-- https://www.treiten.ch/gemeinde-treiten/index.php
-- https://www.treiten.ch/gemeinde-treiten/kommissionen/index.php
-- https://www.treiten.ch/gemeinde-treiten/kontakt/index.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/index.php?navid=500503500503
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/index.php?navid=520466520466
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1003548268.php
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/1519928067.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2520047407.php
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/2554545685.php
-- https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/3115964365.php
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/5657998808.php
 - https://www.treiten.ch/gemeinde-treiten/mitarbeiter/personen/7517219309.php
-- https://www.treiten.ch/gemeinde-treiten/news/oeffentliche-mitwirkung-kiesgrube/index.php
-- https://www.treiten.ch/gemeinde-treiten/politik/abstimmungen/index.php
-- https://www.treiten.ch/gemeinde-treiten/politik/gemeindeversammlungen/index.php
-- https://www.treiten.ch/gemeinde-treiten/politik/organisation/index.php
-- https://www.treiten.ch/gemeinde-treiten/reservationen/Saal/index.php
-- https://www.treiten.ch/gemeinde-treiten/reservationen/trunhalle/index.php
-- https://www.treiten.ch/gemeinde-treiten/schule/betreuungsgutscheine/index.php
-- https://www.treiten.ch/gemeinde-treiten/schule/index.php
-- https://www.treiten.ch/gemeinde-treiten/unternehmen/index.php
-- https://www.treiten.ch/gemeinde-treiten/ver-und-entsorgung/abwasserentsorgung/index.php
-- https://www.treiten.ch/gemeinde-treiten/ver-und-entsorgung/gruenabfuhr/index.php
-- https://www.treiten.ch/gemeinde-treiten/ver-und-entsorgung/index.php?navid=916032916032
-- https://www.treiten.ch/gemeinde-treiten/ver-und-entsorgung/index.php?navid=990662990662
-- https://www.treiten.ch/gemeinde-treiten/ver-und-entsorgung/kehrichtentsorgung/index.php
-- https://www.treiten.ch/gemeinde-treiten/ver-und-entsorgung/kunststoffsammlung/index.php
-- https://www.treiten.ch/gemeinde-treiten/ver-und-entsorgung/neophyten/index.php
-- https://www.treiten.ch/gemeinde-treiten/veranstaltungen/index.php?navid=590242590242
-- https://www.treiten.ch/gemeinde-treiten/veranstaltungen/index.php?navid=738433738433
-- https://www.treiten.ch/gemeinde-treiten/verwaltung/datenschutz/index.php
-- https://www.treiten.ch/gemeinde-treiten/verwaltung/fundbuero/index.php
-- https://www.treiten.ch/gemeinde-treiten/verwaltung/hunderegistrierung/index.php
-- https://www.treiten.ch/gemeinde-treiten/verwaltung/regionaler-sozialdienst/regionaler-sozialdienst.php
-- https://www.treiten.ch/gemeinde-treiten/verwaltung/reglemente/index.php
-- https://www.treiten.ch/gemeinde-treiten/verwaltung/schalter/index.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Garage-Ren-Waelti.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Landyeggen.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Malerei-Gipserei-Maeder-AG.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Restaurant-Baeren-Treiten-1.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schreinerei-Handwerkershop.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumacher-Tief-und-Gartenbau.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Schumibau.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_unternehmen/unternehmen/Waelti-Werkstatt-AG.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Adventsmaerit.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Feldschuetzen-Treiten.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Gewerbeverein-Muentschemier.php
-- https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Hochzeitschuetzen.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Landfrauen-Treiten.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Theaterverein-Treiten.php
 - https://www.treiten.ch/gemeinde-treiten/vorlage_vereine/vereine/Treite-Choerli.php
 - https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php
-- https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_307812
 - https://www.treiten.ch/gemeinde-treiten/wGlobal/content/galleries/gallery.php?gallery=gallery_895508
-
-## https://www.gampelen.ch/
-
-### Geänderte Seiten
-- https://www.gampelen.ch/
 
 ## https://www.fraeschels.ch/
 
 ### Geänderte Seiten
-- https://www.fraeschels.ch/aktuelles/page/5
-- https://www.fraeschels.ch/gemeinde/friedhof
-- https://www.fraeschels.ch/gemeinde/kinder-jugendarbeit
-- https://www.fraeschels.ch/gemeinde/schule
-- https://www.fraeschels.ch/news/administrative-aushilfskraft-fuer-verwaltungsarbeiten-gesucht
-- https://www.fraeschels.ch/news/ausserordentliche-gemeindeversammlung-vom-22102019
-- https://www.fraeschels.ch/news/ergebnisse-nationalratswahl-221023
-- https://www.fraeschels.ch/news/ergebnisse-staenderatswahl-2-wg-121123
-- https://www.fraeschels.ch/news/gemeindeinfo-01-2026
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-02122010
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-05052011
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-08092020
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-09122019
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-09122021
-- https://www.fraeschels.ch/news/gemeindeversammlung-vom-21-april-2021
-- https://www.fraeschels.ch/news/protokoll-eidg-abstimmung-vom-27092026
-- https://www.fraeschels.ch/news/protokoll-kant-abstimmung-121123
-- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-280925
-- https://www.fraeschels.ch/news/wichtig-wasserversorgung-der-gemeinde
-- https://www.fraeschels.ch/politik/wahlen-abstimmungen/stimmabgabe
-- https://www.fraeschels.ch/sitemap
-- https://www.fraeschels.ch/verwaltung/finanzielles
+- https://www.fraeschels.ch/
+- https://www.fraeschels.ch/aktuelles
+- https://www.fraeschels.ch/aktuelles/page/3
+- https://www.fraeschels.ch/aktuelles/page/4
+- https://www.fraeschels.ch/aktuelles/page/6
+- https://www.fraeschels.ch/gemeinde/kultur-vereine
+- https://www.fraeschels.ch/gemeinde/natur-freizeit
+- https://www.fraeschels.ch/gemeinde/portrait
+- https://www.fraeschels.ch/gemeinde/wasser/trinkwasser
+- https://www.fraeschels.ch/gemeindeinfo/page/2
+- https://www.fraeschels.ch/gemeindeinfo/page/3
+- https://www.fraeschels.ch/gemeindeinfo/page/4
+- https://www.fraeschels.ch/gemeindeversammlung
+- https://www.fraeschels.ch/gemeindeversammlung?tx_news_pi1%5B%40widget_0%5D%5BcurrentPage%5D=2&cHash=98030354438bdf4065899ff4fae38d9b
+- https://www.fraeschels.ch/gemeindeversammlung?tx_news_pi1%5B%40widget_0%5D%5BcurrentPage%5D=3&cHash=d5b8a3623451c42cbb2bfbd36f6ac448
+- https://www.fraeschels.ch/news/bauwesen-zusammenarbeit-und-auslagerung-bauwesen-mit-der-geoplaning-tafers-ag-ab-1-januar-2027
+- https://www.fraeschels.ch/news/bericht-ueber-die-gemeindefinanzen-amt-fuer-gemeinden
+- https://www.fraeschels.ch/news/digitalisierung-der-baubewilligungsverfahren-vollstaendig-elektronische-bearbeitung-ab-anfang-202
+- https://www.fraeschels.ch/news/einladung-informationsanlass-planung-zukunft-wasserversorgung-06042023
+- https://www.fraeschels.ch/news/ergaenzungswahl-gemeinderat
+- https://www.fraeschels.ch/news/ergebnisse-staenderatswahl-221023
+- https://www.fraeschels.ch/news/feuerverbot-ausserhalb-der-waldgebiete-aufgehoben
+- https://www.fraeschels.ch/news/gemeindeinfo-02-2026
+- https://www.fraeschels.ch/news/gemeindeinfo-03-2026
+- https://www.fraeschels.ch/news/gemeindeinfo-1-21
+- https://www.fraeschels.ch/news/gemeindeinfo-1-22
+- https://www.fraeschels.ch/news/gemeindeinfo-1-23
+- https://www.fraeschels.ch/news/gemeindeinfo-1-24
+- https://www.fraeschels.ch/news/gemeindeinfo-1-25
+- https://www.fraeschels.ch/news/gemeindeinfo-2-21
+- https://www.fraeschels.ch/news/gemeindeinfo-2-22
+- https://www.fraeschels.ch/news/gemeindeinfo-2-23
+- https://www.fraeschels.ch/news/gemeindeinfo-2-24
+- https://www.fraeschels.ch/news/gemeindeinfo-2-25
+- https://www.fraeschels.ch/news/gemeindeinfo-3-20
+- https://www.fraeschels.ch/news/gemeindeinfo-3-21
+- https://www.fraeschels.ch/news/gemeindeinfo-3-22
+- https://www.fraeschels.ch/news/gemeindeinfo-3-23
+- https://www.fraeschels.ch/news/gemeindeinfo-3-24
+- https://www.fraeschels.ch/news/gemeindeinfo-3-25
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-01122022
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-02052012
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-02052013
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-03122014
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-07122020
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-10122026
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-18122025
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-21052019
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-22112012
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-23052022
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-25112013
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-27042015
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-28042014
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-28052025
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-28052026
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-281124
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-290524
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-301123
+- https://www.fraeschels.ch/news/gemeindeversammlung-vom-36
+- https://www.fraeschels.ch/news/genehmigungsentscheid-ortsplanung-fraeschels
+- https://www.fraeschels.ch/news/gesamtrevision-der-ortsplanung-2-oeffentliche-auflage
+- https://www.fraeschels.ch/news/geschlossene-gemeindeverwaltung-ueber-die-feiertage-vom-24122026-bis-und-mit-05012027
+- https://www.fraeschels.ch/news/gr-wahlen-legislatur-2026-2031-eidg-abstimmung-08032026
+- https://www.fraeschels.ch/news/hochwasserschutz-und-revitalisierung-grosses-moos
+- https://www.fraeschels.ch/news/info-befall-buchsbaumzuensler-schaedling
+- https://www.fraeschels.ch/news/information-biometrische-identitaetskarte
+- https://www.fraeschels.ch/news/informationen-zu-op-infoveranstaltung-trinkwasser-feuerverbot
+- https://www.fraeschels.ch/news/informationsveranstaltung-zur-ortsplanungsrevsion
+- https://www.fraeschels.ch/news/kantonale-veranstaltung-zum-internationalen-tag-der-betreuenden-und-pflegenden-angehoerigen
+- https://www.fraeschels.ch/news/konstituierung-des-gemeinderates
+- https://www.fraeschels.ch/news/neue-stimmabgabe-ab-27-september-2026
+- https://www.fraeschels.ch/news/oeffentliche-auflage-gesamtrevision-der-ortsplanung
+- https://www.fraeschels.ch/news/protokoll-1-dv-gvb-240523
+- https://www.fraeschels.ch/news/protokoll-dv-gvb-051125-provisorische-fassung
+- https://www.fraeschels.ch/news/protokoll-dv-gvb-121023
+- https://www.fraeschels.ch/news/protokoll-dv-gvb-vom-05112026-provisorische-fassung
+- https://www.fraeschels.ch/news/protokoll-dv-soziale-dienste-see-280923
+- https://www.fraeschels.ch/news/protokoll-eidg-abstimmung-241124
+- https://www.fraeschels.ch/news/protokoll-eidg-abstimmung-vom-29112026
+- https://www.fraeschels.ch/news/protokoll-gemeindeversammlung-vom-28052026-vor-genehmigung-gv
+- https://www.fraeschels.ch/news/protokoll-gv-23052022
+- https://www.fraeschels.ch/news/protokoll-gv-250523
+- https://www.fraeschels.ch/news/protokoll-gv-280525
+- https://www.fraeschels.ch/news/protokoll-gv-vom-18122025-vor-genehmigung-gv
+- https://www.fraeschels.ch/news/protokoll-kant-wahlen-vom-08112026
+- https://www.fraeschels.ch/news/protokoll-kant-wahlen-vom-29112026
+- https://www.fraeschels.ch/news/protokoll-zur-gemeindeversammlung-vom-10122026-vor-genehmigung-durch-gv
+- https://www.fraeschels.ch/news/protokolle-abstimmungen-180623
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-090225
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-090624
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-220924
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmung-301125
+- https://www.fraeschels.ch/news/protokolle-eidg-kant-abstimmungen-030324
+- https://www.fraeschels.ch/news/statuten-soziale-dienste-ab-01012026
+- https://www.fraeschels.ch/news/unterlagen-und-informationen-zur-infoveranstaltung-op-revision-vom-26112026
+- https://www.fraeschels.ch/politik/gemeinderat
+- https://www.fraeschels.ch/politik/gemeindeversammlung
+- https://www.fraeschels.ch/service
+- https://www.fraeschels.ch/service/links
+- https://www.fraeschels.ch/service/reglemente
+- https://www.fraeschels.ch/service/richtlinien
+- https://www.fraeschels.ch/verwaltung
+- https://www.fraeschels.ch/verwaltung/einwohnerkontrolle
 
 ## https://www.kerzers.ch/
 
-### Neue Seiten
+### Geänderte Seiten
 - https://www.kerzers.ch/
-- https://www.kerzers.ch/gemeinde/heute/agenda.html/15
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/417/eventdate/294
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/449/eventdate/357
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/517/eventdate/400
@@ -737,34 +540,19 @@
 - https://www.kerzers.ch/gemeinde/heute/agenda.html/17/event/520/eventdate/407
 - https://www.kerzers.ch/gemeinde/heute/publikationen.html/16/news/55
 - https://www.kerzers.ch/gemeinde/heute/publikationen.html/9
-- https://www.kerzers.ch/gemeinde/ortsplanung/ortsplanung.html/132
 - https://www.kerzers.ch/gemeinde/politik/gemeinderat.html/58
 - https://www.kerzers.ch/gemeinde/verwaltung/gemeindeverwaltung.html/49
 - https://www.kerzers.ch/gemeinde/wirtschaft/finanzkennzahlen.html/70
-- https://www.kerzers.ch/leben-in-kerzers/bildung/berufsberatung.html/39
 - https://www.kerzers.ch/leben-in-kerzers/freizeit/sehenswuerdigkeiten.html/28
-- https://www.kerzers.ch/leben-in-kerzers/integration.html/36
-- https://www.kerzers.ch/leben-in-kerzers/kerzers-im-alter/alters-und-pflegeheime-des-seebezirks.html/44
-- https://www.kerzers.ch/leben-in-kerzers/kirche.html/37
-- https://www.kerzers.ch/leben-in-kerzers/neu-in-kerzers.html/26
 - https://www.kerzers.ch/leben-in-kerzers/umwelt/entsorgung.html/19
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35
+- https://www.kerzers.ch/portrait.html/10
+- https://www.kerzers.ch/portrait/ortsplan.html/23
+- https://www.kerzers.ch/portrait/webcam.html/25
+
+### Nicht mehr gefundene Seiten
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/2
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/3
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/35/associationsjsRequest/0/associationspage/4
 - https://www.kerzers.ch/leben-in-kerzers/vereine.html/82/association/18
-- https://www.kerzers.ch/portrait.html/10
-- https://www.kerzers.ch/portrait/fotogalerie.html/22
-- https://www.kerzers.ch/portrait/geschichte.html/11
-- https://www.kerzers.ch/portrait/ortsplan.html/23
-- https://www.kerzers.ch/portrait/serie-blick-hinter-die-kulissen-der-gemeinde-kerzers.html/24
-- https://www.kerzers.ch/portrait/webcam.html/25
-- https://www.kerzers.ch/portrait/zahlen-fakten.html/21
-- https://www.kerzers.ch/route/core-hp/page/19
 - https://www.kerzers.ch/route/core-hp/page/35
-- https://www.kerzers.ch/route/core-hp/page/36
-- https://www.kerzers.ch/route/core-hp/page/37
-- https://www.kerzers.ch/route/core-hp/page/39
-- https://www.kerzers.ch/route/core-hp/page/49
-- https://www.kerzers.ch/services/sitemap.html/5
-- https://www.kerzers.ch/services/sitemap.html/5/l/desitemap
